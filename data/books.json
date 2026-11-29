@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-11-28T04:46:38.796Z",
+  "updatedAt": "2026-11-29T03:48:37.642Z",
   "source": "Open Library / Project Gutenberg",
   "yearCount": 15,
-  "count": 380,
+  "count": 381,
   "items": [
     {
       "id": "book:/works/OL45106188W",
@@ -93,6 +93,35 @@
       "editionCount": 1
     },
     {
+      "id": "book:/works/OL44870937W",
+      "title": "My Husband's Wife",
+      "author": "Alice Feeney",
+      "year": 2026,
+      "image": "https://covers.openlibrary.org/b/id/15248921-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL44870937W",
+      "score": 4.25,
+      "votes": 4,
+      "interest": 62,
+      "language": [
+        "eng"
+      ],
+      "subjects": [
+        "Thriller",
+        "Mystery",
+        "Mystery Thriller",
+        "Fiction",
+        "Suspense",
+        "Psychological Thriller",
+        "Adult",
+        "Contemporary",
+        "Romance",
+        "Fiction, thrillers, general"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 1
+    },
+    {
       "id": "book:/works/OL45346035W",
       "title": "The Keeper",
       "author": "Ana Huang",
@@ -116,35 +145,6 @@
         "Soccer",
         "Fiction",
         "Adult"
-      ],
-      "ebookAccess": "no_ebook",
-      "editionCount": 1
-    },
-    {
-      "id": "book:/works/OL44870937W",
-      "title": "My Husband's Wife",
-      "author": "Alice Feeney",
-      "year": 2026,
-      "image": "https://covers.openlibrary.org/b/id/15248921-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL44870937W",
-      "score": 4.25,
-      "votes": 4,
-      "interest": 57,
-      "language": [
-        "eng"
-      ],
-      "subjects": [
-        "Thriller",
-        "Mystery",
-        "Mystery Thriller",
-        "Fiction",
-        "Suspense",
-        "Psychological Thriller",
-        "Adult",
-        "Contemporary",
-        "Romance",
-        "Fiction, thrillers, general"
       ],
       "ebookAccess": "no_ebook",
       "editionCount": 1
@@ -240,6 +240,33 @@
       "editionCount": 2
     },
     {
+      "id": "book:/works/OL45607440W",
+      "title": "The Wild Zone",
+      "author": "Rick Riordan · Annabelle Oh",
+      "year": 2026,
+      "image": "https://covers.openlibrary.org/b/id/15261949-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL45607440W",
+      "score": 0,
+      "votes": 0,
+      "interest": 20,
+      "language": [
+        "eng"
+      ],
+      "subjects": [
+        "Fantasy fiction",
+        "Adventure and adventurers, fiction",
+        "Fantasy",
+        "Mythology",
+        "Middle Grade",
+        "Young Adult",
+        "Greek Mythology",
+        "Urban Fantasy"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 3
+    },
+    {
       "id": "book:/works/OL44063672W",
       "title": "When I Kill You",
       "author": "B.A. Paris",
@@ -266,33 +293,6 @@
       ],
       "ebookAccess": "no_ebook",
       "editionCount": 2
-    },
-    {
-      "id": "book:/works/OL45607440W",
-      "title": "The Wild Zone",
-      "author": "Rick Riordan · Annabelle Oh",
-      "year": 2026,
-      "image": "https://covers.openlibrary.org/b/id/15261949-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL45607440W",
-      "score": 0,
-      "votes": 0,
-      "interest": 16,
-      "language": [
-        "eng"
-      ],
-      "subjects": [
-        "Fantasy fiction",
-        "Adventure and adventurers, fiction",
-        "Fantasy",
-        "Mythology",
-        "Middle Grade",
-        "Young Adult",
-        "Greek Mythology",
-        "Urban Fantasy"
-      ],
-      "ebookAccess": "no_ebook",
-      "editionCount": 3
     },
     {
       "id": "book:/works/OL44983631W",
@@ -539,6 +539,34 @@
       ],
       "ebookAccess": "no_ebook",
       "editionCount": 2
+    },
+    {
+      "id": "book:/works/OL44869505W",
+      "title": "A Stage Set for Villains",
+      "author": "Shannon J. Spann",
+      "year": 2026,
+      "image": "https://covers.openlibrary.org/b/id/15167289-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL44869505W",
+      "score": 4,
+      "votes": 1,
+      "interest": 7,
+      "language": [
+        "eng"
+      ],
+      "subjects": [
+        "Fantasy",
+        "Romantasy",
+        "Romance",
+        "Young Adult",
+        "Mythology",
+        "Fiction",
+        "Fantasy Romance",
+        "Magic",
+        "Young Adult Fantasy"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 1
     },
     {
       "id": "book:/works/OL44660267W",
@@ -1074,12 +1102,12 @@
       "url": "https://openlibrary.org/works/OL42543873W",
       "score": 3.625,
       "votes": 8,
-      "interest": 295,
+      "interest": 307,
       "language": [
+        "eng",
         "dut",
-        "fre",
         "spa",
-        "eng"
+        "fre"
       ],
       "subjects": [
         "Fantasy",
@@ -1093,7 +1121,7 @@
         "Enemies To Lovers"
       ],
       "ebookAccess": "no_ebook",
-      "editionCount": 8
+      "editionCount": 9
     },
     {
       "id": "book:/works/OL42401589W",
@@ -1200,6 +1228,32 @@
       "editionCount": 2
     },
     {
+      "id": "book:/works/OL42407991W",
+      "title": "Dream Count",
+      "author": "Chimamanda Ngozi Adichie",
+      "year": 2025,
+      "image": "https://covers.openlibrary.org/b/id/15285336-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL42407991W",
+      "score": 3.4,
+      "votes": 5,
+      "interest": 107,
+      "language": [
+        "eng",
+        "spa"
+      ],
+      "subjects": [
+        "Fiction",
+        "Literary Fiction",
+        "Contemporary",
+        "Historical Fiction",
+        "Feminism",
+        "Novels"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 4
+    },
+    {
       "id": "book:/works/OL42542598W",
       "title": "The Secret of Secrets",
       "author": "Dan Brown",
@@ -1245,32 +1299,6 @@
       ],
       "ebookAccess": "no_ebook",
       "editionCount": 5
-    },
-    {
-      "id": "book:/works/OL42407991W",
-      "title": "Dream Count",
-      "author": "Chimamanda Ngozi Adichie",
-      "year": 2025,
-      "image": "https://covers.openlibrary.org/b/id/15143740-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL42407991W",
-      "score": 2.3333333,
-      "votes": 3,
-      "interest": 95,
-      "language": [
-        "eng",
-        "spa"
-      ],
-      "subjects": [
-        "Fiction",
-        "Literary Fiction",
-        "Contemporary",
-        "Historical Fiction",
-        "Feminism",
-        "Novels"
-      ],
-      "ebookAccess": "no_ebook",
-      "editionCount": 4
     },
     {
       "id": "book:/works/OL42417175W",
@@ -1540,9 +1568,9 @@
       "image": "https://covers.openlibrary.org/b/id/15073759-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL42975424W",
-      "score": 3.6086957,
-      "votes": 92,
-      "interest": 4017,
+      "score": 3.612903,
+      "votes": 93,
+      "interest": 4046,
       "language": [
         "eng"
       ],
@@ -2247,13 +2275,13 @@
       "image": "https://covers.openlibrary.org/b/id/14407898-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL29226517W",
-      "score": 4.302521,
-      "votes": 119,
-      "interest": 3611,
+      "score": 4.3083334,
+      "votes": 120,
+      "interest": 3626,
       "language": [
+        "ger",
         "eng",
         "spa",
-        "ger",
         "gre"
       ],
       "subjects": [
@@ -3636,12 +3664,12 @@
       "url": "https://openlibrary.org/works/OL28020413W",
       "score": 3.8666666,
       "votes": 15,
-      "interest": 477,
+      "interest": 487,
       "language": [
-        "spa",
         "ita",
-        "pol",
         "ger",
+        "spa",
+        "pol",
         "eng"
       ],
       "subjects": [
@@ -3696,9 +3724,9 @@
       "image": "https://covers.openlibrary.org/b/id/12940491-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL24390422W",
-      "score": 3.8018868,
-      "votes": 318,
-      "interest": 15430,
+      "score": 3.8056426,
+      "votes": 319,
+      "interest": 15458,
       "language": [
         "eng",
         "spa",
@@ -3731,13 +3759,13 @@
       "image": "https://covers.openlibrary.org/b/id/12992962-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL27310398W",
-      "score": 3.5911765,
-      "votes": 340,
-      "interest": 12805,
+      "score": 3.5755813,
+      "votes": 344,
+      "interest": 12951,
       "language": [
         "ger",
-        "spa",
-        "eng"
+        "eng",
+        "spa"
       ],
       "subjects": [
         "Dark Romance",
@@ -3768,7 +3796,7 @@
       "url": "https://openlibrary.org/works/OL24178205W",
       "score": 4.1292777,
       "votes": 263,
-      "interest": 9667,
+      "interest": 9670,
       "language": [
         "dut",
         "ita",
@@ -3873,7 +3901,7 @@
       "url": "https://openlibrary.org/works/OL24542623W",
       "score": 3.7692308,
       "votes": 78,
-      "interest": 3645,
+      "interest": 3649,
       "language": [
         "eng"
       ],
@@ -4240,9 +4268,9 @@
       "image": "https://covers.openlibrary.org/b/id/10476782-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL22563730W",
-      "score": 3.4666667,
-      "votes": 30,
-      "interest": 612,
+      "score": 3.516129,
+      "votes": 31,
+      "interest": 618,
       "language": [
         "eng"
       ],
@@ -4266,12 +4294,12 @@
       "url": "https://openlibrary.org/works/OL28959223W",
       "score": 3.8947368,
       "votes": 19,
-      "interest": 556,
+      "interest": 557,
       "language": [
         "ger",
+        "eng",
         "dut",
-        "pol",
-        "eng"
+        "pol"
       ],
       "subjects": [
         "nyt:graphic-books-and-manga=2024-01-07",
@@ -4604,9 +4632,9 @@
       "image": "https://covers.openlibrary.org/b/id/14851422-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL42611094W",
-      "score": 3.2941177,
-      "votes": 34,
-      "interest": 914,
+      "score": 3.3428571,
+      "votes": 35,
+      "interest": 944,
       "language": [
         "hin"
       ],
@@ -5207,18 +5235,18 @@
       "image": "https://covers.openlibrary.org/b/id/13156188-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL20646061W",
-      "score": 4.0518136,
-      "votes": 193,
-      "interest": 6768,
+      "score": 4.056701,
+      "votes": 194,
+      "interest": 6812,
       "language": [
-        "ang",
-        "pol",
-        "por",
-        "ger",
         "dut",
+        "tur",
+        "ita",
+        "heb",
+        "ger",
+        "por",
         "spa",
-        "eng",
-        "heb"
+        "ang"
       ],
       "subjects": [
         "Cold cases (Criminal investigation)--Fiction.",
@@ -6026,16 +6054,16 @@
       "image": "https://covers.openlibrary.org/b/id/9407338-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL19096402W",
-      "score": 4.0555553,
-      "votes": 216,
-      "interest": 6103,
+      "score": 4.059091,
+      "votes": 220,
+      "interest": 6180,
       "language": [
-        "cat",
-        "por",
-        "eng",
-        "ger",
         "tur",
-        "est"
+        "cat",
+        "ger",
+        "est",
+        "por",
+        "eng"
       ],
       "subjects": [
         "Fiction, psychological",
@@ -6064,9 +6092,9 @@
       "image": "https://covers.openlibrary.org/b/id/8361789-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL17850410W",
-      "score": 3.9943182,
-      "votes": 176,
-      "interest": 5965,
+      "score": 4,
+      "votes": 177,
+      "interest": 5969,
       "language": [
         "dut",
         "eng",
@@ -6652,11 +6680,11 @@
       "url": "https://openlibrary.org/works/OL20157354W",
       "score": 4.4,
       "votes": 15,
-      "interest": 371,
+      "interest": 372,
       "language": [
-        "fre",
+        "eng",
         "spa",
-        "eng"
+        "fre"
       ],
       "subjects": [
         "Assassins",
@@ -7006,16 +7034,16 @@
       "image": "https://covers.openlibrary.org/b/id/7894142-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL17610986W",
-      "score": 4.356643,
-      "votes": 143,
-      "interest": 2332,
+      "score": 4.361111,
+      "votes": 144,
+      "interest": 2338,
       "language": [
-        "pol",
         "dut",
-        "fre",
+        "ger",
         "spa",
+        "pol",
         "eng",
-        "ger"
+        "fre"
       ],
       "subjects": [
         "Juvenile fiction",
@@ -8202,7 +8230,7 @@
       "url": "https://openlibrary.org/works/OL15414803W",
       "score": 3.737705,
       "votes": 61,
-      "interest": 514,
+      "interest": 516,
       "language": [
         "chi",
         "eng"
@@ -8274,15 +8302,15 @@
       "url": "https://openlibrary.org/works/OL15168588W",
       "score": 3.8888888,
       "votes": 45,
-      "interest": 463,
+      "interest": 471,
       "language": [
         "dut",
+        "ita",
         "heb",
-        "fre",
+        "ger",
         "spa",
         "eng",
-        "ger",
-        "ita"
+        "fre"
       ],
       "subjects": [
         "FICTION",
@@ -8524,13 +8552,13 @@
       "url": "https://openlibrary.org/works/OL17610507W",
       "score": 4.348214,
       "votes": 112,
-      "interest": 320,
+      "interest": 321,
       "language": [
-        "fre",
-        "spa",
+        "chi",
         "ger",
+        "spa",
         "eng",
-        "chi"
+        "fre"
       ],
       "subjects": [
         "Fiction",
@@ -8599,7 +8627,7 @@
       "url": "https://openlibrary.org/works/OL16336633W",
       "score": 3.9104478,
       "votes": 335,
-      "interest": 7134,
+      "interest": 7137,
       "language": [
         "rus",
         "dut",
@@ -8717,7 +8745,7 @@
       "url": "https://openlibrary.org/works/OL76833W",
       "score": 3.6560283,
       "votes": 282,
-      "interest": 1958,
+      "interest": 1959,
       "language": [
         "dut",
         "cmn",
@@ -9013,16 +9041,16 @@
       "url": "https://openlibrary.org/works/OL5720022W",
       "score": 3.442623,
       "votes": 122,
-      "interest": 1070,
+      "interest": 1073,
       "language": [
-        "spa",
-        "kor",
-        "ger",
+        "rus",
+        "tha",
+        "dut",
+        "chi",
+        "tur",
         "vie",
-        "por",
-        "fre",
-        "pol",
-        "rus"
+        "ger",
+        "por"
       ],
       "subjects": [
         "series:Twilight",
@@ -9555,16 +9583,16 @@
       "url": "https://openlibrary.org/works/OL46881W",
       "score": 4.182243,
       "votes": 214,
-      "interest": 1837,
+      "interest": 1839,
       "language": [
-        "spa",
+        "rus",
+        "dut",
+        "chi",
+        "ita",
+        "heb",
         "ger",
         "por",
-        "fre",
-        "rus",
-        "gre",
-        "ita",
-        "dut"
+        "gre"
       ],
       "subjects": [
         "dichogamy",
@@ -9836,14 +9864,14 @@
       "url": "https://openlibrary.org/works/OL81600W",
       "score": 4.3076925,
       "votes": 26,
-      "interest": 487,
+      "interest": 491,
       "language": [
-        "spa",
+        "chi",
+        "ita",
         "ger",
         "por",
-        "ita",
-        "eng",
-        "chi"
+        "spa",
+        "eng"
       ],
       "subjects": [
         "Roland (Fictitious character : King)",
@@ -10622,7 +10650,7 @@
       "url": "https://openlibrary.org/works/OL134890W",
       "score": 4.071429,
       "votes": 14,
-      "interest": 421,
+      "interest": 422,
       "language": [
         "ger",
         "spa",
@@ -10840,6 +10868,44 @@
       "editionCount": 36
     },
     {
+      "id": "book:/works/OL27466W",
+      "title": "Unfinished Tales of Númenor and Middle-earth",
+      "author": "J.R.R. Tolkien · Christopher Tolkien",
+      "year": 1980,
+      "image": "https://covers.openlibrary.org/b/id/9293458-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL27466W",
+      "score": 3.9130435,
+      "votes": 23,
+      "interest": 205,
+      "language": [
+        "tur",
+        "heb",
+        "ger",
+        "por",
+        "spa",
+        "pol",
+        "eng",
+        "bul"
+      ],
+      "subjects": [
+        "English Fantasy fiction",
+        "Middle Earth (Imaginary place)",
+        "Open Library Staff Picks",
+        "Fiction",
+        "Fantasy fiction, English",
+        "Short stories",
+        "Fiction, fantasy, general",
+        "Fiction, short stories (single author)",
+        "Middle earth (imaginary place), fiction",
+        "Fiction, fantasy, epic",
+        "Fantasy fiction",
+        "Fiction, fantasy, short stories"
+      ],
+      "ebookAccess": "borrowable",
+      "editionCount": 62
+    },
+    {
       "id": "book:/works/OL3770466W",
       "title": "Betrayal in Bali",
       "author": "Sally Wentworth",
@@ -10913,44 +10979,6 @@
       "editionCount": 5
     },
     {
-      "id": "book:/works/OL27466W",
-      "title": "Unfinished Tales of Númenor and Middle-earth",
-      "author": "J.R.R. Tolkien · Christopher Tolkien",
-      "year": 1980,
-      "image": "https://covers.openlibrary.org/b/id/9293458-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL27466W",
-      "score": 4,
-      "votes": 20,
-      "interest": 184,
-      "language": [
-        "pol",
-        "por",
-        "ger",
-        "eng",
-        "bul",
-        "tur",
-        "spa",
-        "heb"
-      ],
-      "subjects": [
-        "English Fantasy fiction",
-        "Middle Earth (Imaginary place)",
-        "Open Library Staff Picks",
-        "Fiction",
-        "Fantasy fiction, English",
-        "Short stories",
-        "Fiction, fantasy, general",
-        "Fiction, short stories (single author)",
-        "Middle earth (imaginary place), fiction",
-        "Fiction, fantasy, epic",
-        "Fantasy fiction",
-        "Fiction, fantasy, short stories"
-      ],
-      "ebookAccess": "borrowable",
-      "editionCount": 62
-    },
-    {
       "id": "book:/works/OL3845148W",
       "title": "The Other Woman",
       "author": "Jessica Steele",
@@ -10994,6 +11022,40 @@
       "editionCount": 4
     },
     {
+      "id": "book:/works/OL2664916W",
+      "title": "The Bourne Identity",
+      "author": "Robert Ludlum",
+      "year": 1980,
+      "image": "https://covers.openlibrary.org/b/id/499340-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL2664916W",
+      "score": 3.2857144,
+      "votes": 7,
+      "interest": 167,
+      "language": [
+        "rus",
+        "chi",
+        "eng",
+        "ger"
+      ],
+      "subjects": [
+        "Terrorists, fiction",
+        "United States Intelligence officers, fiction",
+        "United States Central Intelligence Agency, fiction",
+        "Amnesia, fiction",
+        "Undercover operations, fiction",
+        "Fiction, thrillers, espionage",
+        "Fiction, action & adventure",
+        "United States, fiction",
+        "Jason Bourne (Fictitious character)",
+        "Fiction",
+        "Terrorists",
+        "United States. Central Intelligence Agency"
+      ],
+      "ebookAccess": "borrowable",
+      "editionCount": 19
+    },
+    {
       "id": "book:/works/OL14871979W",
       "title": "The Shadow of the Torturer",
       "author": "Gene Wolfe",
@@ -11014,40 +11076,6 @@
       ],
       "ebookAccess": "borrowable",
       "editionCount": 22
-    },
-    {
-      "id": "book:/works/OL2664916W",
-      "title": "The Bourne Identity",
-      "author": "Robert Ludlum",
-      "year": 1980,
-      "image": "https://covers.openlibrary.org/b/id/499340-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL2664916W",
-      "score": 3.2,
-      "votes": 5,
-      "interest": 158,
-      "language": [
-        "chi",
-        "eng",
-        "rus",
-        "ger"
-      ],
-      "subjects": [
-        "Terrorists, fiction",
-        "United States Intelligence officers, fiction",
-        "United States Central Intelligence Agency, fiction",
-        "Amnesia, fiction",
-        "Undercover operations, fiction",
-        "Fiction, thrillers, espionage",
-        "Fiction, action & adventure",
-        "United States, fiction",
-        "Jason Bourne (Fictitious character)",
-        "Fiction",
-        "Terrorists",
-        "United States. Central Intelligence Agency"
-      ],
-      "ebookAccess": "borrowable",
-      "editionCount": 19
     },
     {
       "id": "book:/works/OL11277303W",
@@ -11301,18 +11329,18 @@
       "image": "https://covers.openlibrary.org/b/id/6522230-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL62073W",
-      "score": 3.8243244,
-      "votes": 74,
-      "interest": 557,
+      "score": 3.84,
+      "votes": 75,
+      "interest": 560,
       "language": [
-        "san",
-        "kur",
-        "heb",
+        "rus",
+        "chi",
         "ara",
+        "san",
+        "heb",
+        "kur",
         "por",
-        "kor",
-        "fre",
-        "spa"
+        "kor"
       ],
       "subjects": [
         "Gaviotas",
@@ -11416,9 +11444,9 @@
       "interest": 434,
       "language": [
         "ger",
-        "fre",
+        "eng",
         "spa",
-        "eng"
+        "fre"
       ],
       "subjects": [
         "Hugo Award Winner",
@@ -11437,7 +11465,7 @@
         "Life on other planets"
       ],
       "ebookAccess": "borrowable",
-      "editionCount": 49
+      "editionCount": 50
     },
     {
       "id": "book:/works/OL272388W",

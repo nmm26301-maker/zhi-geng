@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T04:46:27.037Z",
+  "updatedAt": "2026-11-29T03:48:24.058Z",
   "year": 2026,
   "count": 32,
   "sources": [
@@ -51,7 +51,7 @@
       "type": "anime",
       "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212888-NhyvqPt5aIuJ.jpg",
       "year": 2026,
-      "score": 7.7,
+      "score": 7.8,
       "source": "AniList",
       "description": "Sin Yeong-U (a.k.a. Grid), an unlucky man in life and a low-level player in the popular VR game “Satisfy,” finds a powerful item that earns him a rare legendary class title: “Pagma’s Successor.” He’s now a skilled blacksmith who can forge unique weapons and equip the game’s most powerful gear. Grid resolves to use his new abilities to achieve fame and fortune, but as his very existence begins to stir up trouble in Satisfy, he realizes that life as a legend may be more than he bargained for….<br><br>\n\n(Source: Tapas, edited)<br><br>\n\n<i>Note: Tempal: Item no Chikara is streaming a week in advance of the TV broadcast on Prime Video and Crunchyroll beginning September 27th, 2026. Regular broadcasting began on October 2nd, 2026.</i>"
     },
@@ -68,18 +68,6 @@
       "description": "On the surface, Satoko has it all—she’s beautiful, the daughter of a nobleman, and at a prime age for marriage. Unfortunately, she is also quite ill and only has a short time left to live. Before she can secure a marriage that will redeem her worth in her family’s eyes, she finds herself the target of the mysterious assassin Shinpei, and her plans are put in jeopardy. In order to save herself, she makes a desperate proposal—of marriage! When it comes to love, however, Shinpei takes “until death do we part” seriously.<br>\n<br>\n(Source: VIZ Media)"
     },
     {
-      "id": "anilist:159042",
-      "title": "Reincarnated as a Sword Season 2",
-      "url": "https://anilist.co/anime/159042",
-      "category": "动漫",
-      "type": "anime",
-      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx159042-GGFwlDskc5vR.png",
-      "year": 2026,
-      "score": 7.5,
-      "source": "AniList",
-      "description": "The second season of <i>Tensei Shitara Ken Deshita</i>.<br><br>\n<i>Note: Each episode was streamed one week in advance of the TV broadcast starting on October 1, 2026 on Abema. Regular broadcasting began on October 8, 2026.</i>"
-    },
-    {
       "id": "anilist:191656",
       "title": "Even the Student Council Has Its Holes!",
       "url": "https://anilist.co/anime/191656",
@@ -90,6 +78,18 @@
       "score": 7.5,
       "source": "AniList",
       "description": "This is Fujinasu Academy, a private high school with top-achieving students located on the outskirts of town.\n<br><br>\nHigh School 1st-Year Ume Mizunoe has excellent grades in Japanese language class and has received multiple literary awards.\nHowever, his terrible grades in the sciences are affecting his ability to move up a grade. To avoid repeating a year, he becomes a member of the student council to improve his academic standing.\n<br><br>\nHowever, in the student council, he meets the charismatic yet sullen student council president Kotobuki Hisako, and the scary yet kind and refined treasurer, Arisu Terui. Other members include a cheeky and cute boy, Tan Otori, and Komaro Michinoku, the admin who's like a small abandoned cat. This is the start of a slapstick, heartful, rom-com about a busy student council full of cute, mismatched, and quirky students!\n<br><br>\n(Source: Even the Student Council Has Its Holes! Official Site)"
+    },
+    {
+      "id": "anilist:159042",
+      "title": "Reincarnated as a Sword Season 2",
+      "url": "https://anilist.co/anime/159042",
+      "category": "动漫",
+      "type": "anime",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx159042-GGFwlDskc5vR.png",
+      "year": 2026,
+      "score": 7.5,
+      "source": "AniList",
+      "description": "The second season of <i>Tensei Shitara Ken Deshita</i>.<br><br>\n<i>Note: Each episode was streamed one week in advance of the TV broadcast starting on October 1, 2026 on Abema. Regular broadcasting began on October 8, 2026.</i>"
     },
     {
       "id": "anilist:207329",
@@ -236,18 +236,6 @@
       "description": "Kathryn Stockett"
     },
     {
-      "id": "ol:/works/OL45346035W",
-      "title": "The Keeper",
-      "url": "https://openlibrary.org/works/OL45346035W",
-      "category": "书籍",
-      "type": "book",
-      "image": "https://covers.openlibrary.org/b/id/15248365-M.jpg",
-      "year": 2026,
-      "score": 3.3333333,
-      "source": "Open Library",
-      "description": "Ana Huang"
-    },
-    {
       "id": "ol:/works/OL44870937W",
       "title": "My Husband's Wife",
       "url": "https://openlibrary.org/works/OL44870937W",
@@ -258,6 +246,18 @@
       "score": 4.25,
       "source": "Open Library",
       "description": "Alice Feeney"
+    },
+    {
+      "id": "ol:/works/OL45346035W",
+      "title": "The Keeper",
+      "url": "https://openlibrary.org/works/OL45346035W",
+      "category": "书籍",
+      "type": "book",
+      "image": "https://covers.openlibrary.org/b/id/15248365-M.jpg",
+      "year": 2026,
+      "score": 3.3333333,
+      "source": "Open Library",
+      "description": "Ana Huang"
     },
     {
       "id": "ol:/works/OL45084051W",
@@ -296,18 +296,6 @@
       "description": "Elle Kennedy"
     },
     {
-      "id": "ol:/works/OL44063672W",
-      "title": "When I Kill You",
-      "url": "https://openlibrary.org/works/OL44063672W",
-      "category": "书籍",
-      "type": "book",
-      "image": "https://covers.openlibrary.org/b/id/15125665-M.jpg",
-      "year": 2026,
-      "score": 4.6666665,
-      "source": "Open Library",
-      "description": "B.A. Paris"
-    },
-    {
       "id": "ol:/works/OL45607440W",
       "title": "The Wild Zone",
       "url": "https://openlibrary.org/works/OL45607440W",
@@ -318,6 +306,18 @@
       "score": 0,
       "source": "Open Library",
       "description": "Rick Riordan、Annabelle Oh"
+    },
+    {
+      "id": "ol:/works/OL44063672W",
+      "title": "When I Kill You",
+      "url": "https://openlibrary.org/works/OL44063672W",
+      "category": "书籍",
+      "type": "book",
+      "image": "https://covers.openlibrary.org/b/id/15125665-M.jpg",
+      "year": 2026,
+      "score": 4.6666665,
+      "source": "Open Library",
+      "description": "B.A. Paris"
     },
     {
       "id": "ol:/works/OL45064293W",
