@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T03:48:37.642Z",
+  "updatedAt": "2026-11-30T04:18:09.365Z",
   "source": "Open Library / Project Gutenberg",
   "yearCount": 15,
   "count": 381,
@@ -1570,7 +1570,7 @@
       "url": "https://openlibrary.org/works/OL42975424W",
       "score": 3.612903,
       "votes": 93,
-      "interest": 4046,
+      "interest": 4050,
       "language": [
         "eng"
       ],
@@ -3176,13 +3176,13 @@
       "image": "https://covers.openlibrary.org/b/id/13198561-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL34224558W",
-      "score": 3.3333333,
-      "votes": 21,
-      "interest": 1473,
+      "score": 3.3181818,
+      "votes": 22,
+      "interest": 1542,
       "language": [
-        "fre",
-        "por",
         "ger",
+        "por",
+        "fre",
         "eng"
       ],
       "subjects": [
@@ -4003,16 +4003,16 @@
       "url": "https://openlibrary.org/works/OL21745884W",
       "score": 4.536946,
       "votes": 203,
-      "interest": 1572,
+      "interest": 1585,
       "language": [
-        "fre",
-        "kor",
-        "por",
-        "ger",
         "dut",
+        "fin",
+        "tur",
+        "ger",
+        "por",
+        "kor",
         "spa",
-        "eng",
-        "fin"
+        "eng"
       ],
       "subjects": [
         "hard science-fiction",
@@ -6127,18 +6127,18 @@
       "image": "https://covers.openlibrary.org/b/id/8747160-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL20068530W",
-      "score": 3.9179103,
-      "votes": 134,
-      "interest": 5572,
+      "score": 3.925926,
+      "votes": 135,
+      "interest": 5635,
       "language": [
+        "chi",
         "tur",
+        "heb",
+        "ger",
+        "por",
         "spa",
         "pol",
-        "por",
-        "ger",
-        "eng",
-        "heb",
-        "chi"
+        "eng"
       ],
       "subjects": [
         "Fiction, romance, contemporary, suspense",
@@ -8824,11 +8824,11 @@
       "url": "https://openlibrary.org/works/OL554620W",
       "score": 3.8444445,
       "votes": 45,
-      "interest": 1884,
+      "interest": 1895,
       "language": [
         "pol",
-        "dut",
         "chi",
+        "dut",
         "eng"
       ],
       "subjects": [
@@ -9762,14 +9762,14 @@
       "votes": 23,
       "interest": 520,
       "language": [
-        "spa",
-        "por",
-        "fre",
         "rus",
-        "pol",
-        "ita",
         "dut",
-        "und"
+        "ita",
+        "por",
+        "und",
+        "spa",
+        "pol",
+        "eng"
       ],
       "subjects": [
         "cuckoo clocks",
@@ -10638,7 +10638,7 @@
         "18.05 English literature"
       ],
       "ebookAccess": "borrowable",
-      "editionCount": 92
+      "editionCount": 93
     },
     {
       "id": "book:/works/OL134890W",
@@ -11465,7 +11465,7 @@
         "Life on other planets"
       ],
       "ebookAccess": "borrowable",
-      "editionCount": 50
+      "editionCount": 51
     },
     {
       "id": "book:/works/OL272388W",
@@ -11594,16 +11594,16 @@
       "url": "https://openlibrary.org/works/OL472594W",
       "score": 4.090909,
       "votes": 11,
-      "interest": 226,
+      "interest": 229,
       "language": [
-        "fre",
-        "vie",
-        "spa",
-        "ita",
-        "und",
         "dut",
+        "chi",
+        "vie",
+        "ita",
         "ger",
-        "eng"
+        "por",
+        "und",
+        "spa"
       ],
       "subjects": [
         "Fiction",
@@ -11621,7 +11621,7 @@
         "English Detective and mystery stories"
       ],
       "ebookAccess": "borrowable",
-      "editionCount": 103
+      "editionCount": 104
     },
     {
       "id": "book:/works/OL500177W",
