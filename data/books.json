@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T04:18:09.365Z",
+  "updatedAt": "2026-12-01T11:55:48.692Z",
   "source": "Open Library / Project Gutenberg",
   "yearCount": 15,
   "count": 381,
@@ -948,14 +948,14 @@
       "image": "https://covers.openlibrary.org/b/id/14826089-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL41943074W",
-      "score": 4.394737,
-      "votes": 38,
-      "interest": 1100,
+      "score": 4.414634,
+      "votes": 41,
+      "interest": 1123,
       "language": [
-        "spa",
-        "dut",
         "ger",
-        "eng"
+        "eng",
+        "dut",
+        "spa"
       ],
       "subjects": [
         "American literature",
@@ -2752,7 +2752,7 @@
       "url": "https://openlibrary.org/works/OL28607665W",
       "score": 3.7058823,
       "votes": 17,
-      "interest": 394,
+      "interest": 395,
       "language": [
         "eng"
       ],
@@ -3604,6 +3604,35 @@
       "editionCount": 15
     },
     {
+      "id": "book:/works/OL31191485W",
+      "title": "The Inmate",
+      "author": "Freida McFadden",
+      "year": 2022,
+      "image": "https://covers.openlibrary.org/b/id/15286988-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL31191485W",
+      "score": 4.375,
+      "votes": 8,
+      "interest": 531,
+      "language": [
+        "eng",
+        "dut",
+        "spa"
+      ],
+      "subjects": [
+        "Thriller",
+        "Mystery",
+        "Mystery Thriller",
+        "Fiction",
+        "Suspense",
+        "Psychological Thriller",
+        "Crime",
+        "Adult"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 7
+    },
+    {
       "id": "book:/works/OL25960185W",
       "title": "Every Summer After",
       "author": "Carley Fortune",
@@ -3626,33 +3655,6 @@
       ],
       "ebookAccess": "no_ebook",
       "editionCount": 9
-    },
-    {
-      "id": "book:/works/OL31191485W",
-      "title": "The Inmate",
-      "author": "Freida McFadden",
-      "year": 2022,
-      "image": "https://covers.openlibrary.org/b/id/15125020-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL31191485W",
-      "score": 4.6,
-      "votes": 5,
-      "interest": 492,
-      "language": [
-        "spa",
-        "eng"
-      ],
-      "subjects": [
-        "Thriller",
-        "Mystery",
-        "Mystery Thriller",
-        "Fiction",
-        "Suspense",
-        "Psychological Thriller",
-        "Crime"
-      ],
-      "ebookAccess": "no_ebook",
-      "editionCount": 6
     },
     {
       "id": "book:/works/OL28020413W",
@@ -3796,7 +3798,7 @@
       "url": "https://openlibrary.org/works/OL24178205W",
       "score": 4.1292777,
       "votes": 263,
-      "interest": 9670,
+      "interest": 9675,
       "language": [
         "dut",
         "ita",
@@ -5235,9 +5237,9 @@
       "image": "https://covers.openlibrary.org/b/id/13156188-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL20646061W",
-      "score": 4.056701,
-      "votes": 194,
-      "interest": 6812,
+      "score": 4.0615387,
+      "votes": 195,
+      "interest": 6832,
       "language": [
         "dut",
         "tur",
@@ -6092,9 +6094,9 @@
       "image": "https://covers.openlibrary.org/b/id/8361789-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL17850410W",
-      "score": 4,
-      "votes": 177,
-      "interest": 5969,
+      "score": 4.005618,
+      "votes": 178,
+      "interest": 5980,
       "language": [
         "dut",
         "eng",
@@ -10106,6 +10108,32 @@
       "editionCount": 38
     },
     {
+      "id": "book:/works/OL72340W",
+      "title": "The Stepsister",
+      "author": "Robert Lawrence Stine",
+      "year": 1990,
+      "image": "https://covers.openlibrary.org/b/id/5004417-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL72340W",
+      "score": 4.230769,
+      "votes": 13,
+      "interest": 301,
+      "language": [
+        "ger",
+        "eng"
+      ],
+      "subjects": [
+        "collectionID:FearStreet",
+        "Ghost stories",
+        "Children's fiction",
+        "Mystery and detective stories",
+        "Sisters, fiction",
+        "Horror stories"
+      ],
+      "ebookAccess": "printdisabled",
+      "editionCount": 11
+    },
+    {
       "id": "book:/works/OL72282W",
       "title": "Haunted",
       "author": "Robert Lawrence Stine",
@@ -10128,32 +10156,6 @@
       ],
       "ebookAccess": "printdisabled",
       "editionCount": 7
-    },
-    {
-      "id": "book:/works/OL72340W",
-      "title": "The Stepsister",
-      "author": "Robert Lawrence Stine",
-      "year": 1990,
-      "image": "https://covers.openlibrary.org/b/id/5004417-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL72340W",
-      "score": 4.230769,
-      "votes": 13,
-      "interest": 294,
-      "language": [
-        "ger",
-        "eng"
-      ],
-      "subjects": [
-        "collectionID:FearStreet",
-        "Ghost stories",
-        "Children's fiction",
-        "Mystery and detective stories",
-        "Sisters, fiction",
-        "Horror stories"
-      ],
-      "ebookAccess": "printdisabled",
-      "editionCount": 11
     },
     {
       "id": "book:/works/OL134880W",
@@ -11443,9 +11445,9 @@
       "votes": 101,
       "interest": 434,
       "language": [
-        "ger",
         "eng",
         "spa",
+        "ger",
         "fre"
       ],
       "subjects": [
