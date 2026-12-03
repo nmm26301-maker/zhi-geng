@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-02T18:17:55.398Z",
+  "updatedAt": "2026-12-03T22:09:27.777Z",
   "source": "Open Library / Project Gutenberg",
   "yearCount": 15,
-  "count": 383,
+  "count": 385,
   "items": [
     {
       "id": "book:/works/OL45106188W",
@@ -512,6 +512,35 @@
       "editionCount": 1
     },
     {
+      "id": "book:/works/OL46186529W",
+      "title": "O Erro...",
+      "author": "Bruno Gemin",
+      "year": 2026,
+      "image": "https://covers.openlibrary.org/b/id/15273913-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL46186529W",
+      "score": 0,
+      "votes": 0,
+      "interest": 8,
+      "language": [
+        "por"
+      ],
+      "subjects": [
+        "Science fiction",
+        "Mystery",
+        "Fiction",
+        "Suspense",
+        "Fantasy",
+        "Adventure",
+        "Brazilian literature",
+        "Mundo Torajo",
+        "Algorithomus",
+        "O Erro"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 1
+    },
+    {
       "id": "book:/works/OL44983777W",
       "title": "It's Not Her",
       "author": "Mary Kubica",
@@ -1006,7 +1035,7 @@
       "url": "https://openlibrary.org/works/OL42770100W",
       "score": 4.431818,
       "votes": 44,
-      "interest": 1058,
+      "interest": 1072,
       "language": [
         "eng"
       ],
@@ -3816,7 +3845,7 @@
       "url": "https://openlibrary.org/works/OL27310398W",
       "score": 3.569364,
       "votes": 346,
-      "interest": 13040,
+      "interest": 13047,
       "language": [
         "eng",
         "spa",
@@ -3956,7 +3985,7 @@
       "url": "https://openlibrary.org/works/OL24542623W",
       "score": 3.78481,
       "votes": 79,
-      "interest": 3671,
+      "interest": 3679,
       "language": [
         "eng"
       ],
@@ -4937,13 +4966,13 @@
       "image": "https://covers.openlibrary.org/b/id/10226290-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL20893680W",
-      "score": 4.347826,
-      "votes": 69,
-      "interest": 541,
+      "score": 4.338028,
+      "votes": 71,
+      "interest": 556,
       "language": [
         "ita",
-        "spa",
-        "eng"
+        "eng",
+        "spa"
       ],
       "subjects": [
         "form:novel",
@@ -4970,7 +4999,7 @@
       "url": "https://openlibrary.org/works/OL20758187W",
       "score": 4.3,
       "votes": 20,
-      "interest": 539,
+      "interest": 542,
       "language": [
         "eng"
       ],
@@ -5570,10 +5599,10 @@
       "url": "https://openlibrary.org/works/OL20140528W",
       "score": 4.42,
       "votes": 50,
-      "interest": 738,
+      "interest": 741,
       "language": [
-        "spa",
-        "eng"
+        "eng",
+        "spa"
       ],
       "subjects": [
         "Middle school and Teenage life",
@@ -5725,6 +5754,39 @@
       "editionCount": 20
     },
     {
+      "id": "book:/works/OL20783698W",
+      "title": "On Earth We're Briefly Gorgeous",
+      "author": "Ocean Vuong",
+      "year": 2019,
+      "image": "https://covers.openlibrary.org/b/id/10030425-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL20783698W",
+      "score": 4.2352943,
+      "votes": 34,
+      "interest": 552,
+      "language": [
+        "eng"
+      ],
+      "subjects": [
+        "Fiction, coming of age",
+        "Mothers and sons, fiction",
+        "Fiction, cultural heritage",
+        "LGBTQ novels",
+        "Stonewall Book Awards",
+        "nyt:hardcover-fiction=2019-06-23",
+        "New York Times bestseller",
+        "New York Times reviewed",
+        "Vietnamese Americans",
+        "Fiction",
+        "Adult child abuse victims",
+        "Coming out (Sexual orientation)",
+        "Children of prostitutes",
+        "Schizophrenics"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 14
+    },
+    {
       "id": "book:/works/OL20485895W",
       "title": "The Queen of Nothing",
       "author": "Holly Black",
@@ -5757,39 +5819,6 @@
       ],
       "ebookAccess": "no_ebook",
       "editionCount": 9
-    },
-    {
-      "id": "book:/works/OL20783698W",
-      "title": "On Earth We're Briefly Gorgeous",
-      "author": "Ocean Vuong",
-      "year": 2019,
-      "image": "https://covers.openlibrary.org/b/id/10030425-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL20783698W",
-      "score": 4.212121,
-      "votes": 33,
-      "interest": 545,
-      "language": [
-        "eng"
-      ],
-      "subjects": [
-        "Fiction, coming of age",
-        "Mothers and sons, fiction",
-        "Fiction, cultural heritage",
-        "LGBTQ novels",
-        "Stonewall Book Awards",
-        "nyt:hardcover-fiction=2019-06-23",
-        "New York Times bestseller",
-        "New York Times reviewed",
-        "Vietnamese Americans",
-        "Fiction",
-        "Adult child abuse victims",
-        "Coming out (Sexual orientation)",
-        "Children of prostitutes",
-        "Schizophrenics"
-      ],
-      "ebookAccess": "no_ebook",
-      "editionCount": 14
     },
     {
       "id": "book:/works/OL20128158W",
@@ -7128,18 +7157,18 @@
       "image": "https://covers.openlibrary.org/b/id/7434883-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL17356883W",
-      "score": 4.1363635,
-      "votes": 88,
-      "interest": 2066,
+      "score": 4.1460676,
+      "votes": 89,
+      "interest": 2086,
       "language": [
+        "pol",
+        "fre",
+        "por",
+        "eng",
+        "spa",
         "chi",
         "tur",
-        "ger",
-        "por",
-        "spa",
-        "pol",
-        "eng",
-        "fre"
+        "ger"
       ],
       "subjects": [
         "Love & Romance",
@@ -7850,16 +7879,16 @@
       "url": "https://openlibrary.org/works/OL15719630W",
       "score": 3.99095,
       "votes": 221,
-      "interest": 2243,
+      "interest": 2249,
       "language": [
-        "dut",
-        "tur",
-        "heb",
-        "por",
-        "spa",
         "pol",
-        "swe",
-        "eng"
+        "heb",
+        "fre",
+        "por",
+        "dut",
+        "eng",
+        "spa",
+        "swe"
       ],
       "subjects": [
         "New York Times bestseller",
@@ -8277,6 +8306,44 @@
       "editionCount": 4
     },
     {
+      "id": "book:/works/OL15518787W",
+      "title": "The Hunger Games Trilogy (Hunger Games / Catching Fire / Mockingjay)",
+      "author": "Suzanne Collins",
+      "year": 2010,
+      "image": "https://covers.openlibrary.org/b/id/12878880-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL15518787W",
+      "score": 4.5,
+      "votes": 22,
+      "interest": 524,
+      "language": [
+        "pol",
+        "ita",
+        "eng",
+        "spa",
+        "cat",
+        "ger"
+      ],
+      "subjects": [
+        "Romance",
+        "Drama",
+        "Young adult fiction",
+        "Television game shows",
+        "Dystopian",
+        "Girls",
+        "Fiction",
+        "Science fiction",
+        "Interpersonal relations",
+        "Dystopias",
+        "Survival Stories",
+        "Self-Esteem & Self-Reliance",
+        "Action & Adventure",
+        "Insurgency"
+      ],
+      "ebookAccess": "borrowable",
+      "editionCount": 29
+    },
+    {
       "id": "book:/works/OL15414803W",
       "title": "The Scorch Trials",
       "author": "James Dashner",
@@ -8309,44 +8376,6 @@
       ],
       "ebookAccess": "borrowable",
       "editionCount": 13
-    },
-    {
-      "id": "book:/works/OL15518787W",
-      "title": "The Hunger Games Trilogy (Hunger Games / Catching Fire / Mockingjay)",
-      "author": "Suzanne Collins",
-      "year": 2010,
-      "image": "https://covers.openlibrary.org/b/id/12878880-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL15518787W",
-      "score": 4.4761906,
-      "votes": 21,
-      "interest": 487,
-      "language": [
-        "pol",
-        "ger",
-        "cat",
-        "spa",
-        "eng",
-        "ita"
-      ],
-      "subjects": [
-        "Romance",
-        "Drama",
-        "Young adult fiction",
-        "Television game shows",
-        "Dystopian",
-        "Girls",
-        "Fiction",
-        "Science fiction",
-        "Interpersonal relations",
-        "Dystopias",
-        "Survival Stories",
-        "Self-Esteem & Self-Reliance",
-        "Action & Adventure",
-        "Insurgency"
-      ],
-      "ebookAccess": "borrowable",
-      "editionCount": 29
     },
     {
       "id": "book:/works/OL15168588W",
@@ -9088,6 +9117,41 @@
       "editionCount": 17
     },
     {
+      "id": "book:/works/OL8464993W",
+      "title": "The Viscount Who Loved Me",
+      "author": "Julia Quinn",
+      "year": 2000,
+      "image": "https://covers.openlibrary.org/b/id/492893-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL8464993W",
+      "score": 4.4130435,
+      "votes": 46,
+      "interest": 1076,
+      "language": [
+        "eng",
+        "spa",
+        "chi"
+      ],
+      "subjects": [
+        "Fiction, Romance, Historical, Regency",
+        "Social life and customs, fiction",
+        "Manners and customs, fiction",
+        "Sisters, fiction",
+        "Londres (Inglaterra)",
+        "Novela",
+        "Hermanas",
+        "nyt:trade-fiction-paperback=2021-05-16",
+        "New York Times bestseller",
+        "Marriage, fiction",
+        "nyt:mass-market-monthly=2022-05-08",
+        "Man-woman relationsips,, fiction",
+        "Fiction, romance, historical, regency & georgian",
+        "England, fiction"
+      ],
+      "ebookAccess": "borrowable",
+      "editionCount": 27
+    },
+    {
       "id": "book:/works/OL5720022W",
       "title": "Breaking Dawn",
       "author": "Stephenie Meyer",
@@ -9126,41 +9190,6 @@
       ],
       "ebookAccess": "borrowable",
       "editionCount": 90
-    },
-    {
-      "id": "book:/works/OL8464993W",
-      "title": "The Viscount Who Loved Me",
-      "author": "Julia Quinn",
-      "year": 2000,
-      "image": "https://covers.openlibrary.org/b/id/492893-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL8464993W",
-      "score": 4.4130435,
-      "votes": 46,
-      "interest": 1056,
-      "language": [
-        "spa",
-        "chi",
-        "eng"
-      ],
-      "subjects": [
-        "Fiction, Romance, Historical, Regency",
-        "Social life and customs, fiction",
-        "Manners and customs, fiction",
-        "Sisters, fiction",
-        "Londres (Inglaterra)",
-        "Novela",
-        "Hermanas",
-        "nyt:trade-fiction-paperback=2021-05-16",
-        "New York Times bestseller",
-        "Marriage, fiction",
-        "nyt:mass-market-monthly=2022-05-08",
-        "Man-woman relationsips,, fiction",
-        "Fiction, romance, historical, regency & georgian",
-        "England, fiction"
-      ],
-      "ebookAccess": "borrowable",
-      "editionCount": 27
     },
     {
       "id": "book:/works/OL784051W",
@@ -9994,12 +10023,12 @@
       "url": "https://openlibrary.org/works/OL2919959W",
       "score": 4.3488374,
       "votes": 43,
-      "interest": 408,
+      "interest": 414,
       "language": [
+        "eng",
         "fre",
-        "jpn",
         "spa",
-        "eng"
+        "jpn"
       ],
       "subjects": [
         "Reading Level-Grade 9",
@@ -10629,13 +10658,13 @@
       "url": "https://openlibrary.org/works/OL3501723W",
       "score": 3.784091,
       "votes": 88,
-      "interest": 452,
+      "interest": 454,
       "language": [
         "fre",
-        "ger",
-        "spa",
+        "per",
         "eng",
-        "per"
+        "spa",
+        "ger"
       ],
       "subjects": [
         "travel",
@@ -11711,6 +11740,46 @@
       ],
       "ebookAccess": "borrowable",
       "editionCount": 37
+    },
+    {
+      "id": "book:/works/OL7923819W",
+      "title": "The Day of the Jackal",
+      "author": "Frederick Forsyth",
+      "year": 1970,
+      "image": "https://covers.openlibrary.org/b/id/77394-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL7923819W",
+      "score": 4.25,
+      "votes": 20,
+      "interest": 188,
+      "language": [
+        "heb",
+        "jpn",
+        "fre",
+        "por",
+        "dut",
+        "eng",
+        "ita",
+        "spa"
+      ],
+      "subjects": [
+        "Fiction",
+        "Literature",
+        "Assassination attempts",
+        "Assassins",
+        "Attempted assassination",
+        "France, fiction",
+        "Fiction, espionage",
+        "Fiction, historical",
+        "Fiction, thrillers, espionage",
+        "Fiction, historical, general",
+        "Fiction, mystery & detective, general",
+        "Historical fiction",
+        "Espionage/Intrigue",
+        "Fiction - Espionage / Thriller"
+      ],
+      "ebookAccess": "borrowable",
+      "editionCount": 113
     },
     {
       "id": "book:/works/OL13977W",
