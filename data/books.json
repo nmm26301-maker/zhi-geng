@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T11:34:47.556Z",
+  "updatedAt": "2026-12-05T04:28:31.002Z",
   "source": "Open Library / Project Gutenberg",
   "yearCount": 15,
   "count": 385,
@@ -3344,12 +3344,12 @@
       "image": "https://covers.openlibrary.org/b/id/13291765-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL28181491W",
-      "score": 3.7826087,
-      "votes": 23,
-      "interest": 987,
+      "score": 3.72,
+      "votes": 25,
+      "interest": 1067,
       "language": [
-        "spa",
-        "eng"
+        "eng",
+        "spa"
       ],
       "subjects": [
         "Romance",
@@ -3808,13 +3808,13 @@
       "image": "https://covers.openlibrary.org/b/id/12940491-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL24390422W",
-      "score": 3.8056426,
-      "votes": 319,
-      "interest": 15458,
+      "score": 3.8068535,
+      "votes": 321,
+      "interest": 15525,
       "language": [
         "eng",
-        "spa",
-        "fre"
+        "fre",
+        "spa"
       ],
       "subjects": [
         "Fiction, romance, multicultural & interracial",
@@ -7119,16 +7119,16 @@
       "image": "https://covers.openlibrary.org/b/id/7894142-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL17610986W",
-      "score": 4.361111,
-      "votes": 144,
-      "interest": 2338,
+      "score": 4.365517,
+      "votes": 145,
+      "interest": 2357,
       "language": [
-        "dut",
+        "eng",
         "ger",
         "spa",
-        "pol",
-        "eng",
-        "fre"
+        "dut",
+        "fre",
+        "pol"
       ],
       "subjects": [
         "Juvenile fiction",
@@ -7765,10 +7765,10 @@
       "url": "https://openlibrary.org/works/OL20002259W",
       "score": 4.266667,
       "votes": 15,
-      "interest": 491,
+      "interest": 494,
       "language": [
-        "spa",
-        "eng"
+        "eng",
+        "spa"
       ],
       "subjects": [
         "Schools",
