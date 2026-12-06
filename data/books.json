@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T04:28:31.002Z",
+  "updatedAt": "2026-12-06T04:02:02.892Z",
   "source": "Open Library / Project Gutenberg",
   "yearCount": 15,
   "count": 385,
@@ -2027,8 +2027,8 @@
         "nyt:combined-print-and-e-book-fiction=2024-02-25",
         "New York Times bestseller"
       ],
-      "ebookAccess": "no_ebook",
-      "editionCount": 5
+      "ebookAccess": "printdisabled",
+      "editionCount": 6
     },
     {
       "id": "book:/works/OL37575890W",
@@ -2219,6 +2219,36 @@
       "editionCount": 3
     },
     {
+      "id": "book:/works/OL37583785W",
+      "title": "Play Along",
+      "author": "Liz Tomforde",
+      "year": 2024,
+      "image": "https://covers.openlibrary.org/b/id/15217081-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL37583785W",
+      "score": 5,
+      "votes": 1,
+      "interest": 111,
+      "language": [
+        "eng",
+        "spa"
+      ],
+      "subjects": [
+        "Romance",
+        "Sports Romance",
+        "Sports",
+        "Contemporary",
+        "Contemporary Romance",
+        "Baseball players",
+        "Baseball",
+        "Serie:Windy_City",
+        "Fiction",
+        "Fake dating"
+      ],
+      "ebookAccess": "printdisabled",
+      "editionCount": 4
+    },
+    {
       "id": "book:/works/OL37588865W",
       "title": "続・森崎書店の日々",
       "author": "Satoshi Yagisawa",
@@ -2297,36 +2327,6 @@
       ],
       "ebookAccess": "no_ebook",
       "editionCount": 5
-    },
-    {
-      "id": "book:/works/OL37583785W",
-      "title": "Play Along",
-      "author": "Liz Tomforde",
-      "year": 2024,
-      "image": "https://covers.openlibrary.org/b/id/15148767-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL37583785W",
-      "score": 5,
-      "votes": 1,
-      "interest": 104,
-      "language": [
-        "spa",
-        "eng"
-      ],
-      "subjects": [
-        "Romance",
-        "Sports Romance",
-        "Sports",
-        "Fake Dating",
-        "Contemporary",
-        "Contemporary Romance",
-        "Baseball players",
-        "Baseball",
-        "Serie:Windy_City",
-        "Fiction"
-      ],
-      "ebookAccess": "no_ebook",
-      "editionCount": 4
     },
     {
       "id": "book:/works/OL37567597W",
@@ -2409,6 +2409,34 @@
       "editionCount": 13
     },
     {
+      "id": "book:/works/OL34028551W",
+      "title": "Iron Flame",
+      "author": "Rebecca Yarros",
+      "year": 2023,
+      "image": "https://covers.openlibrary.org/b/id/14405746-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL34028551W",
+      "score": 4.3265305,
+      "votes": 49,
+      "interest": 1211,
+      "language": [
+        "eng",
+        "spa",
+        "fre",
+        "ger"
+      ],
+      "subjects": [
+        "nyt:combined-print-and-e-book-fiction=2023-11-26",
+        "New York Times bestseller",
+        "Fiction, fantasy, action & adventure",
+        "Fiction, fantasy, dragons & mythical creatures",
+        "Fiction, fantasy, epic",
+        "Serie:The_Empyrean"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 14
+    },
+    {
       "id": "book:/works/OL29330646W",
       "title": "King of Pride",
       "author": "Ana Huang",
@@ -2441,34 +2469,6 @@
       ],
       "ebookAccess": "no_ebook",
       "editionCount": 5
-    },
-    {
-      "id": "book:/works/OL34028551W",
-      "title": "Iron Flame",
-      "author": "Rebecca Yarros",
-      "year": 2023,
-      "image": "https://covers.openlibrary.org/b/id/14405746-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL34028551W",
-      "score": 4.266667,
-      "votes": 45,
-      "interest": 1163,
-      "language": [
-        "fre",
-        "spa",
-        "ger",
-        "eng"
-      ],
-      "subjects": [
-        "nyt:combined-print-and-e-book-fiction=2023-11-26",
-        "New York Times bestseller",
-        "Fiction, fantasy, action & adventure",
-        "Fiction, fantasy, dragons & mythical creatures",
-        "Fiction, fantasy, epic",
-        "Serie:The_Empyrean"
-      ],
-      "ebookAccess": "no_ebook",
-      "editionCount": 14
     },
     {
       "id": "book:/works/OL35718442W",
@@ -3845,7 +3845,7 @@
       "url": "https://openlibrary.org/works/OL27310398W",
       "score": 3.569364,
       "votes": 346,
-      "interest": 13047,
+      "interest": 13095,
       "language": [
         "eng",
         "spa",
@@ -3985,7 +3985,7 @@
       "url": "https://openlibrary.org/works/OL24542623W",
       "score": 3.78481,
       "votes": 79,
-      "interest": 3679,
+      "interest": 3700,
       "language": [
         "eng"
       ],
@@ -4605,6 +4605,46 @@
       "editionCount": 15
     },
     {
+      "id": "book:/works/OL20716197W",
+      "title": "The Ballad of Songbirds and Snakes",
+      "author": "Suzanne Collins",
+      "year": 2020,
+      "image": "https://covers.openlibrary.org/b/id/14421833-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL20716197W",
+      "score": 4.2244897,
+      "votes": 49,
+      "interest": 1750,
+      "language": [
+        "eng",
+        "rum",
+        "ger",
+        "spa",
+        "por",
+        "dut",
+        "cat",
+        "tur"
+      ],
+      "subjects": [
+        "Snow",
+        "Panem",
+        "Hunger Games",
+        "Young adult fiction, science fiction, general",
+        "Young adult fiction, action & adventure, survival stories",
+        "Young adult fiction, dystopian",
+        "The Ballad Of Songbirds And Snakes",
+        "New York Times reviewed",
+        "Science fiction",
+        "Serie:The_Hunger_Games",
+        "Juegos del hambre",
+        "Interpersonal relations",
+        "Juvenile fiction",
+        "Television programs"
+      ],
+      "ebookAccess": "printdisabled",
+      "editionCount": 34
+    },
+    {
       "id": "book:/works/OL21692056W",
       "title": "The Inheritance Games",
       "author": "Jennifer Lynn Barnes",
@@ -4633,46 +4673,6 @@
       ],
       "ebookAccess": "no_ebook",
       "editionCount": 15
-    },
-    {
-      "id": "book:/works/OL20716197W",
-      "title": "The Ballad of Songbirds and Snakes",
-      "author": "Suzanne Collins",
-      "year": 2020,
-      "image": "https://covers.openlibrary.org/b/id/14421833-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL20716197W",
-      "score": 4.2244897,
-      "votes": 49,
-      "interest": 1632,
-      "language": [
-        "por",
-        "ger",
-        "dut",
-        "cat",
-        "spa",
-        "eng",
-        "heb",
-        "rum"
-      ],
-      "subjects": [
-        "Snow",
-        "Panem",
-        "Hunger Games",
-        "Young adult fiction, science fiction, general",
-        "Young adult fiction, action & adventure, survival stories",
-        "Young adult fiction, dystopian",
-        "The Ballad Of Songbirds And Snakes",
-        "New York Times reviewed",
-        "Science fiction",
-        "Serie:The_Hunger_Games",
-        "Juegos del hambre",
-        "Interpersonal relations",
-        "Juvenile fiction",
-        "Television programs"
-      ],
-      "ebookAccess": "printdisabled",
-      "editionCount": 34
     },
     {
       "id": "book:/works/OL24633409W",
@@ -5132,9 +5132,10 @@
       "url": "https://openlibrary.org/works/OL20768985W",
       "score": 3.5,
       "votes": 6,
-      "interest": 406,
+      "interest": 410,
       "language": [
-        "eng"
+        "eng",
+        "ger"
       ],
       "subjects": [
         "Romance",
@@ -5148,7 +5149,42 @@
         "collection:Name"
       ],
       "ebookAccess": "no_ebook",
-      "editionCount": 6
+      "editionCount": 7
+    },
+    {
+      "id": "book:/works/OL20793817W",
+      "title": "Anxious People",
+      "author": "Fredrik Backman",
+      "year": 2020,
+      "image": "https://covers.openlibrary.org/b/id/10087939-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL20793817W",
+      "score": 4.3333335,
+      "votes": 24,
+      "interest": 396,
+      "language": [
+        "eng",
+        "spa",
+        "ger"
+      ],
+      "subjects": [
+        "nyt:combined-print-and-e-book-fiction=2020-09-27",
+        "New York Times bestseller",
+        "Fiction, humorous",
+        "Sweden, fiction",
+        "Fiction, humorous, general",
+        "nyt:trade-fiction-paperback=2021-07-25",
+        "Germanic literature",
+        "Hostages",
+        "Fiction",
+        "Married people",
+        "Real estate agents",
+        "Otages",
+        "Romans, nouvelles",
+        "Couples mariés"
+      ],
+      "ebookAccess": "printdisabled",
+      "editionCount": 16
     },
     {
       "id": "book:/works/OL22670634W",
@@ -5182,41 +5218,6 @@
       ],
       "ebookAccess": "no_ebook",
       "editionCount": 15
-    },
-    {
-      "id": "book:/works/OL20793817W",
-      "title": "Anxious People",
-      "author": "Fredrik Backman",
-      "year": 2020,
-      "image": "https://covers.openlibrary.org/b/id/10087939-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL20793817W",
-      "score": 4.3333335,
-      "votes": 24,
-      "interest": 386,
-      "language": [
-        "spa",
-        "ger",
-        "eng"
-      ],
-      "subjects": [
-        "nyt:combined-print-and-e-book-fiction=2020-09-27",
-        "New York Times bestseller",
-        "Fiction, humorous",
-        "Sweden, fiction",
-        "Fiction, humorous, general",
-        "nyt:trade-fiction-paperback=2021-07-25",
-        "Germanic literature",
-        "Hostages",
-        "Fiction",
-        "Married people",
-        "Real estate agents",
-        "Otages",
-        "Romans, nouvelles",
-        "Couples mariés"
-      ],
-      "ebookAccess": "no_ebook",
-      "editionCount": 16
     },
     {
       "id": "book:/works/OL20652090W",
@@ -5321,16 +5322,16 @@
       "url": "https://openlibrary.org/works/OL20646061W",
       "score": 4.0615387,
       "votes": 195,
-      "interest": 6832,
+      "interest": 6868,
       "language": [
-        "dut",
-        "tur",
-        "ita",
-        "heb",
+        "eng",
         "ger",
-        "por",
+        "ita",
         "spa",
-        "ang"
+        "ang",
+        "por",
+        "dut",
+        "tur"
       ],
       "subjects": [
         "Cold cases (Criminal investigation)--Fiction.",
@@ -5361,10 +5362,10 @@
       "url": "https://openlibrary.org/works/OL20090688W",
       "score": 4.1791043,
       "votes": 201,
-      "interest": 5102,
+      "interest": 5112,
       "language": [
-        "ger",
         "eng",
+        "ger",
         "spa",
         "por"
       ],
@@ -5694,6 +5695,43 @@
       "editionCount": 16
     },
     {
+      "id": "book:/works/OL20650912W",
+      "title": "House of Earth and Blood",
+      "author": "Sarah J. Maas",
+      "year": 2019,
+      "image": "https://covers.openlibrary.org/b/id/9289603-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL20650912W",
+      "score": 4.3,
+      "votes": 30,
+      "interest": 565,
+      "language": [
+        "eng",
+        "spa",
+        "hun",
+        "tur",
+        "pol"
+      ],
+      "subjects": [
+        "American literature",
+        "Fiction, fantasy, urban",
+        "Fiction, romance, paranormal",
+        "Fiction, fantasy, epic",
+        "Fiction, romance, fantasy",
+        "collectionID:EanesChallenge",
+        "Fiction, romance, paranormal, general",
+        "[series:SJM_Crescent:City]",
+        "fiction",
+        "demonology",
+        "Fairies",
+        "Angels",
+        "Fantasy fiction",
+        "Murder"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 20
+    },
+    {
       "id": "book:/works/OL20145719W",
       "title": "Defy Me (Shatter Me)",
       "author": "Tahereh Mafi",
@@ -5715,43 +5753,6 @@
       ],
       "ebookAccess": "printdisabled",
       "editionCount": 8
-    },
-    {
-      "id": "book:/works/OL20650912W",
-      "title": "House of Earth and Blood",
-      "author": "Sarah J. Maas",
-      "year": 2019,
-      "image": "https://covers.openlibrary.org/b/id/9289603-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL20650912W",
-      "score": 4.3103447,
-      "votes": 29,
-      "interest": 554,
-      "language": [
-        "hun",
-        "tur",
-        "spa",
-        "pol",
-        "eng"
-      ],
-      "subjects": [
-        "American literature",
-        "Fiction, fantasy, urban",
-        "Fiction, romance, paranormal",
-        "Fiction, fantasy, epic",
-        "Fiction, romance, fantasy",
-        "collectionID:EanesChallenge",
-        "Fiction, romance, paranormal, general",
-        "[series:SJM_Crescent:City]",
-        "fiction",
-        "demonology",
-        "Fairies",
-        "Angels",
-        "Fantasy fiction",
-        "Murder"
-      ],
-      "ebookAccess": "no_ebook",
-      "editionCount": 20
     },
     {
       "id": "book:/works/OL20783698W",
@@ -8061,11 +8062,11 @@
       "url": "https://openlibrary.org/works/OL15640090W",
       "score": 4.138889,
       "votes": 36,
-      "interest": 1067,
+      "interest": 1072,
       "language": [
-        "fre",
+        "eng",
         "spa",
-        "eng"
+        "fre"
       ],
       "subjects": [
         "Coming of age",
@@ -8672,16 +8673,16 @@
       "image": "https://covers.openlibrary.org/b/id/8888850-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL20234863W",
-      "score": 4.187845,
-      "votes": 181,
-      "interest": 7299,
+      "score": 4.205405,
+      "votes": 185,
+      "interest": 7399,
       "language": [
-        "fre",
-        "spa",
-        "por",
         "eng",
         "ger",
-        "tur"
+        "spa",
+        "por",
+        "tur",
+        "fre"
       ],
       "subjects": [
         "Children's fiction",
@@ -8710,18 +8711,18 @@
       "image": "https://covers.openlibrary.org/b/id/12648183-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL16336633W",
-      "score": 3.9104478,
-      "votes": 335,
-      "interest": 7137,
+      "score": 3.9112425,
+      "votes": 338,
+      "interest": 7156,
       "language": [
-        "rus",
-        "dut",
-        "chi",
-        "tur",
+        "eng",
+        "ger",
         "vie",
         "ita",
-        "cat",
-        "heb"
+        "spa",
+        "tur",
+        "chi",
+        "jpn"
       ],
       "subjects": [
         "Man-woman relationships, fiction",
@@ -9192,6 +9193,42 @@
       "editionCount": 90
     },
     {
+      "id": "book:/works/OL17116910W",
+      "title": "The Nightingale",
+      "author": "Kristin Hannah",
+      "year": 2000,
+      "image": "https://covers.openlibrary.org/b/id/8314147-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL17116910W",
+      "score": 4.4791665,
+      "votes": 48,
+      "interest": 1024,
+      "language": [
+        "eng",
+        "spa",
+        "dut",
+        "pol"
+      ],
+      "subjects": [
+        "Civilians in war",
+        "Fiction",
+        "FICTION / Contemporary Women",
+        "World War (1939-1945) fast (OCoLC)fst01180924",
+        "Underground movements",
+        "Women in war",
+        "World War, 1939-1945",
+        "Sisters",
+        "History",
+        "Anti-Nazi movement",
+        "War stories",
+        "Romance fiction",
+        "Contemporary Women",
+        "Andra världskriget 1939-1945"
+      ],
+      "ebookAccess": "borrowable",
+      "editionCount": 42
+    },
+    {
       "id": "book:/works/OL784051W",
       "title": "Esperanza Rising",
       "author": "Pam Muñoz Ryan",
@@ -9225,42 +9262,6 @@
       ],
       "ebookAccess": "printdisabled",
       "editionCount": 25
-    },
-    {
-      "id": "book:/works/OL17116910W",
-      "title": "The Nightingale",
-      "author": "Kristin Hannah",
-      "year": 2000,
-      "image": "https://covers.openlibrary.org/b/id/8314147-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL17116910W",
-      "score": 4.630435,
-      "votes": 46,
-      "interest": 981,
-      "language": [
-        "pol",
-        "spa",
-        "dut",
-        "eng"
-      ],
-      "subjects": [
-        "Civilians in war",
-        "Fiction",
-        "FICTION / Contemporary Women",
-        "World War (1939-1945) fast (OCoLC)fst01180924",
-        "Underground movements",
-        "Women in war",
-        "World War, 1939-1945",
-        "Sisters",
-        "History",
-        "Anti-Nazi movement",
-        "War stories",
-        "Romance fiction",
-        "Contemporary Women",
-        "Andra världskriget 1939-1945"
-      ],
-      "ebookAccess": "borrowable",
-      "editionCount": 42
     },
     {
       "id": "book:/works/OL5962664W",
@@ -10021,14 +10022,14 @@
       "image": "https://covers.openlibrary.org/b/id/12639079-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL2919959W",
-      "score": 4.3488374,
-      "votes": 43,
-      "interest": 414,
+      "score": 4.2954545,
+      "votes": 44,
+      "interest": 416,
       "language": [
         "eng",
-        "fre",
         "spa",
-        "jpn"
+        "jpn",
+        "fre"
       ],
       "subjects": [
         "Reading Level-Grade 9",
@@ -10810,18 +10811,18 @@
       "image": "https://covers.openlibrary.org/b/id/10653144-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL46913W",
-      "score": 3.326087,
-      "votes": 46,
-      "interest": 245,
+      "score": 3.3404255,
+      "votes": 47,
+      "interest": 247,
       "language": [
-        "spa",
-        "por",
-        "fre",
-        "pol",
-        "ita",
-        "dut",
         "eng",
-        "chi"
+        "ita",
+        "spa",
+        "chi",
+        "por",
+        "dut",
+        "fre",
+        "pol"
       ],
       "subjects": [
         "kakundakari",
@@ -11526,11 +11527,11 @@
       "url": "https://openlibrary.org/works/OL510405W",
       "score": 3.8415842,
       "votes": 101,
-      "interest": 434,
+      "interest": 435,
       "language": [
         "eng",
-        "fre",
         "spa",
+        "fre",
         "ger"
       ],
       "subjects": [
@@ -11934,8 +11935,8 @@
       "votes": 18,
       "interest": 152,
       "language": [
-        "chi",
-        "eng"
+        "eng",
+        "chi"
       ],
       "subjects": [
         "Dr. Seuss",
