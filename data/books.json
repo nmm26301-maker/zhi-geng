@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-06T04:02:02.892Z",
+  "updatedAt": "2026-12-07T04:19:50.065Z",
   "source": "Open Library / Project Gutenberg",
   "yearCount": 15,
-  "count": 385,
+  "count": 386,
   "items": [
     {
       "id": "book:/works/OL45106188W",
@@ -967,15 +967,15 @@
       "image": "https://covers.openlibrary.org/b/id/14847912-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL43426400W",
-      "score": 4.5945945,
-      "votes": 37,
-      "interest": 1203,
+      "score": 4.5238094,
+      "votes": 42,
+      "interest": 1496,
       "language": [
-        "ger",
-        "dut",
-        "spa",
         "eng",
-        "ita"
+        "ger",
+        "ita",
+        "spa",
+        "dut"
       ],
       "subjects": [
         "Dystopia",
@@ -1306,6 +1306,34 @@
       "editionCount": 4
     },
     {
+      "id": "book:/works/OL42417175W",
+      "title": "The Crash",
+      "author": "Freida McFadden",
+      "year": 2025,
+      "image": "https://covers.openlibrary.org/b/id/15273875-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL42417175W",
+      "score": 4.5,
+      "votes": 2,
+      "interest": 102,
+      "language": [
+        "eng",
+        "ger"
+      ],
+      "subjects": [
+        "American literature",
+        "Thriller",
+        "Mystery",
+        "Mystery Thriller",
+        "Fiction",
+        "Suspense",
+        "Psychological Thriller",
+        "Crime"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 3
+    },
+    {
       "id": "book:/works/OL42542598W",
       "title": "The Secret of Secrets",
       "author": "Dan Brown",
@@ -1351,34 +1379,6 @@
       ],
       "ebookAccess": "no_ebook",
       "editionCount": 5
-    },
-    {
-      "id": "book:/works/OL42417175W",
-      "title": "The Crash",
-      "author": "Freida McFadden",
-      "year": 2025,
-      "image": "https://covers.openlibrary.org/b/id/15273875-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL42417175W",
-      "score": 4,
-      "votes": 1,
-      "interest": 87,
-      "language": [
-        "ger",
-        "eng"
-      ],
-      "subjects": [
-        "American literature",
-        "Thriller",
-        "Mystery",
-        "Mystery Thriller",
-        "Fiction",
-        "Suspense",
-        "Psychological Thriller",
-        "Crime"
-      ],
-      "ebookAccess": "no_ebook",
-      "editionCount": 3
     },
     {
       "id": "book:/works/OL44071772W",
@@ -3189,16 +3189,16 @@
       "image": "https://covers.openlibrary.org/b/id/15105883-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL27729743W",
-      "score": 3.7096775,
-      "votes": 31,
-      "interest": 2439,
+      "score": 3.75,
+      "votes": 32,
+      "interest": 2548,
       "language": [
-        "pol",
-        "por",
+        "eng",
         "ger",
-        "dut",
         "spa",
-        "eng"
+        "por",
+        "dut",
+        "pol"
       ],
       "subjects": [
         "nyt:trade-fiction-paperback=2023-05-14",
@@ -4901,7 +4901,7 @@
       "url": "https://openlibrary.org/works/OL27965945W",
       "score": 4.1666665,
       "votes": 6,
-      "interest": 639,
+      "interest": 653,
       "language": [
         "eng",
         "spa"
@@ -5058,16 +5058,16 @@
       "url": "https://openlibrary.org/works/OL20878311W",
       "score": 3.65,
       "votes": 20,
-      "interest": 442,
+      "interest": 449,
       "language": [
-        "cat",
-        "fre",
-        "gre",
-        "spa",
+        "eng",
+        "ger",
         "ita",
-        "pol",
+        "spa",
+        "gre",
+        "cat",
         "dut",
-        "ger"
+        "heb"
       ],
       "subjects": [
         "Series:Thursday-Murder-Club",
@@ -6288,17 +6288,17 @@
       "image": "https://covers.openlibrary.org/b/id/8362947-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL18766691W",
-      "score": 4.273585,
-      "votes": 106,
-      "interest": 2867,
+      "score": 4.271028,
+      "votes": 107,
+      "interest": 2868,
       "language": [
-        "fre",
-        "dut",
         "eng",
-        "tur",
+        "ger",
+        "vie",
         "spa",
         "chi",
-        "vie",
+        "gre",
+        "dut",
         "cat"
       ],
       "subjects": [
@@ -7574,12 +7574,12 @@
       "image": "https://covers.openlibrary.org/b/id/12018432-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL17823750W",
-      "score": 4.0625,
-      "votes": 32,
-      "interest": 634,
+      "score": 4.060606,
+      "votes": 33,
+      "interest": 638,
       "language": [
-        "fre",
-        "eng"
+        "eng",
+        "fre"
       ],
       "subjects": [
         "American Horror tales",
@@ -7632,6 +7632,44 @@
       ],
       "ebookAccess": "no_ebook",
       "editionCount": 7
+    },
+    {
+      "id": "book:/works/OL17826047W",
+      "title": "Percy Jackson's Greek Heroes",
+      "author": "Rick Riordan",
+      "year": 2015,
+      "image": "https://covers.openlibrary.org/b/id/13012029-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL17826047W",
+      "score": 4.76,
+      "votes": 25,
+      "interest": 576,
+      "language": [
+        "eng",
+        "spa",
+        "cat",
+        "tur",
+        "fre",
+        "pol"
+      ],
+      "subjects": [
+        "Greek Mythology",
+        "Juvenile fiction",
+        "Greek Gods",
+        "Fiction",
+        "Juvenile literature",
+        "Classics",
+        "Fairy Tales & Folklore",
+        "Anthologies",
+        "Legends, Myths, Fables",
+        "Greek & Roman",
+        "Gods and goddesses",
+        "nyt:childrens-middle-grade-hardcover=2015-09-06",
+        "New York Times bestseller",
+        "Mythology, greek, juvenile literature"
+      ],
+      "ebookAccess": "borrowable",
+      "editionCount": 19
     },
     {
       "id": "book:/works/OL20121596W",
@@ -7878,18 +7916,18 @@
       "image": "https://covers.openlibrary.org/b/id/13274634-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL15719630W",
-      "score": 3.99095,
-      "votes": 221,
-      "interest": 2249,
+      "score": 3.9910314,
+      "votes": 223,
+      "interest": 2255,
       "language": [
-        "pol",
-        "heb",
-        "fre",
-        "por",
-        "dut",
         "eng",
         "spa",
-        "swe"
+        "por",
+        "dut",
+        "swe",
+        "tur",
+        "heb",
+        "fre"
       ],
       "subjects": [
         "New York Times bestseller",
@@ -8791,15 +8829,15 @@
       "image": "https://covers.openlibrary.org/b/id/8783502-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL5819962W",
-      "score": 4.2695036,
-      "votes": 141,
-      "interest": 4694,
+      "score": 4.2746477,
+      "votes": 142,
+      "interest": 4731,
       "language": [
-        "cat",
-        "spa",
-        "rus",
-        "por",
         "eng",
+        "spa",
+        "por",
+        "cat",
+        "rus",
         "heb"
       ],
       "subjects": [
@@ -8978,15 +9016,15 @@
       "image": "https://covers.openlibrary.org/b/id/7990753-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL17715454W",
-      "score": 3.7457628,
-      "votes": 59,
-      "interest": 1413,
+      "score": 3.7333333,
+      "votes": 60,
+      "interest": 1417,
       "language": [
         "eng",
         "ger",
+        "dut",
         "fre",
-        "pol",
-        "dut"
+        "pol"
       ],
       "subjects": [
         "Serie:Caraval",
@@ -9118,6 +9156,46 @@
       "editionCount": 17
     },
     {
+      "id": "book:/works/OL5720022W",
+      "title": "Breaking Dawn",
+      "author": "Stephenie Meyer",
+      "year": 2000,
+      "image": "https://covers.openlibrary.org/b/id/12643419-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL5720022W",
+      "score": 3.4552846,
+      "votes": 123,
+      "interest": 1081,
+      "language": [
+        "eng",
+        "kor",
+        "ger",
+        "vie",
+        "spa",
+        "tha",
+        "chi",
+        "por"
+      ],
+      "subjects": [
+        "series:Twilight",
+        "series:Luz_e_Escuridão School stories",
+        "Edward Cullen (Fictitious character)",
+        "Vampires",
+        "Bella Swan (Fictitious character)",
+        "Juvenile fiction",
+        "nyt:series_books=2008-03-15",
+        "Fiction",
+        "Werewolves",
+        "Interpersonal relations",
+        "Young adult fiction",
+        "Mystery fiction",
+        "New York Times bestseller",
+        "High schools"
+      ],
+      "ebookAccess": "borrowable",
+      "editionCount": 90
+    },
+    {
       "id": "book:/works/OL8464993W",
       "title": "The Viscount Who Loved Me",
       "author": "Julia Quinn",
@@ -9151,46 +9229,6 @@
       ],
       "ebookAccess": "borrowable",
       "editionCount": 27
-    },
-    {
-      "id": "book:/works/OL5720022W",
-      "title": "Breaking Dawn",
-      "author": "Stephenie Meyer",
-      "year": 2000,
-      "image": "https://covers.openlibrary.org/b/id/12643419-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL5720022W",
-      "score": 3.442623,
-      "votes": 122,
-      "interest": 1073,
-      "language": [
-        "rus",
-        "tha",
-        "dut",
-        "chi",
-        "tur",
-        "vie",
-        "ger",
-        "por"
-      ],
-      "subjects": [
-        "series:Twilight",
-        "series:Luz_e_Escuridão School stories",
-        "Edward Cullen (Fictitious character)",
-        "Vampires",
-        "Bella Swan (Fictitious character)",
-        "Juvenile fiction",
-        "nyt:series_books=2008-03-15",
-        "Fiction",
-        "Werewolves",
-        "Interpersonal relations",
-        "Young adult fiction",
-        "Mystery fiction",
-        "New York Times bestseller",
-        "High schools"
-      ],
-      "ebookAccess": "borrowable",
-      "editionCount": 90
     },
     {
       "id": "book:/works/OL17116910W",
@@ -10579,16 +10617,16 @@
       "url": "https://openlibrary.org/works/OL81623W",
       "score": 3.892857,
       "votes": 28,
-      "interest": 612,
+      "interest": 615,
       "language": [
-        "rus",
-        "dut",
-        "tur",
+        "eng",
         "ger",
-        "und",
         "spa",
-        "pol",
-        "eng"
+        "dut",
+        "rus",
+        "tur",
+        "und",
+        "fre"
       ],
       "subjects": [
         "Fiction",
@@ -11415,18 +11453,18 @@
       "image": "https://covers.openlibrary.org/b/id/6522230-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL62073W",
-      "score": 3.84,
-      "votes": 75,
-      "interest": 560,
+      "score": 3.8552632,
+      "votes": 76,
+      "interest": 565,
       "language": [
-        "rus",
+        "eng",
+        "fre",
+        "kor",
+        "spa",
+        "jpn",
         "chi",
-        "ara",
-        "san",
-        "heb",
-        "kur",
         "por",
-        "kor"
+        "kur"
       ],
       "subjects": [
         "Gaviotas",
@@ -12071,16 +12109,16 @@
       "url": "https://openlibrary.org/works/OL472159W",
       "score": 2.4,
       "votes": 5,
-      "interest": 115,
+      "interest": 116,
       "language": [
-        "chi",
-        "tur",
+        "eng",
+        "ger",
         "vie",
         "ita",
-        "ger",
-        "und",
         "spa",
-        "eng"
+        "chi",
+        "und",
+        "tur"
       ],
       "subjects": [
         "Detective and mystery stories, English",

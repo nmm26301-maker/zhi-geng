@@ -1,9 +1,10 @@
 {
-  "updatedAt": "2026-12-06T04:01:41.101Z",
+  "updatedAt": "2026-12-07T04:19:41.729Z",
   "year": 2026,
-  "count": 16,
+  "count": 32,
   "sources": [
-    "AniList"
+    "AniList",
+    "Open Library"
   ],
   "items": [
     {
@@ -86,7 +87,7 @@
       "type": "anime",
       "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b207329-6VPeZIDfF4Sr.png",
       "year": 2026,
-      "score": 7.4,
+      "score": 7.3,
       "source": "AniList",
       "description": "Rein, an enchanter, is suddenly expelled from his guild one day. But instead of despairing, he declares, “Now I can do anything!” and begins reclaiming the massive number of enhancement points he once poured into his guildmates’ gear, setting off on a brand-new path as an adventurer.<br><br>\nGathering around him are people carrying wounds that don’t fade easily: a genius adventurer who shut her heart after her party was slaughtered, a warrior who lost her family, and an assassin raised from childhood to kill. Yet Rein never rejects their pasts or their scars—he accepts them all with bright, straightforward warmth.<br><br>\nThe stage is a unique fantasy world where Uzis, slingshots, and even yakuza exist side by side. But in this world, the more people rely on convenient technology, the more their magic weakens, and adventurers grow fragile.<br><br>\nIntelligent, vicious monsters roam freely, while in the underworld, outlaws bare their greed and ambition as schemes and betrayals intertwine. In a world where ideals and justice are easily crushed, adventurers fight on with nothing but their magic and their convictions.<br><br>\nThis is the story of those who have lost their place in the world finding a new way to live. Rein and his companions’ wild, free-spirited second life begins now!\n<br><br>(Source: The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life Site)"
     },
@@ -197,6 +198,198 @@
       "score": 6.9,
       "source": "AniList",
       "description": "In a land dominated by the formidable Shadow Worlds, most of humanity has been destroyed. To rescue their planet from impending doom, six brave heroes fight a perilous battle…and fail. But there’s a glimpse of hope when Desir, one of the last mages, is suddenly sent back in time 13 years! Now armed with knowledge of the grim future, can he alter the course of history and save the world?\n<br><br>\n(Source: Crunchyroll)"
+    },
+    {
+      "id": "ol:/works/OL45106188W",
+      "title": "King of Gluttony",
+      "url": "https://openlibrary.org/works/OL45106188W",
+      "category": "书籍",
+      "type": "book",
+      "image": "https://covers.openlibrary.org/b/id/15207442-M.jpg",
+      "year": 2026,
+      "score": 4,
+      "source": "Open Library",
+      "description": "Ana Huang"
+    },
+    {
+      "id": "ol:/works/OL44800712W",
+      "title": "Dear Debbie",
+      "url": "https://openlibrary.org/works/OL44800712W",
+      "category": "书籍",
+      "type": "book",
+      "image": "https://covers.openlibrary.org/b/id/15171146-M.jpg",
+      "year": 2026,
+      "score": 4.5,
+      "source": "Open Library",
+      "description": "Freida McFadden"
+    },
+    {
+      "id": "ol:/works/OL45732307W",
+      "title": "The Calamity Club",
+      "url": "https://openlibrary.org/works/OL45732307W",
+      "category": "书籍",
+      "type": "book",
+      "image": "https://covers.openlibrary.org/b/id/15236189-M.jpg",
+      "year": 2026,
+      "score": 2.5,
+      "source": "Open Library",
+      "description": "Kathryn Stockett"
+    },
+    {
+      "id": "ol:/works/OL44870937W",
+      "title": "My Husband's Wife",
+      "url": "https://openlibrary.org/works/OL44870937W",
+      "category": "书籍",
+      "type": "book",
+      "image": "https://covers.openlibrary.org/b/id/15248921-M.jpg",
+      "year": 2026,
+      "score": 4.25,
+      "source": "Open Library",
+      "description": "Alice Feeney"
+    },
+    {
+      "id": "ol:/works/OL45346035W",
+      "title": "The Keeper",
+      "url": "https://openlibrary.org/works/OL45346035W",
+      "category": "书籍",
+      "type": "book",
+      "image": "https://covers.openlibrary.org/b/id/15248365-M.jpg",
+      "year": 2026,
+      "score": 3.3333333,
+      "source": "Open Library",
+      "description": "Ana Huang"
+    },
+    {
+      "id": "ol:/works/OL45084051W",
+      "title": "Starside",
+      "url": "https://openlibrary.org/works/OL45084051W",
+      "category": "书籍",
+      "type": "book",
+      "image": "https://covers.openlibrary.org/b/id/15248355-M.jpg",
+      "year": 2026,
+      "score": 5,
+      "source": "Open Library",
+      "description": "Alex Aster"
+    },
+    {
+      "id": "ol:/works/OL45106192W",
+      "title": "Game On",
+      "url": "https://openlibrary.org/works/OL45106192W",
+      "category": "书籍",
+      "type": "book",
+      "image": "https://covers.openlibrary.org/b/id/15235861-M.jpg",
+      "year": 2026,
+      "score": 4.5,
+      "source": "Open Library",
+      "description": "Navessa Allen"
+    },
+    {
+      "id": "ol:/works/OL45106187W",
+      "title": "Love Song",
+      "url": "https://openlibrary.org/works/OL45106187W",
+      "category": "书籍",
+      "type": "book",
+      "image": "https://covers.openlibrary.org/b/id/15276726-M.jpg",
+      "year": 2026,
+      "score": 1,
+      "source": "Open Library",
+      "description": "Elle Kennedy"
+    },
+    {
+      "id": "ol:/works/OL45607440W",
+      "title": "The Wild Zone",
+      "url": "https://openlibrary.org/works/OL45607440W",
+      "category": "书籍",
+      "type": "book",
+      "image": "https://covers.openlibrary.org/b/id/15261949-M.jpg",
+      "year": 2026,
+      "score": 0,
+      "source": "Open Library",
+      "description": "Rick Riordan、Annabelle Oh"
+    },
+    {
+      "id": "ol:/works/OL44063672W",
+      "title": "When I Kill You",
+      "url": "https://openlibrary.org/works/OL44063672W",
+      "category": "书籍",
+      "type": "book",
+      "image": "https://covers.openlibrary.org/b/id/15125665-M.jpg",
+      "year": 2026,
+      "score": 4.6666665,
+      "source": "Open Library",
+      "description": "B.A. Paris"
+    },
+    {
+      "id": "ol:/works/OL45064293W",
+      "title": "Burn Down Master’s House",
+      "url": "https://openlibrary.org/works/OL45064293W",
+      "category": "书籍",
+      "type": "book",
+      "image": "https://covers.openlibrary.org/b/id/15203408-M.jpg",
+      "year": 2026,
+      "score": 4,
+      "source": "Open Library",
+      "description": "Clay Cane"
+    },
+    {
+      "id": "ol:/works/OL44983631W",
+      "title": "Agnes Aubert's Mystical Cat Shelter",
+      "url": "https://openlibrary.org/works/OL44983631W",
+      "category": "书籍",
+      "type": "book",
+      "image": "https://covers.openlibrary.org/b/id/15174440-M.jpg",
+      "year": 2026,
+      "score": 3.5,
+      "source": "Open Library",
+      "description": "Heather Fawcett"
+    },
+    {
+      "id": "ol:/works/OL45648210W",
+      "title": "The Reverse Centaur’s Guide to Life After AI",
+      "url": "https://openlibrary.org/works/OL45648210W",
+      "category": "书籍",
+      "type": "book",
+      "image": "https://covers.openlibrary.org/b/id/15232969-M.jpg",
+      "year": 2026,
+      "score": 4,
+      "source": "Open Library",
+      "description": "Cory Doctorow"
+    },
+    {
+      "id": "ol:/works/OL45101987W",
+      "title": "Rites of the Starling",
+      "url": "https://openlibrary.org/works/OL45101987W",
+      "category": "书籍",
+      "type": "book",
+      "image": "https://covers.openlibrary.org/b/id/15239383-M.jpg",
+      "year": 2026,
+      "score": 5,
+      "source": "Open Library",
+      "description": "Devney Perry"
+    },
+    {
+      "id": "ol:/works/OL44660264W",
+      "title": "Operation Bounce House",
+      "url": "https://openlibrary.org/works/OL44660264W",
+      "category": "书籍",
+      "type": "book",
+      "image": "https://covers.openlibrary.org/b/id/15260319-M.jpg",
+      "year": 2026,
+      "score": 4,
+      "source": "Open Library",
+      "description": "Matt Dinniman"
+    },
+    {
+      "id": "ol:/works/OL43955395W",
+      "title": "You Did Nothing Wrong",
+      "url": "https://openlibrary.org/works/OL43955395W",
+      "category": "书籍",
+      "type": "book",
+      "image": "https://covers.openlibrary.org/b/id/15117336-M.jpg",
+      "year": 2026,
+      "score": 4,
+      "source": "Open Library",
+      "description": "C. G. Drews"
     }
   ]
 }
