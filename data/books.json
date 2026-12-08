@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T04:19:50.065Z",
+  "updatedAt": "2026-12-08T08:18:44.984Z",
   "source": "Open Library / Project Gutenberg",
   "yearCount": 15,
   "count": 386,
@@ -1176,6 +1176,32 @@
       "editionCount": 9
     },
     {
+      "id": "book:/works/OL42542598W",
+      "title": "The Secret of Secrets",
+      "author": "Dan Brown",
+      "year": 2025,
+      "image": "https://covers.openlibrary.org/b/id/15200463-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL42542598W",
+      "score": 4.5,
+      "votes": 6,
+      "interest": 199,
+      "language": [
+        "eng",
+        "spa",
+        "dut",
+        "ger"
+      ],
+      "subjects": [
+        "Crime, fiction",
+        "Mysticism in literature",
+        "Thrillers",
+        "Fiction, thrillers, general"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 8
+    },
+    {
       "id": "book:/works/OL42425168W",
       "title": "Wings of Starlight",
       "author": "Allison Saft",
@@ -1332,32 +1358,6 @@
       ],
       "ebookAccess": "no_ebook",
       "editionCount": 3
-    },
-    {
-      "id": "book:/works/OL42542598W",
-      "title": "The Secret of Secrets",
-      "author": "Dan Brown",
-      "year": 2025,
-      "image": "https://covers.openlibrary.org/b/id/15200463-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL42542598W",
-      "score": 4.4,
-      "votes": 5,
-      "interest": 101,
-      "language": [
-        "eng",
-        "ger",
-        "dut",
-        "spa"
-      ],
-      "subjects": [
-        "Crime, fiction",
-        "Mysticism in literature",
-        "Thrillers",
-        "Fiction, thrillers, general"
-      ],
-      "ebookAccess": "no_ebook",
-      "editionCount": 8
     },
     {
       "id": "book:/works/OL42455033W",
@@ -3191,7 +3191,7 @@
       "url": "https://openlibrary.org/works/OL27729743W",
       "score": 3.75,
       "votes": 32,
-      "interest": 2548,
+      "interest": 2555,
       "language": [
         "eng",
         "ger",
@@ -3810,11 +3810,11 @@
       "url": "https://openlibrary.org/works/OL24390422W",
       "score": 3.8068535,
       "votes": 321,
-      "interest": 15525,
+      "interest": 15573,
       "language": [
         "eng",
-        "fre",
-        "spa"
+        "spa",
+        "fre"
       ],
       "subjects": [
         "Fiction, romance, multicultural & interracial",
@@ -3843,9 +3843,9 @@
       "image": "https://covers.openlibrary.org/b/id/12992962-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL27310398W",
-      "score": 3.569364,
-      "votes": 346,
-      "interest": 13095,
+      "score": 3.5706053,
+      "votes": 347,
+      "interest": 13117,
       "language": [
         "eng",
         "spa",
@@ -4085,18 +4085,18 @@
       "image": "https://covers.openlibrary.org/b/id/11200092-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL21745884W",
-      "score": 4.536946,
-      "votes": 203,
-      "interest": 1585,
+      "score": 4.5365853,
+      "votes": 205,
+      "interest": 1608,
       "language": [
-        "dut",
-        "fin",
-        "tur",
-        "ger",
-        "por",
+        "eng",
         "kor",
+        "ger",
+        "fin",
         "spa",
-        "eng"
+        "por",
+        "dut",
+        "tur"
       ],
       "subjects": [
         "hard science-fiction",
@@ -4115,7 +4115,7 @@
         "Survival"
       ],
       "ebookAccess": "printdisabled",
-      "editionCount": 32
+      "editionCount": 33
     },
     {
       "id": "book:/works/OL24706481W",
@@ -4540,18 +4540,18 @@
       "image": "https://covers.openlibrary.org/b/id/10313767-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL20965973W",
-      "score": 4.0108695,
-      "votes": 92,
-      "interest": 2432,
+      "score": 4.0319147,
+      "votes": 94,
+      "interest": 2501,
       "language": [
-        "fre",
-        "tur",
-        "gre",
+        "eng",
         "rum",
-        "swe",
-        "por",
         "ger",
-        "eng"
+        "por",
+        "gre",
+        "swe",
+        "tur",
+        "fre"
       ],
       "subjects": [
         "Fiction",
@@ -5691,7 +5691,7 @@
         "Success",
         "Despair"
       ],
-      "ebookAccess": "no_ebook",
+      "ebookAccess": "printdisabled",
       "editionCount": 16
     },
     {
@@ -7198,15 +7198,15 @@
       "image": "https://covers.openlibrary.org/b/id/8169547-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL17864836W",
-      "score": 3.877551,
-      "votes": 49,
-      "interest": 1651,
+      "score": 3.86,
+      "votes": 50,
+      "interest": 1741,
       "language": [
-        "dut",
-        "spa",
         "eng",
-        "tur",
-        "ita"
+        "ita",
+        "spa",
+        "dut",
+        "tur"
       ],
       "subjects": [
         "Romance literature",
@@ -7836,18 +7836,18 @@
       "image": "https://covers.openlibrary.org/b/id/7418786-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL16444438W",
-      "score": 4.181818,
-      "votes": 231,
-      "interest": 4713,
+      "score": 4.175966,
+      "votes": 233,
+      "interest": 4739,
       "language": [
-        "rus",
-        "chi",
-        "dut",
-        "may",
-        "cat",
+        "eng",
+        "kor",
         "ger",
+        "spa",
+        "jpn",
+        "chi",
         "por",
-        "kor"
+        "cat"
       ],
       "subjects": [
         "Cancer—Fiction",
@@ -8173,9 +8173,9 @@
       "image": "https://covers.openlibrary.org/b/id/9078986-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL20411060W",
-      "score": 3.7333333,
-      "votes": 15,
-      "interest": 780,
+      "score": 3.75,
+      "votes": 16,
+      "interest": 802,
       "language": [
         "eng"
       ],
@@ -8206,18 +8206,18 @@
       "image": "https://covers.openlibrary.org/b/id/11272966-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL15183119W",
-      "score": 4.240741,
-      "votes": 54,
-      "interest": 745,
+      "score": 4.2363634,
+      "votes": 55,
+      "interest": 756,
       "language": [
-        "cat",
-        "fre",
-        "baq",
-        "tur",
-        "spa",
-        "swe",
+        "eng",
+        "ger",
         "vie",
-        "ita"
+        "ita",
+        "spa",
+        "chi",
+        "por",
+        "cat"
       ],
       "subjects": [
         "Serie:The_Kane_Chronicles",
@@ -8976,18 +8976,18 @@
       "image": "https://covers.openlibrary.org/b/id/13921600-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL5819895W",
-      "score": 3.7787235,
-      "votes": 235,
-      "interest": 1627,
+      "score": 3.779661,
+      "votes": 236,
+      "interest": 1637,
       "language": [
-        "chi",
-        "ita",
-        "ger",
-        "por",
-        "spa",
-        "pol",
         "eng",
-        "fre"
+        "ger",
+        "ita",
+        "spa",
+        "chi",
+        "por",
+        "fre",
+        "pol"
       ],
       "subjects": [
         "Fantasy",
@@ -9018,7 +9018,7 @@
       "url": "https://openlibrary.org/works/OL17715454W",
       "score": 3.7333333,
       "votes": 60,
-      "interest": 1417,
+      "interest": 1421,
       "language": [
         "eng",
         "ger",
@@ -10699,11 +10699,14 @@
       "votes": 88,
       "interest": 454,
       "language": [
-        "fre",
-        "per",
         "eng",
+        "ger",
+        "fin",
+        "ita",
         "spa",
-        "ger"
+        "per",
+        "heb",
+        "fre"
       ],
       "subjects": [
         "travel",
@@ -10722,7 +10725,7 @@
         "Mothers and sons, fiction"
       ],
       "ebookAccess": "borrowable",
-      "editionCount": 69
+      "editionCount": 78
     },
     {
       "id": "book:/works/OL2163655W",
@@ -10957,6 +10960,44 @@
       "editionCount": 45
     },
     {
+      "id": "book:/works/OL27466W",
+      "title": "Unfinished Tales of Númenor and Middle-earth",
+      "author": "J.R.R. Tolkien · Christopher Tolkien",
+      "year": 1980,
+      "image": "https://covers.openlibrary.org/b/id/9293458-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL27466W",
+      "score": 3.9130435,
+      "votes": 23,
+      "interest": 211,
+      "language": [
+        "eng",
+        "ger",
+        "bul",
+        "spa",
+        "por",
+        "tur",
+        "heb",
+        "pol"
+      ],
+      "subjects": [
+        "English Fantasy fiction",
+        "Middle Earth (Imaginary place)",
+        "Open Library Staff Picks",
+        "Fiction",
+        "Fantasy fiction, English",
+        "Short stories",
+        "Fiction, fantasy, general",
+        "Fiction, short stories (single author)",
+        "Middle earth (imaginary place), fiction",
+        "Fiction, fantasy, epic",
+        "Fantasy fiction",
+        "Fiction, fantasy, short stories"
+      ],
+      "ebookAccess": "borrowable",
+      "editionCount": 62
+    },
+    {
       "id": "book:/works/OL50627W",
       "title": "The Indian in the Cupboard",
       "author": "Lynne Reid Banks",
@@ -10990,44 +11031,6 @@
       ],
       "ebookAccess": "borrowable",
       "editionCount": 36
-    },
-    {
-      "id": "book:/works/OL27466W",
-      "title": "Unfinished Tales of Númenor and Middle-earth",
-      "author": "J.R.R. Tolkien · Christopher Tolkien",
-      "year": 1980,
-      "image": "https://covers.openlibrary.org/b/id/9293458-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL27466W",
-      "score": 3.9130435,
-      "votes": 23,
-      "interest": 205,
-      "language": [
-        "tur",
-        "heb",
-        "ger",
-        "por",
-        "spa",
-        "pol",
-        "eng",
-        "bul"
-      ],
-      "subjects": [
-        "English Fantasy fiction",
-        "Middle Earth (Imaginary place)",
-        "Open Library Staff Picks",
-        "Fiction",
-        "Fantasy fiction, English",
-        "Short stories",
-        "Fiction, fantasy, general",
-        "Fiction, short stories (single author)",
-        "Middle earth (imaginary place), fiction",
-        "Fiction, fantasy, epic",
-        "Fantasy fiction",
-        "Fiction, fantasy, short stories"
-      ],
-      "ebookAccess": "borrowable",
-      "editionCount": 62
     },
     {
       "id": "book:/works/OL3770466W",
@@ -11101,6 +11104,28 @@
       ],
       "ebookAccess": "borrowable",
       "editionCount": 5
+    },
+    {
+      "id": "book:/works/OL14871979W",
+      "title": "The Shadow of the Torturer",
+      "author": "Gene Wolfe",
+      "year": 1980,
+      "image": "https://covers.openlibrary.org/b/id/7029509-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL14871979W",
+      "score": 4,
+      "votes": 22,
+      "interest": 185,
+      "language": [
+        "eng",
+        "spa",
+        "fre"
+      ],
+      "subjects": [
+        "Fantasy fiction"
+      ],
+      "ebookAccess": "borrowable",
+      "editionCount": 22
     },
     {
       "id": "book:/works/OL3845148W",
@@ -11178,28 +11203,6 @@
       ],
       "ebookAccess": "borrowable",
       "editionCount": 19
-    },
-    {
-      "id": "book:/works/OL14871979W",
-      "title": "The Shadow of the Torturer",
-      "author": "Gene Wolfe",
-      "year": 1980,
-      "image": "https://covers.openlibrary.org/b/id/7029509-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL14871979W",
-      "score": 4,
-      "votes": 21,
-      "interest": 166,
-      "language": [
-        "fre",
-        "eng",
-        "spa"
-      ],
-      "subjects": [
-        "Fantasy fiction"
-      ],
-      "ebookAccess": "borrowable",
-      "editionCount": 22
     },
     {
       "id": "book:/works/OL11277303W",
@@ -11521,6 +11524,42 @@
       "editionCount": 48
     },
     {
+      "id": "book:/works/OL510405W",
+      "title": "Ringworld",
+      "author": "Larry Niven",
+      "year": 1970,
+      "image": "https://covers.openlibrary.org/b/id/8999878-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL510405W",
+      "score": 3.8415842,
+      "votes": 101,
+      "interest": 436,
+      "language": [
+        "eng",
+        "spa",
+        "fre",
+        "ger"
+      ],
+      "subjects": [
+        "Hugo Award Winner",
+        "award:hugo_award=1971",
+        "award:hugo_award=novel",
+        "Fiction, science fiction, general",
+        "Ringworld (imaginary place), fiction",
+        "Fiction",
+        "Ringworld (Imaginary place)",
+        "Science fiction",
+        "Long Now Manual for Civilization",
+        "American Science fiction",
+        "award:nebula_award=novel",
+        "Science-fiction",
+        "Comic books, strips",
+        "Life on other planets"
+      ],
+      "ebookAccess": "borrowable",
+      "editionCount": 51
+    },
+    {
       "id": "book:/works/OL151956W",
       "title": "Runaway Ralph",
       "author": "Beverly Cleary",
@@ -11554,42 +11593,6 @@
       ],
       "ebookAccess": "borrowable",
       "editionCount": 60
-    },
-    {
-      "id": "book:/works/OL510405W",
-      "title": "Ringworld",
-      "author": "Larry Niven",
-      "year": 1970,
-      "image": "https://covers.openlibrary.org/b/id/8999878-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL510405W",
-      "score": 3.8415842,
-      "votes": 101,
-      "interest": 435,
-      "language": [
-        "eng",
-        "spa",
-        "fre",
-        "ger"
-      ],
-      "subjects": [
-        "Hugo Award Winner",
-        "award:hugo_award=1971",
-        "award:hugo_award=novel",
-        "Fiction, science fiction, general",
-        "Ringworld (imaginary place), fiction",
-        "Fiction",
-        "Ringworld (Imaginary place)",
-        "Science fiction",
-        "Long Now Manual for Civilization",
-        "American Science fiction",
-        "award:nebula_award=novel",
-        "Science-fiction",
-        "Comic books, strips",
-        "Life on other planets"
-      ],
-      "ebookAccess": "borrowable",
-      "editionCount": 51
     },
     {
       "id": "book:/works/OL272388W",
