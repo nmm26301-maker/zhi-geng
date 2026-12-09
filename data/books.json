@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T08:18:44.984Z",
+  "updatedAt": "2026-12-09T07:44:22.768Z",
   "source": "Open Library / Project Gutenberg",
   "yearCount": 15,
   "count": 386,
@@ -964,12 +964,12 @@
       "title": "Sunrise on the Reaping",
       "author": "Suzanne Collins",
       "year": 2025,
-      "image": "https://covers.openlibrary.org/b/id/14847912-M.jpg",
+      "image": "https://covers.openlibrary.org/b/id/14847911-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL43426400W",
-      "score": 4.5238094,
-      "votes": 42,
-      "interest": 1496,
+      "score": 4.5348835,
+      "votes": 43,
+      "interest": 1513,
       "language": [
         "eng",
         "ger",
@@ -989,7 +989,7 @@
         "Juegos del hambre",
         "Serie:The_Hunger_Games"
       ],
-      "ebookAccess": "no_ebook",
+      "ebookAccess": "printdisabled",
       "editionCount": 12
     },
     {
@@ -1310,12 +1310,12 @@
       "title": "Dream Count",
       "author": "Chimamanda Ngozi Adichie",
       "year": 2025,
-      "image": "https://covers.openlibrary.org/b/id/15285336-M.jpg",
+      "image": "https://covers.openlibrary.org/b/id/15464881-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL42407991W",
       "score": 3.4,
       "votes": 5,
-      "interest": 107,
+      "interest": 110,
       "language": [
         "eng",
         "spa"
@@ -1328,8 +1328,8 @@
         "Feminism",
         "Novels"
       ],
-      "ebookAccess": "no_ebook",
-      "editionCount": 4
+      "ebookAccess": "printdisabled",
+      "editionCount": 5
     },
     {
       "id": "book:/works/OL42417175W",
@@ -1495,6 +1495,34 @@
       "editionCount": 6
     },
     {
+      "id": "book:/works/OL43548572W",
+      "title": "Problematic Summer Romance",
+      "author": "Ali Hazelwood",
+      "year": 2025,
+      "image": "https://covers.openlibrary.org/b/id/15096054-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL43548572W",
+      "score": 3.2,
+      "votes": 5,
+      "interest": 58,
+      "language": [
+        "eng",
+        "dut"
+      ],
+      "subjects": [
+        "Romance",
+        "Contemporary",
+        "Summer",
+        "Contemporary Romance",
+        "Fiction",
+        "Adult",
+        "Fiction, romance, friends to lovers",
+        "Fiction, romance, contemporary"
+      ],
+      "ebookAccess": "printdisabled",
+      "editionCount": 3
+    },
+    {
       "id": "book:/works/OL42412330W",
       "title": "Atmosphere",
       "author": "Taylor Jenkins Reid",
@@ -1521,34 +1549,6 @@
       ],
       "ebookAccess": "no_ebook",
       "editionCount": 6
-    },
-    {
-      "id": "book:/works/OL43548572W",
-      "title": "Problematic Summer Romance",
-      "author": "Ali Hazelwood",
-      "year": 2025,
-      "image": "https://covers.openlibrary.org/b/id/15096054-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL43548572W",
-      "score": 3.5,
-      "votes": 4,
-      "interest": 49,
-      "language": [
-        "eng",
-        "dut"
-      ],
-      "subjects": [
-        "Romance",
-        "Contemporary",
-        "Summer",
-        "Contemporary Romance",
-        "Fiction",
-        "Adult",
-        "Fiction, romance, friends to lovers",
-        "Fiction, romance, contemporary"
-      ],
-      "ebookAccess": "no_ebook",
-      "editionCount": 3
     },
     {
       "id": "book:/works/OL42419161W",
@@ -1675,9 +1675,9 @@
       "image": "https://covers.openlibrary.org/b/id/14644120-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL37855093W",
-      "score": 4.0434785,
-      "votes": 23,
-      "interest": 1002,
+      "score": 4.0833335,
+      "votes": 24,
+      "interest": 1029,
       "language": [
         "eng"
       ],
@@ -1686,7 +1686,7 @@
         "New York Times bestseller",
         "Fiction, romance, fantasy"
       ],
-      "ebookAccess": "no_ebook",
+      "ebookAccess": "printdisabled",
       "editionCount": 5
     },
     {
@@ -1943,6 +1943,39 @@
       "editionCount": 6
     },
     {
+      "id": "book:/works/OL37588041W",
+      "title": "Bride",
+      "author": "Ali Hazelwood",
+      "year": 2024,
+      "image": "https://covers.openlibrary.org/b/id/14591818-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL37588041W",
+      "score": 4.4,
+      "votes": 5,
+      "interest": 156,
+      "language": [
+        "eng"
+      ],
+      "subjects": [
+        "Romance",
+        "Fantasy",
+        "Paranormal",
+        "Romantasy",
+        "Vampires",
+        "Paranormal Romance",
+        "Enemies To Lovers",
+        "Fiction",
+        "Dark",
+        "Dark Romance",
+        "Adult",
+        "American literature",
+        "nyt:combined-print-and-e-book-fiction=2024-02-25",
+        "New York Times bestseller"
+      ],
+      "ebookAccess": "printdisabled",
+      "editionCount": 6
+    },
+    {
       "id": "book:/works/OL42487395W",
       "title": "The Housemaid's Wedding",
       "author": "Freida McFadden",
@@ -1996,39 +2029,6 @@
       ],
       "ebookAccess": "no_ebook",
       "editionCount": 3
-    },
-    {
-      "id": "book:/works/OL37588041W",
-      "title": "Bride",
-      "author": "Ali Hazelwood",
-      "year": 2024,
-      "image": "https://covers.openlibrary.org/b/id/14591818-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL37588041W",
-      "score": 4.4,
-      "votes": 5,
-      "interest": 154,
-      "language": [
-        "eng"
-      ],
-      "subjects": [
-        "Romance",
-        "Fantasy",
-        "Paranormal",
-        "Romantasy",
-        "Vampires",
-        "Paranormal Romance",
-        "Enemies To Lovers",
-        "Fiction",
-        "Dark",
-        "Dark Romance",
-        "Adult",
-        "American literature",
-        "nyt:combined-print-and-e-book-fiction=2024-02-25",
-        "New York Times bestseller"
-      ],
-      "ebookAccess": "printdisabled",
-      "editionCount": 6
     },
     {
       "id": "book:/works/OL37575890W",
@@ -2126,7 +2126,7 @@
       "url": "https://openlibrary.org/works/OL37588709W",
       "score": 4.3333335,
       "votes": 3,
-      "interest": 118,
+      "interest": 123,
       "language": [
         "eng"
       ],
@@ -2135,7 +2135,7 @@
         "New York Times bestseller",
         "Romance fiction"
       ],
-      "ebookAccess": "no_ebook",
+      "ebookAccess": "printdisabled",
       "editionCount": 6
     },
     {
@@ -2690,6 +2690,42 @@
       "editionCount": 2
     },
     {
+      "id": "book:/works/OL28868481W",
+      "title": "The Sun and the Star",
+      "author": "Rick Riordan · Mark Oshiro",
+      "year": 2023,
+      "image": "https://covers.openlibrary.org/b/id/13348151-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL28868481W",
+      "score": 4.318182,
+      "votes": 22,
+      "interest": 456,
+      "language": [
+        "eng",
+        "spa",
+        "pol",
+        "por"
+      ],
+      "subjects": [
+        "Fantasy",
+        "Mythology",
+        "LGBT",
+        "Middle Grade",
+        "Young Adult",
+        "Queer",
+        "Romance",
+        "Greek Mythology",
+        "Fiction",
+        "Adventure",
+        "Children's fiction",
+        "nyt:childrens-middle-grade-hardcover=2023-05-21",
+        "New York Times bestseller",
+        "Young Adult Fantasy"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 14
+    },
+    {
       "id": "book:/works/OL28880495W",
       "title": "Things We Hide from the Light",
       "author": "Lucy Score",
@@ -2715,42 +2751,6 @@
       ],
       "ebookAccess": "no_ebook",
       "editionCount": 7
-    },
-    {
-      "id": "book:/works/OL28868481W",
-      "title": "The Sun and the Star",
-      "author": "Rick Riordan · Mark Oshiro",
-      "year": 2023,
-      "image": "https://covers.openlibrary.org/b/id/13348151-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL28868481W",
-      "score": 4.285714,
-      "votes": 21,
-      "interest": 446,
-      "language": [
-        "por",
-        "pol",
-        "spa",
-        "eng"
-      ],
-      "subjects": [
-        "Fantasy",
-        "Mythology",
-        "LGBT",
-        "Middle Grade",
-        "Young Adult",
-        "Queer",
-        "Romance",
-        "Greek Mythology",
-        "Fiction",
-        "Adventure",
-        "Children's fiction",
-        "nyt:childrens-middle-grade-hardcover=2023-05-21",
-        "New York Times bestseller",
-        "Young Adult Fantasy"
-      ],
-      "ebookAccess": "no_ebook",
-      "editionCount": 14
     },
     {
       "id": "book:/works/OL38035515W",
@@ -2951,9 +2951,9 @@
       "image": "https://covers.openlibrary.org/b/id/13124827-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL33364737W",
-      "score": 4.090909,
-      "votes": 11,
-      "interest": 223,
+      "score": 4.0833335,
+      "votes": 12,
+      "interest": 230,
       "language": [
         "eng"
       ],
@@ -2969,8 +2969,8 @@
         "Young Adult",
         "Young Adult Fantasy"
       ],
-      "ebookAccess": "no_ebook",
-      "editionCount": 9
+      "ebookAccess": "printdisabled",
+      "editionCount": 10
     },
     {
       "id": "book:/works/OL36775731W",
@@ -3522,6 +3522,40 @@
       "editionCount": 14
     },
     {
+      "id": "book:/works/OL27090610W",
+      "title": "The Ballad of Never After",
+      "author": "Stephanie Garber",
+      "year": 2022,
+      "image": "https://covers.openlibrary.org/b/id/12945180-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL27090610W",
+      "score": 4.6190476,
+      "votes": 21,
+      "interest": 568,
+      "language": [
+        "eng",
+        "spa"
+      ],
+      "subjects": [
+        "young-adult",
+        "New York Times bestseller",
+        "Love",
+        "Magic",
+        "Fantasy fiction",
+        "Young adult fiction, fantasy, dark fantasy",
+        "Young adult fiction, fairy tales & folklore, general",
+        "Young adult fiction, fantasy, romance",
+        "Serie:Once_Upon_a_Broken_Heart",
+        "Fantasy",
+        "Fantasy Romance",
+        "Fiction",
+        "Romance",
+        "Romantasy"
+      ],
+      "ebookAccess": "printdisabled",
+      "editionCount": 12
+    },
+    {
       "id": "book:/works/OL26770888W",
       "title": "The American Roommate Experiment",
       "author": "Elena Armas",
@@ -3541,40 +3575,6 @@
       ],
       "ebookAccess": "no_ebook",
       "editionCount": 6
-    },
-    {
-      "id": "book:/works/OL27090610W",
-      "title": "The Ballad of Never After",
-      "author": "Stephanie Garber",
-      "year": 2022,
-      "image": "https://covers.openlibrary.org/b/id/12945180-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL27090610W",
-      "score": 4.6190476,
-      "votes": 21,
-      "interest": 560,
-      "language": [
-        "spa",
-        "eng"
-      ],
-      "subjects": [
-        "young-adult",
-        "New York Times bestseller",
-        "Love",
-        "Magic",
-        "Fantasy fiction",
-        "Young adult fiction, fantasy, dark fantasy",
-        "Young adult fiction, fairy tales & folklore, general",
-        "Young adult fiction, fantasy, romance",
-        "Serie:Once_Upon_a_Broken_Heart",
-        "Fantasy",
-        "Fantasy Romance",
-        "Fiction",
-        "Romance",
-        "Romantasy"
-      ],
-      "ebookAccess": "no_ebook",
-      "editionCount": 11
     },
     {
       "id": "book:/works/OL27678542W",
@@ -3810,7 +3810,7 @@
       "url": "https://openlibrary.org/works/OL24390422W",
       "score": 3.8068535,
       "votes": 321,
-      "interest": 15573,
+      "interest": 15581,
       "language": [
         "eng",
         "spa",
@@ -4125,13 +4125,13 @@
       "image": "https://covers.openlibrary.org/b/id/11427092-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL24706481W",
-      "score": 3.9272728,
-      "votes": 55,
-      "interest": 1367,
+      "score": 3.9298246,
+      "votes": 57,
+      "interest": 1403,
       "language": [
+        "eng",
         "dut",
-        "spa",
-        "eng"
+        "spa"
       ],
       "subjects": [
         "Children's fiction",
@@ -4149,8 +4149,8 @@
         "Serie:Once_Upon_a_Broken_Heart",
         "Young Adult"
       ],
-      "ebookAccess": "no_ebook",
-      "editionCount": 17
+      "ebookAccess": "printdisabled",
+      "editionCount": 18
     },
     {
       "id": "book:/works/OL24236112W",
@@ -4459,9 +4459,9 @@
       "image": "https://covers.openlibrary.org/b/id/10240342-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL20901884W",
-      "score": 3.9,
-      "votes": 10,
-      "interest": 511,
+      "score": 3.909091,
+      "votes": 11,
+      "interest": 517,
       "language": [
         "eng"
       ],
@@ -4614,16 +4614,16 @@
       "url": "https://openlibrary.org/works/OL20716197W",
       "score": 4.2244897,
       "votes": 49,
-      "interest": 1750,
+      "interest": 1775,
       "language": [
-        "eng",
-        "rum",
-        "ger",
-        "spa",
-        "por",
         "dut",
+        "por",
+        "ger",
         "cat",
-        "tur"
+        "rum",
+        "eng",
+        "spa",
+        "heb"
       ],
       "subjects": [
         "Snow",
@@ -5320,18 +5320,18 @@
       "image": "https://covers.openlibrary.org/b/id/13156188-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL20646061W",
-      "score": 4.0615387,
-      "votes": 195,
-      "interest": 6868,
+      "score": 4.0612245,
+      "votes": 196,
+      "interest": 6894,
       "language": [
-        "eng",
+        "dut",
+        "por",
         "ger",
+        "pol",
+        "eng",
         "ita",
         "spa",
-        "ang",
-        "por",
-        "dut",
-        "tur"
+        "heb"
       ],
       "subjects": [
         "Cold cases (Criminal investigation)--Fiction.",
@@ -6667,6 +6667,43 @@
       "editionCount": 27
     },
     {
+      "id": "book:/works/OL17868260W",
+      "title": "The Burning Maze",
+      "author": "Rick Riordan",
+      "year": 2018,
+      "image": "https://covers.openlibrary.org/b/id/8174272-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL17868260W",
+      "score": 4.4,
+      "votes": 15,
+      "interest": 522,
+      "language": [
+        "por",
+        "cat",
+        "pol",
+        "eng",
+        "spa",
+        "heb",
+        "tur"
+      ],
+      "subjects": [
+        "Serie:The_Trials_of_Apollo",
+        "Children's fiction",
+        "Fantasy fiction",
+        "Gods, fiction",
+        "Adventure and adventurers, fiction",
+        "Greek Mythology",
+        "Greek Gods",
+        "Fiction",
+        "Oracles",
+        "Juvenile fiction",
+        "nyt:series-books=2018-05-20",
+        "New York Times bestseller"
+      ],
+      "ebookAccess": "printdisabled",
+      "editionCount": 23
+    },
+    {
       "id": "book:/works/OL25197303W",
       "title": "Love and Other Words",
       "author": "Christina Lauren",
@@ -6685,43 +6722,6 @@
       ],
       "ebookAccess": "no_ebook",
       "editionCount": 5
-    },
-    {
-      "id": "book:/works/OL17868260W",
-      "title": "The Burning Maze",
-      "author": "Rick Riordan",
-      "year": 2018,
-      "image": "https://covers.openlibrary.org/b/id/8174272-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL17868260W",
-      "score": 4.4,
-      "votes": 15,
-      "interest": 517,
-      "language": [
-        "cat",
-        "tur",
-        "spa",
-        "pol",
-        "por",
-        "eng",
-        "heb"
-      ],
-      "subjects": [
-        "Serie:The_Trials_of_Apollo",
-        "Children's fiction",
-        "Fantasy fiction",
-        "Gods, fiction",
-        "Adventure and adventurers, fiction",
-        "Greek Mythology",
-        "Greek Gods",
-        "Fiction",
-        "Oracles",
-        "Juvenile fiction",
-        "nyt:series-books=2018-05-20",
-        "New York Times bestseller"
-      ],
-      "ebookAccess": "printdisabled",
-      "editionCount": 23
     },
     {
       "id": "book:/works/OL19742314W",
@@ -8100,7 +8100,7 @@
       "url": "https://openlibrary.org/works/OL15640090W",
       "score": 4.138889,
       "votes": 36,
-      "interest": 1072,
+      "interest": 1073,
       "language": [
         "eng",
         "spa",
@@ -8713,14 +8713,14 @@
       "url": "https://openlibrary.org/works/OL20234863W",
       "score": 4.205405,
       "votes": 185,
-      "interest": 7399,
+      "interest": 7425,
       "language": [
-        "eng",
-        "ger",
-        "spa",
         "por",
-        "tur",
-        "fre"
+        "fre",
+        "eng",
+        "spa",
+        "ger",
+        "tur"
       ],
       "subjects": [
         "Children's fiction",
@@ -9018,13 +9018,13 @@
       "url": "https://openlibrary.org/works/OL17715454W",
       "score": 3.7333333,
       "votes": 60,
-      "interest": 1421,
+      "interest": 1422,
       "language": [
-        "eng",
-        "ger",
         "dut",
+        "pol",
         "fre",
-        "pol"
+        "eng",
+        "ger"
       ],
       "subjects": [
         "Serie:Caraval",
@@ -9043,7 +9043,7 @@
         "American Fantasy fiction"
       ],
       "ebookAccess": "printdisabled",
-      "editionCount": 26
+      "editionCount": 27
     },
     {
       "id": "book:/works/OL468658W",
@@ -9090,18 +9090,18 @@
       "image": "https://covers.openlibrary.org/b/id/12840573-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL2827199W",
-      "score": 3.9358974,
-      "votes": 156,
-      "interest": 1170,
+      "score": 3.9363058,
+      "votes": 157,
+      "interest": 1178,
       "language": [
-        "rus",
-        "fre",
-        "chi",
-        "hin",
-        "pol",
-        "vie",
+        "eng",
+        "nor",
         "kor",
-        "ger"
+        "ger",
+        "vie",
+        "spa",
+        "chi",
+        "dan"
       ],
       "subjects": [
         "Shipwrecks",
@@ -9461,12 +9461,12 @@
       "url": "https://openlibrary.org/works/OL80763W",
       "score": 3.9189188,
       "votes": 37,
-      "interest": 555,
+      "interest": 558,
       "language": [
-        "ger",
-        "por",
-        "spa",
         "eng",
+        "ger",
+        "spa",
+        "por",
         "fre"
       ],
       "subjects": [
@@ -10535,18 +10535,18 @@
       "image": "https://covers.openlibrary.org/b/id/8598263-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL8996439W",
-      "score": 4.152,
-      "votes": 125,
-      "interest": 826,
+      "score": 4.149606,
+      "votes": 127,
+      "interest": 835,
       "language": [
-        "rus",
-        "hun",
-        "fre",
-        "pol",
-        "ger",
-        "por",
         "dut",
-        "cat"
+        "por",
+        "cat",
+        "pol",
+        "fre",
+        "eng",
+        "hun",
+        "ita"
       ],
       "subjects": [
         "Novela de misterio",
