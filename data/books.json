@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-09T07:44:22.768Z",
+  "updatedAt": "2026-12-10T11:20:55.240Z",
   "source": "Open Library / Project Gutenberg",
   "yearCount": 15,
-  "count": 386,
+  "count": 387,
   "items": [
     {
       "id": "book:/works/OL45106188W",
@@ -145,6 +145,36 @@
         "Soccer",
         "Fiction",
         "Adult"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 1
+    },
+    {
+      "id": "book:/works/OL45033863W",
+      "title": "The Mirror of Infinite Endings",
+      "author": "Stephanie Garber",
+      "year": 2026,
+      "image": "https://covers.openlibrary.org/b/id/15201916-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL45033863W",
+      "score": 4.5,
+      "votes": 2,
+      "interest": 47,
+      "language": [
+        "eng"
+      ],
+      "subjects": [
+        "Fantasy",
+        "Romantasy",
+        "Young Adult",
+        "Romance",
+        "Novella",
+        "Fiction",
+        "Fantasy Romance",
+        "Young Adult Fantasy",
+        "Fantasy fiction",
+        "Magic",
+        "Serie:Once_Upon_a_Broken_Heart"
       ],
       "ebookAccess": "no_ebook",
       "editionCount": 1
@@ -1176,6 +1206,39 @@
       "editionCount": 9
     },
     {
+      "id": "book:/works/OL42544936W",
+      "title": "Caught Up",
+      "author": "Navessa Allen",
+      "year": 2025,
+      "image": "https://covers.openlibrary.org/b/id/15093928-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL42544936W",
+      "score": 4.3333335,
+      "votes": 12,
+      "interest": 235,
+      "language": [
+        "eng"
+      ],
+      "subjects": [
+        "American literature",
+        "Dark Romance",
+        "Romance",
+        "Dark",
+        "Spicy",
+        "Second Chance",
+        "Smut",
+        "Contemporary",
+        "Fiction",
+        "Stalker",
+        "Man-woman relationships",
+        "Stalkers",
+        "Mafia",
+        "Voyeurism"
+      ],
+      "ebookAccess": "printdisabled",
+      "editionCount": 3
+    },
+    {
       "id": "book:/works/OL42542598W",
       "title": "The Secret of Secrets",
       "author": "Dan Brown",
@@ -1247,35 +1310,6 @@
       ],
       "ebookAccess": "no_ebook",
       "editionCount": 2
-    },
-    {
-      "id": "book:/works/OL42544936W",
-      "title": "Caught Up",
-      "author": "Navessa Allen",
-      "year": 2025,
-      "image": "https://covers.openlibrary.org/b/id/15093928-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL42544936W",
-      "score": 4.8,
-      "votes": 5,
-      "interest": 160,
-      "language": [
-        "eng"
-      ],
-      "subjects": [
-        "American literature",
-        "Dark Romance",
-        "Romance",
-        "Dark",
-        "Spicy",
-        "Second Chance",
-        "Smut",
-        "Contemporary",
-        "Fiction",
-        "Stalker"
-      ],
-      "ebookAccess": "no_ebook",
-      "editionCount": 3
     },
     {
       "id": "book:/works/OL42424353W",
@@ -1758,9 +1792,9 @@
       "image": "https://covers.openlibrary.org/b/id/14820506-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL37889158W",
-      "score": 4.1666665,
-      "votes": 6,
-      "interest": 326,
+      "score": 4.3333335,
+      "votes": 9,
+      "interest": 382,
       "language": [
         "eng",
         "ger"
@@ -1775,7 +1809,7 @@
         "Romance",
         "Psychological Thriller"
       ],
-      "ebookAccess": "no_ebook",
+      "ebookAccess": "printdisabled",
       "editionCount": 5
     },
     {
@@ -1838,6 +1872,49 @@
       "editionCount": 4
     },
     {
+      "id": "book:/works/OL37577731W",
+      "title": "Powerful",
+      "author": "Lauren Roberts",
+      "year": 2024,
+      "image": "https://covers.openlibrary.org/b/id/15106932-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL37577731W",
+      "score": 4.2,
+      "votes": 5,
+      "interest": 227,
+      "language": [
+        "spa",
+        "eng"
+      ],
+      "subjects": [
+        "Fiction, romance, fantasy"
+      ],
+      "ebookAccess": "printdisabled",
+      "editionCount": 6
+    },
+    {
+      "id": "book:/works/OL37575309W",
+      "title": "Just for the Summer",
+      "author": "Abby Jimenez",
+      "year": 2024,
+      "image": "https://covers.openlibrary.org/b/id/14602781-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL37575309W",
+      "score": 3.25,
+      "votes": 4,
+      "interest": 221,
+      "language": [
+        "eng"
+      ],
+      "subjects": [
+        "American literature",
+        "nyt:combined-print-and-e-book-fiction=2024-04-21",
+        "New York Times bestseller"
+      ],
+      "ebookAccess": "printdisabled",
+      "editionCount": 9
+    },
+    {
       "id": "book:/works/OL37572598W",
       "title": "The Reappearance of Rachel Price",
       "author": "Holly Jackson",
@@ -1864,49 +1941,6 @@
       ],
       "ebookAccess": "no_ebook",
       "editionCount": 18
-    },
-    {
-      "id": "book:/works/OL37575309W",
-      "title": "Just for the Summer",
-      "author": "Abby Jimenez",
-      "year": 2024,
-      "image": "https://covers.openlibrary.org/b/id/14602781-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL37575309W",
-      "score": 3.25,
-      "votes": 4,
-      "interest": 180,
-      "language": [
-        "eng"
-      ],
-      "subjects": [
-        "American literature",
-        "nyt:combined-print-and-e-book-fiction=2024-04-21",
-        "New York Times bestseller"
-      ],
-      "ebookAccess": "no_ebook",
-      "editionCount": 6
-    },
-    {
-      "id": "book:/works/OL37577731W",
-      "title": "Powerful",
-      "author": "Lauren Roberts",
-      "year": 2024,
-      "image": "https://covers.openlibrary.org/b/id/15106932-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL37577731W",
-      "score": 5,
-      "votes": 2,
-      "interest": 175,
-      "language": [
-        "eng",
-        "spa"
-      ],
-      "subjects": [
-        "Fiction, romance, fantasy"
-      ],
-      "ebookAccess": "no_ebook",
-      "editionCount": 5
     },
     {
       "id": "book:/works/OL34780775W",
@@ -2690,6 +2724,33 @@
       "editionCount": 2
     },
     {
+      "id": "book:/works/OL28880495W",
+      "title": "Things We Hide from the Light",
+      "author": "Lucy Score",
+      "year": 2023,
+      "image": "https://covers.openlibrary.org/b/id/13195225-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL28880495W",
+      "score": 4.071429,
+      "votes": 14,
+      "interest": 461,
+      "language": [
+        "ger",
+        "dut",
+        "eng"
+      ],
+      "subjects": [
+        "nyt:combined-print-and-e-book-fiction=2023-03-12",
+        "New York Times bestseller",
+        "collectionid:nyt2020s",
+        "Fiction, romance, contemporary",
+        "Fiction, romance, romantic comedy",
+        "Fiction, romance, suspense"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 7
+    },
+    {
       "id": "book:/works/OL28868481W",
       "title": "The Sun and the Star",
       "author": "Rick Riordan · Mark Oshiro",
@@ -2724,33 +2785,6 @@
       ],
       "ebookAccess": "no_ebook",
       "editionCount": 14
-    },
-    {
-      "id": "book:/works/OL28880495W",
-      "title": "Things We Hide from the Light",
-      "author": "Lucy Score",
-      "year": 2023,
-      "image": "https://covers.openlibrary.org/b/id/13195225-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL28880495W",
-      "score": 4.071429,
-      "votes": 14,
-      "interest": 454,
-      "language": [
-        "dut",
-        "ger",
-        "eng"
-      ],
-      "subjects": [
-        "nyt:combined-print-and-e-book-fiction=2023-03-12",
-        "New York Times bestseller",
-        "collectionid:nyt2020s",
-        "Fiction, romance, contemporary",
-        "Fiction, romance, romantic comedy",
-        "Fiction, romance, suspense"
-      ],
-      "ebookAccess": "no_ebook",
-      "editionCount": 7
     },
     {
       "id": "book:/works/OL38035515W",
@@ -2808,7 +2842,7 @@
       "url": "https://openlibrary.org/works/OL34811234W",
       "score": 4.4,
       "votes": 5,
-      "interest": 408,
+      "interest": 416,
       "language": [
         "spa",
         "dut",
@@ -2821,7 +2855,7 @@
         "nyt:combined-print-and-e-book-fiction=2023-09-24",
         "New York Times bestseller"
       ],
-      "ebookAccess": "no_ebook",
+      "ebookAccess": "printdisabled",
       "editionCount": 8
     },
     {
@@ -2953,7 +2987,7 @@
       "url": "https://openlibrary.org/works/OL33364737W",
       "score": 4.0833335,
       "votes": 12,
-      "interest": 230,
+      "interest": 231,
       "language": [
         "eng"
       ],
@@ -3531,10 +3565,10 @@
       "url": "https://openlibrary.org/works/OL27090610W",
       "score": 4.6190476,
       "votes": 21,
-      "interest": 568,
+      "interest": 569,
       "language": [
-        "eng",
-        "spa"
+        "spa",
+        "eng"
       ],
       "subjects": [
         "young-adult",
@@ -3878,13 +3912,13 @@
       "image": "https://covers.openlibrary.org/b/id/10601402-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL24178205W",
-      "score": 4.1292777,
-      "votes": 263,
-      "interest": 9675,
+      "score": 4.128788,
+      "votes": 264,
+      "interest": 9707,
       "language": [
         "dut",
-        "ita",
         "por",
+        "ita",
         "spa",
         "eng"
       ],
@@ -3949,12 +3983,12 @@
       "image": "https://covers.openlibrary.org/b/id/14614757-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL27297240W",
-      "score": 3.8549619,
-      "votes": 131,
-      "interest": 4416,
+      "score": 3.8731344,
+      "votes": 134,
+      "interest": 4489,
       "language": [
-        "eng",
-        "spa"
+        "spa",
+        "eng"
       ],
       "subjects": [
         "Fiction",
@@ -3972,7 +4006,7 @@
         "Romance",
         "Dark"
       ],
-      "ebookAccess": "no_ebook",
+      "ebookAccess": "printdisabled",
       "editionCount": 8
     },
     {
@@ -3983,9 +4017,9 @@
       "image": "https://covers.openlibrary.org/b/id/11182600-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL24542623W",
-      "score": 3.78481,
-      "votes": 79,
-      "interest": 3700,
+      "score": 3.8,
+      "votes": 80,
+      "interest": 3728,
       "language": [
         "eng"
       ],
@@ -4005,8 +4039,8 @@
         "Contemporary Romance",
         "Young adult fiction"
       ],
-      "ebookAccess": "no_ebook",
-      "editionCount": 5
+      "ebookAccess": "printdisabled",
+      "editionCount": 6
     },
     {
       "id": "book:/works/OL26345722W",
@@ -4127,11 +4161,11 @@
       "url": "https://openlibrary.org/works/OL24706481W",
       "score": 3.9298246,
       "votes": 57,
-      "interest": 1403,
+      "interest": 1410,
       "language": [
-        "eng",
+        "spa",
         "dut",
-        "spa"
+        "eng"
       ],
       "subjects": [
         "Children's fiction",
@@ -4193,16 +4227,16 @@
       "image": "https://covers.openlibrary.org/b/id/10643508-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL21703979W",
-      "score": 4.288889,
-      "votes": 45,
-      "interest": 722,
+      "score": 4.2978725,
+      "votes": 47,
+      "interest": 744,
       "language": [
-        "fre",
         "ger",
         "cze",
         "spa",
-        "eng",
-        "tur"
+        "tur",
+        "fre",
+        "eng"
       ],
       "subjects": [
         "Fiction, romance, fantasy",
@@ -4220,7 +4254,7 @@
         "Fairies",
         "Magic"
       ],
-      "ebookAccess": "no_ebook",
+      "ebookAccess": "printdisabled",
       "editionCount": 19
     },
     {
@@ -4916,6 +4950,26 @@
       "editionCount": 6
     },
     {
+      "id": "book:/works/OL27838518W",
+      "title": "From Blood and Ash",
+      "author": "Jennifer L. Armentrout",
+      "year": 2020,
+      "image": "https://covers.openlibrary.org/b/id/14105538-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL27838518W",
+      "score": 4.185185,
+      "votes": 27,
+      "interest": 578,
+      "language": [
+        "eng"
+      ],
+      "subjects": [
+        "Fiction, romance, general"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 7
+    },
+    {
       "id": "book:/works/OL29328354W",
       "title": "Heart Bones",
       "author": "Colleen Hoover",
@@ -4937,26 +4991,6 @@
       ],
       "ebookAccess": "no_ebook",
       "editionCount": 17
-    },
-    {
-      "id": "book:/works/OL27838518W",
-      "title": "From Blood and Ash",
-      "author": "Jennifer L. Armentrout",
-      "year": 2020,
-      "image": "https://covers.openlibrary.org/b/id/14105538-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL27838518W",
-      "score": 4.1923075,
-      "votes": 26,
-      "interest": 567,
-      "language": [
-        "eng"
-      ],
-      "subjects": [
-        "Fiction, romance, general"
-      ],
-      "ebookAccess": "no_ebook",
-      "editionCount": 7
     },
     {
       "id": "book:/works/OL20893680W",
@@ -5023,6 +5057,46 @@
       "editionCount": 8
     },
     {
+      "id": "book:/works/OL20878311W",
+      "title": "The Thursday Murder Club",
+      "author": "Richard Osman",
+      "year": 2020,
+      "image": "https://covers.openlibrary.org/b/id/10201431-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL20878311W",
+      "score": 3.65,
+      "votes": 20,
+      "interest": 455,
+      "language": [
+        "cat",
+        "fre",
+        "pol",
+        "dut",
+        "ger",
+        "ita",
+        "spa",
+        "heb"
+      ],
+      "subjects": [
+        "Series:Thursday-Murder-Club",
+        "Mystery",
+        "Fiction",
+        "Crime",
+        "Mystery Thriller",
+        "Thriller",
+        "Contemporary",
+        "Murder Mystery",
+        "Cozy Mystery",
+        "English literature",
+        "nyt:trade-fiction-paperback=2021-08-22",
+        "New York Times bestseller",
+        "Older people",
+        "Murder"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 27
+    },
+    {
       "id": "book:/works/OL20780974W",
       "title": "The Tower of Nero",
       "author": "Rick Riordan",
@@ -5047,46 +5121,6 @@
       ],
       "ebookAccess": "printdisabled",
       "editionCount": 21
-    },
-    {
-      "id": "book:/works/OL20878311W",
-      "title": "The Thursday Murder Club",
-      "author": "Richard Osman",
-      "year": 2020,
-      "image": "https://covers.openlibrary.org/b/id/10201431-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL20878311W",
-      "score": 3.65,
-      "votes": 20,
-      "interest": 449,
-      "language": [
-        "eng",
-        "ger",
-        "ita",
-        "spa",
-        "gre",
-        "cat",
-        "dut",
-        "heb"
-      ],
-      "subjects": [
-        "Series:Thursday-Murder-Club",
-        "Mystery",
-        "Fiction",
-        "Crime",
-        "Mystery Thriller",
-        "Thriller",
-        "Contemporary",
-        "Murder Mystery",
-        "Cozy Mystery",
-        "English literature",
-        "nyt:trade-fiction-paperback=2021-08-22",
-        "New York Times bestseller",
-        "Older people",
-        "Murder"
-      ],
-      "ebookAccess": "no_ebook",
-      "editionCount": 27
     },
     {
       "id": "book:/works/OL20742637W",
@@ -5396,14 +5430,14 @@
       "image": "https://covers.openlibrary.org/b/id/9278304-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL20465177W",
-      "score": 4.064935,
-      "votes": 77,
-      "interest": 1606,
+      "score": 4.076923,
+      "votes": 78,
+      "interest": 1659,
       "language": [
         "pol",
+        "eng",
         "spa",
-        "chi",
-        "eng"
+        "chi"
       ],
       "subjects": [
         "Wrecking Ball (Diary of a Wimpy Kid Book 14)",
@@ -5418,7 +5452,7 @@
         "modern day",
         "Middle School"
       ],
-      "ebookAccess": "no_ebook",
+      "ebookAccess": "printdisabled",
       "editionCount": 50
     },
     {
@@ -6178,13 +6212,13 @@
       "image": "https://covers.openlibrary.org/b/id/8361789-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL17850410W",
-      "score": 4.005618,
-      "votes": 178,
-      "interest": 5987,
+      "score": 4.0165744,
+      "votes": 181,
+      "interest": 6028,
       "language": [
+        "dut",
         "eng",
-        "heb",
-        "dut"
+        "heb"
       ],
       "subjects": [
         "Fairies--Fiction.",
@@ -6403,15 +6437,15 @@
       "image": "https://covers.openlibrary.org/b/id/8739376-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL18012166W",
-      "score": 4.172414,
-      "votes": 116,
-      "interest": 1183,
+      "score": 4.179487,
+      "votes": 117,
+      "interest": 1195,
       "language": [
-        "dut",
-        "tur",
+        "eng",
         "por",
         "pol",
-        "eng"
+        "tur",
+        "dut"
       ],
       "subjects": [
         "Fantasy",
@@ -6429,7 +6463,7 @@
         "Witches",
         "Magic"
       ],
-      "ebookAccess": "no_ebook",
+      "ebookAccess": "printdisabled",
       "editionCount": 36
     },
     {
@@ -6830,6 +6864,41 @@
       "editionCount": 15
     },
     {
+      "id": "book:/works/OL19748577W",
+      "title": "Legendary",
+      "author": "Stephanie Garber",
+      "year": 2018,
+      "image": "https://covers.openlibrary.org/b/id/9242465-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL19748577W",
+      "score": 4.0434785,
+      "votes": 23,
+      "interest": 360,
+      "language": [
+        "spa",
+        "ger",
+        "eng"
+      ],
+      "subjects": [
+        "Serie:Caraval",
+        "Performing arts",
+        "Criminals",
+        "Fantasy",
+        "Arranged marriage",
+        "Juvenile fiction",
+        "Fiction",
+        "Ion",
+        "Young adult fiction",
+        "Games",
+        "Sisters",
+        "Children's fiction",
+        "Sisters, fiction",
+        "Magic, fiction"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 21
+    },
+    {
       "id": "book:/works/OL19743864W",
       "title": "Front Desk",
       "author": "Kelly Yang",
@@ -6874,11 +6943,11 @@
       "url": "https://openlibrary.org/works/OL19661009W",
       "score": 4.413793,
       "votes": 29,
-      "interest": 353,
+      "interest": 359,
       "language": [
-        "tur",
+        "pol",
         "eng",
-        "pol"
+        "tur"
       ],
       "subjects": [
         "Fiction, biographical",
@@ -6896,43 +6965,8 @@
         "Fiction, historical",
         "nyt:combined-print-and-e-book-fiction=2018-09-23"
       ],
-      "ebookAccess": "no_ebook",
-      "editionCount": 22
-    },
-    {
-      "id": "book:/works/OL19748577W",
-      "title": "Legendary",
-      "author": "Stephanie Garber",
-      "year": 2018,
-      "image": "https://covers.openlibrary.org/b/id/9242465-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL19748577W",
-      "score": 4.181818,
-      "votes": 22,
-      "interest": 352,
-      "language": [
-        "spa",
-        "ger",
-        "eng"
-      ],
-      "subjects": [
-        "Serie:Caraval",
-        "Performing arts",
-        "Criminals",
-        "Fantasy",
-        "Arranged marriage",
-        "Juvenile fiction",
-        "Fiction",
-        "Ion",
-        "Young adult fiction",
-        "Games",
-        "Sisters",
-        "Children's fiction",
-        "Sisters, fiction",
-        "Magic, fiction"
-      ],
-      "ebookAccess": "no_ebook",
-      "editionCount": 21
+      "ebookAccess": "printdisabled",
+      "editionCount": 23
     },
     {
       "id": "book:/works/OL19352982W",
@@ -7043,15 +7077,15 @@
       "url": "https://openlibrary.org/works/OL17332479W",
       "score": 4.5416665,
       "votes": 96,
-      "interest": 2561,
+      "interest": 2581,
       "language": [
-        "rus",
+        "fre",
         "tur",
-        "ger",
         "por",
-        "eng",
+        "ger",
+        "rus",
         "ukr",
-        "fre"
+        "eng"
       ],
       "subjects": [
         "Young adult fiction",
@@ -7200,13 +7234,13 @@
       "url": "https://openlibrary.org/works/OL17864836W",
       "score": 3.86,
       "votes": 50,
-      "interest": 1741,
+      "interest": 1748,
       "language": [
-        "eng",
+        "dut",
+        "tur",
         "ita",
         "spa",
-        "dut",
-        "tur"
+        "eng"
       ],
       "subjects": [
         "Romance literature",
@@ -7384,7 +7418,7 @@
       "url": "https://openlibrary.org/works/OL21833211W",
       "score": 4.3,
       "votes": 20,
-      "interest": 886,
+      "interest": 901,
       "language": [
         "eng"
       ],
@@ -7956,18 +7990,18 @@
       "image": "https://covers.openlibrary.org/b/id/12646459-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL14908941W",
-      "score": 3.825784,
-      "votes": 287,
-      "interest": 1590,
+      "score": 3.839041,
+      "votes": 292,
+      "interest": 1679,
       "language": [
         "fre",
+        "pol",
         "tur",
-        "gre",
-        "vie",
-        "spa",
+        "chi",
+        "por",
+        "ger",
         "ita",
-        "heb",
-        "pol"
+        "rus"
       ],
       "subjects": [
         "New York Times bestseller",
@@ -8976,18 +9010,18 @@
       "image": "https://covers.openlibrary.org/b/id/13921600-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL5819895W",
-      "score": 3.779661,
-      "votes": 236,
-      "interest": 1637,
+      "score": 3.7773108,
+      "votes": 238,
+      "interest": 1641,
       "language": [
-        "eng",
+        "fre",
+        "pol",
+        "chi",
         "ger",
+        "por",
         "ita",
         "spa",
-        "chi",
-        "por",
-        "fre",
-        "pol"
+        "eng"
       ],
       "subjects": [
         "Fantasy",
@@ -9018,11 +9052,11 @@
       "url": "https://openlibrary.org/works/OL17715454W",
       "score": 3.7333333,
       "votes": 60,
-      "interest": 1422,
+      "interest": 1425,
       "language": [
-        "dut",
-        "pol",
         "fre",
+        "pol",
+        "dut",
         "eng",
         "ger"
       ],
@@ -9094,14 +9128,14 @@
       "votes": 157,
       "interest": 1178,
       "language": [
-        "eng",
-        "nor",
-        "kor",
-        "ger",
-        "vie",
-        "spa",
+        "fre",
+        "pol",
+        "tur",
         "chi",
-        "dan"
+        "ger",
+        "nor",
+        "dan",
+        "rus"
       ],
       "subjects": [
         "Shipwrecks",
@@ -9530,13 +9564,13 @@
       "image": "https://covers.openlibrary.org/b/id/6414916-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL5685119W",
-      "score": 3.6132076,
-      "votes": 106,
-      "interest": 429,
+      "score": 3.6261683,
+      "votes": 107,
+      "interest": 436,
       "language": [
-        "eng",
+        "ger",
         "chi",
-        "ger"
+        "eng"
       ],
       "subjects": [
         "Mystery",
@@ -9851,6 +9885,34 @@
       "editionCount": 42
     },
     {
+      "id": "book:/works/OL5762086W",
+      "title": "The 3 Mistakes of My Life",
+      "author": "Chetan Bhagat",
+      "year": 1990,
+      "image": "https://covers.openlibrary.org/b/id/7434198-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL5762086W",
+      "score": 3.2222223,
+      "votes": 27,
+      "interest": 546,
+      "language": [
+        "eng",
+        "hin",
+        "mar",
+        "guj"
+      ],
+      "subjects": [
+        "Indic fiction (English)",
+        "Cricket stories",
+        "Translations into Gujarati",
+        "Businessmen",
+        "Fiction",
+        "Translations into Hindi"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 10
+    },
+    {
       "id": "book:/works/OL4809317W",
       "title": "Little girl lost",
       "author": "Drew Barrymore",
@@ -9913,34 +9975,6 @@
       ],
       "ebookAccess": "borrowable",
       "editionCount": 65
-    },
-    {
-      "id": "book:/works/OL5762086W",
-      "title": "The 3 Mistakes of My Life",
-      "author": "Chetan Bhagat",
-      "year": 1990,
-      "image": "https://covers.openlibrary.org/b/id/7434198-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL5762086W",
-      "score": 3.2222223,
-      "votes": 27,
-      "interest": 516,
-      "language": [
-        "mar",
-        "guj",
-        "eng",
-        "hin"
-      ],
-      "subjects": [
-        "Indic fiction (English)",
-        "Cricket stories",
-        "Translations into Gujarati",
-        "Businessmen",
-        "Fiction",
-        "Translations into Hindi"
-      ],
-      "ebookAccess": "no_ebook",
-      "editionCount": 10
     },
     {
       "id": "book:/works/OL7924135W",
@@ -10203,12 +10237,12 @@
       "votes": 24,
       "interest": 319,
       "language": [
-        "pol",
-        "fre",
         "eng",
         "spa",
-        "chi",
-        "tur"
+        "pol",
+        "fre",
+        "tur",
+        "chi"
       ],
       "subjects": [
         "Fairy tales",
@@ -10280,6 +10314,46 @@
       "editionCount": 7
     },
     {
+      "id": "book:/works/OL134383W",
+      "title": "Postmortem",
+      "author": "Patricia Cornwell",
+      "year": 1990,
+      "image": "https://covers.openlibrary.org/b/id/6897514-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL134383W",
+      "score": 3.8888888,
+      "votes": 27,
+      "interest": 289,
+      "language": [
+        "fre",
+        "dut",
+        "jpn",
+        "chi",
+        "eng",
+        "por",
+        "ita",
+        "spa"
+      ],
+      "subjects": [
+        "Fiction",
+        "Medical examiners (Law)",
+        "Kay Scarpetta (Fictitious character)",
+        "Virginia in fiction",
+        "Women detectives",
+        "Women physicians in fiction",
+        "Forensic pathologists in fiction",
+        "Women physicians",
+        "Detective and mystery stories",
+        "Forensic pathologists",
+        "Women detectives in fiction",
+        "Medical fiction",
+        "Fiction in French",
+        "Fiction, mystery & detective, women sleuths"
+      ],
+      "ebookAccess": "borrowable",
+      "editionCount": 86
+    },
+    {
       "id": "book:/works/OL134880W",
       "title": "Dawn",
       "author": "V.C. Andrews",
@@ -10314,46 +10388,6 @@
       ],
       "ebookAccess": "borrowable",
       "editionCount": 37
-    },
-    {
-      "id": "book:/works/OL134383W",
-      "title": "Postmortem",
-      "author": "Patricia Cornwell",
-      "year": 1990,
-      "image": "https://covers.openlibrary.org/b/id/6897514-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL134383W",
-      "score": 3.8461537,
-      "votes": 26,
-      "interest": 275,
-      "language": [
-        "dut",
-        "por",
-        "fre",
-        "spa",
-        "jpn",
-        "eng",
-        "ger",
-        "chi"
-      ],
-      "subjects": [
-        "Fiction",
-        "Medical examiners (Law)",
-        "Kay Scarpetta (Fictitious character)",
-        "Virginia in fiction",
-        "Women detectives",
-        "Women physicians in fiction",
-        "Forensic pathologists in fiction",
-        "Women physicians",
-        "Detective and mystery stories",
-        "Forensic pathologists",
-        "Women detectives in fiction",
-        "Medical fiction",
-        "Fiction in French",
-        "Fiction, mystery & detective, women sleuths"
-      ],
-      "ebookAccess": "borrowable",
-      "editionCount": 84
     },
     {
       "id": "book:/works/OL12388W",
@@ -10495,17 +10529,17 @@
       "image": "https://covers.openlibrary.org/b/id/9176033-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL45885W",
-      "score": 4.134228,
-      "votes": 149,
-      "interest": 1695,
+      "score": 4.14,
+      "votes": 150,
+      "interest": 1704,
       "language": [
-        "wel",
-        "spa",
-        "kor",
-        "ger",
-        "por",
         "fre",
         "pol",
+        "dut",
+        "chi",
+        "por",
+        "ger",
+        "ita",
         "urd"
       ],
       "subjects": [
@@ -11307,16 +11341,16 @@
       "url": "https://openlibrary.org/works/OL45804W",
       "score": 3.9430895,
       "votes": 123,
-      "interest": 1546,
+      "interest": 1555,
       "language": [
-        "pol",
-        "dan",
-        "heb",
-        "ast",
-        "sco",
         "fre",
-        "spa",
-        "rus"
+        "pol",
+        "jpn",
+        "chi",
+        "ger",
+        "dan",
+        "rus",
+        "ita"
       ],
       "subjects": [
         "Animals",
