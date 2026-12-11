@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T11:20:42.154Z",
+  "updatedAt": "2026-12-11T12:07:50.359Z",
   "year": 2026,
   "count": 32,
   "sources": [
@@ -212,18 +212,6 @@
       "description": "Ana Huang"
     },
     {
-      "id": "ol:/works/OL44800712W",
-      "title": "Dear Debbie",
-      "url": "https://openlibrary.org/works/OL44800712W",
-      "category": "书籍",
-      "type": "book",
-      "image": "https://covers.openlibrary.org/b/id/15171146-M.jpg",
-      "year": 2026,
-      "score": 4.5,
-      "source": "Open Library",
-      "description": "Freida McFadden"
-    },
-    {
       "id": "ol:/works/OL45732307W",
       "title": "The Calamity Club",
       "url": "https://openlibrary.org/works/OL45732307W",
@@ -234,6 +222,18 @@
       "score": 2.5,
       "source": "Open Library",
       "description": "Kathryn Stockett"
+    },
+    {
+      "id": "ol:/works/OL44800712W",
+      "title": "Dear Debbie",
+      "url": "https://openlibrary.org/works/OL44800712W",
+      "category": "书籍",
+      "type": "book",
+      "image": "https://covers.openlibrary.org/b/id/15171146-M.jpg",
+      "year": 2026,
+      "score": 4.5,
+      "source": "Open Library",
+      "description": "Freida McFadden"
     },
     {
       "id": "ol:/works/OL44870937W",

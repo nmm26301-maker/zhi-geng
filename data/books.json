@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-10T11:20:55.240Z",
+  "updatedAt": "2026-12-11T12:08:05.365Z",
   "source": "Open Library / Project Gutenberg",
   "yearCount": 15,
-  "count": 387,
+  "count": 389,
   "items": [
     {
       "id": "book:/works/OL45106188W",
@@ -30,6 +30,34 @@
         "Enemies To Lovers",
         "Fiction",
         "Smut"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 1
+    },
+    {
+      "id": "book:/works/OL45732307W",
+      "title": "The Calamity Club",
+      "author": "Kathryn Stockett",
+      "year": 2026,
+      "image": "https://covers.openlibrary.org/b/id/15236189-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL45732307W",
+      "score": 2.5,
+      "votes": 2,
+      "interest": 98,
+      "language": [
+        "eng"
+      ],
+      "subjects": [
+        "Women—Fiction",
+        "Abandoned children—Fiction",
+        "Depressions--1929--United States—Fiction",
+        "Friendship—Fiction",
+        "Sisters—Fiction",
+        "Women--Social conditions—Fiction",
+        "Orphans—Fiction",
+        "Oxford (Miss.)--History--20th century—Fiction",
+        "United States--History--1933-1945--Fiction"
       ],
       "ebookAccess": "no_ebook",
       "editionCount": 1
@@ -63,34 +91,6 @@
       ],
       "ebookAccess": "no_ebook",
       "editionCount": 2
-    },
-    {
-      "id": "book:/works/OL45732307W",
-      "title": "The Calamity Club",
-      "author": "Kathryn Stockett",
-      "year": 2026,
-      "image": "https://covers.openlibrary.org/b/id/15236189-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL45732307W",
-      "score": 2.5,
-      "votes": 2,
-      "interest": 75,
-      "language": [
-        "eng"
-      ],
-      "subjects": [
-        "Women—Fiction",
-        "Abandoned children—Fiction",
-        "Depressions--1929--United States—Fiction",
-        "Friendship—Fiction",
-        "Sisters—Fiction",
-        "Women--Social conditions—Fiction",
-        "Orphans—Fiction",
-        "Oxford (Miss.)--History--20th century—Fiction",
-        "United States--History--1933-1945--Fiction"
-      ],
-      "ebookAccess": "no_ebook",
-      "editionCount": 1
     },
     {
       "id": "book:/works/OL44870937W",
@@ -999,13 +999,13 @@
       "url": "https://openlibrary.org/works/OL43426400W",
       "score": 4.5348835,
       "votes": 43,
-      "interest": 1513,
+      "interest": 1542,
       "language": [
         "eng",
-        "ger",
-        "ita",
         "spa",
-        "dut"
+        "ita",
+        "dut",
+        "ger"
       ],
       "subjects": [
         "Dystopia",
@@ -1017,7 +1017,11 @@
         "Adventure",
         "Science Fiction Fantasy",
         "Juegos del hambre",
-        "Serie:The_Hunger_Games"
+        "Serie:The_Hunger_Games",
+        "Survival",
+        "Juvenile fiction",
+        "Television programs",
+        "Interpersonal relations"
       ],
       "ebookAccess": "printdisabled",
       "editionCount": 12
@@ -1583,6 +1587,34 @@
       ],
       "ebookAccess": "no_ebook",
       "editionCount": 6
+    },
+    {
+      "id": "book:/works/OL42397881W",
+      "title": "First Time Caller",
+      "author": "B.K. Borison",
+      "year": 2025,
+      "image": "https://covers.openlibrary.org/b/id/15645430-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL42397881W",
+      "score": 5,
+      "votes": 1,
+      "interest": 50,
+      "language": [
+        "eng"
+      ],
+      "subjects": [
+        "American literature",
+        "Romance",
+        "Contemporary",
+        "Contemporary Romance",
+        "Fiction",
+        "Adult",
+        "Friends To Lovers",
+        "Forced Proximity",
+        "Rom Com"
+      ],
+      "ebookAccess": "printdisabled",
+      "editionCount": 3
     },
     {
       "id": "book:/works/OL42419161W",
@@ -3132,10 +3164,10 @@
       "url": "https://openlibrary.org/works/OL27818823W",
       "score": 4.1022725,
       "votes": 176,
-      "interest": 5989,
+      "interest": 6017,
       "language": [
-        "eng",
-        "spa"
+        "spa",
+        "eng"
       ],
       "subjects": [
         "Romance",
@@ -3153,7 +3185,7 @@
         "Fiction, general",
         "Serie:Twisted"
       ],
-      "ebookAccess": "no_ebook",
+      "ebookAccess": "printdisabled",
       "editionCount": 10
     },
     {
@@ -3166,7 +3198,7 @@
       "url": "https://openlibrary.org/works/OL27245843W",
       "score": 3.8055556,
       "votes": 108,
-      "interest": 4632,
+      "interest": 4680,
       "language": [
         "eng",
         "spa"
@@ -3187,7 +3219,7 @@
         "New Adult",
         "Contemporary Romance"
       ],
-      "ebookAccess": "no_ebook",
+      "ebookAccess": "printdisabled",
       "editionCount": 7
     },
     {
@@ -4019,7 +4051,7 @@
       "url": "https://openlibrary.org/works/OL24542623W",
       "score": 3.8,
       "votes": 80,
-      "interest": 3728,
+      "interest": 3731,
       "language": [
         "eng"
       ],
@@ -4161,7 +4193,7 @@
       "url": "https://openlibrary.org/works/OL24706481W",
       "score": 3.9298246,
       "votes": 57,
-      "interest": 1410,
+      "interest": 1412,
       "language": [
         "spa",
         "dut",
@@ -4338,9 +4370,9 @@
       "image": "https://covers.openlibrary.org/b/id/15127291-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL25957469W",
-      "score": 4.0689654,
-      "votes": 29,
-      "interest": 640,
+      "score": 4.0666666,
+      "votes": 30,
+      "interest": 661,
       "language": [
         "chi",
         "eng"
@@ -4574,18 +4606,18 @@
       "image": "https://covers.openlibrary.org/b/id/10313767-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL20965973W",
-      "score": 4.0319147,
-      "votes": 94,
-      "interest": 2501,
+      "score": 4.0416665,
+      "votes": 96,
+      "interest": 2510,
       "language": [
-        "eng",
         "rum",
-        "ger",
-        "por",
-        "gre",
-        "swe",
         "tur",
-        "fre"
+        "fre",
+        "ger",
+        "swe",
+        "gre",
+        "eng",
+        "por"
       ],
       "subjects": [
         "Fiction",
@@ -4865,15 +4897,15 @@
       "image": "https://covers.openlibrary.org/b/id/9255512-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL20639427W",
-      "score": 4.1923075,
-      "votes": 26,
-      "interest": 700,
+      "score": 4.185185,
+      "votes": 27,
+      "interest": 713,
       "language": [
         "fre",
-        "spa",
         "pol",
-        "eng",
-        "heb"
+        "spa",
+        "heb",
+        "eng"
       ],
       "subjects": [
         "Young adult fiction, mysteries & detective stories",
@@ -4886,9 +4918,12 @@
         "Young adult fiction, thrillers & suspense, general",
         "High school students",
         "Fiction",
-        "High schools"
+        "High schools",
+        "Large type books",
+        "Mystery and detective stories",
+        "Truth or dare (Game)"
       ],
-      "ebookAccess": "no_ebook",
+      "ebookAccess": "printdisabled",
       "editionCount": 14
     },
     {
@@ -5263,7 +5298,7 @@
       "url": "https://openlibrary.org/works/OL20652090W",
       "score": 4.0740743,
       "votes": 27,
-      "interest": 375,
+      "interest": 382,
       "language": [
         "eng"
       ],
@@ -5283,8 +5318,8 @@
         "Sex crimes",
         "Literary"
       ],
-      "ebookAccess": "no_ebook",
-      "editionCount": 11
+      "ebookAccess": "printdisabled",
+      "editionCount": 12
     },
     {
       "id": "book:/works/OL21676651W",
@@ -5354,15 +5389,15 @@
       "image": "https://covers.openlibrary.org/b/id/13156188-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL20646061W",
-      "score": 4.0612245,
-      "votes": 196,
-      "interest": 6894,
+      "score": 4.06599,
+      "votes": 197,
+      "interest": 6909,
       "language": [
+        "pol",
         "dut",
+        "tur",
         "por",
         "ger",
-        "pol",
-        "eng",
         "ita",
         "spa",
         "heb"
@@ -5729,6 +5764,29 @@
       "editionCount": 16
     },
     {
+      "id": "book:/works/OL20145719W",
+      "title": "Defy Me (Shatter Me)",
+      "author": "Tahereh Mafi",
+      "year": 2019,
+      "image": "https://covers.openlibrary.org/b/id/8791330-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL20145719W",
+      "score": 4.7222223,
+      "votes": 18,
+      "interest": 571,
+      "language": [
+        "eng"
+      ],
+      "subjects": [
+        "Fantasy fiction",
+        "Science fiction",
+        "Soldiers, fiction",
+        "Children's fiction"
+      ],
+      "ebookAccess": "printdisabled",
+      "editionCount": 8
+    },
+    {
       "id": "book:/works/OL20650912W",
       "title": "House of Earth and Blood",
       "author": "Sarah J. Maas",
@@ -5766,29 +5824,6 @@
       "editionCount": 20
     },
     {
-      "id": "book:/works/OL20145719W",
-      "title": "Defy Me (Shatter Me)",
-      "author": "Tahereh Mafi",
-      "year": 2019,
-      "image": "https://covers.openlibrary.org/b/id/8791330-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL20145719W",
-      "score": 4.7222223,
-      "votes": 18,
-      "interest": 558,
-      "language": [
-        "eng"
-      ],
-      "subjects": [
-        "Fantasy fiction",
-        "Science fiction",
-        "Soldiers, fiction",
-        "Children's fiction"
-      ],
-      "ebookAccess": "printdisabled",
-      "editionCount": 8
-    },
-    {
       "id": "book:/works/OL20783698W",
       "title": "On Earth We're Briefly Gorgeous",
       "author": "Ocean Vuong",
@@ -5798,8 +5833,9 @@
       "url": "https://openlibrary.org/works/OL20783698W",
       "score": 4.2352943,
       "votes": 34,
-      "interest": 552,
+      "interest": 556,
       "language": [
+        "fre",
         "eng"
       ],
       "subjects": [
@@ -5818,7 +5854,7 @@
         "Children of prostitutes",
         "Schizophrenics"
       ],
-      "ebookAccess": "no_ebook",
+      "ebookAccess": "printdisabled",
       "editionCount": 14
     },
     {
@@ -6071,16 +6107,16 @@
       "image": "https://covers.openlibrary.org/b/id/12366815-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL20129837W",
-      "score": 4.25,
-      "votes": 12,
-      "interest": 426,
+      "score": 4.230769,
+      "votes": 13,
+      "interest": 437,
       "language": [
-        "spa",
-        "fre",
-        "por",
-        "ita",
         "cat",
-        "eng"
+        "fre",
+        "spa",
+        "ita",
+        "eng",
+        "por"
       ],
       "subjects": [
         "Science Fiction",
@@ -6109,9 +6145,9 @@
       "image": "https://covers.openlibrary.org/b/id/8793300-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL20149092W",
-      "score": 2.5,
-      "votes": 6,
-      "interest": 424,
+      "score": 2.857143,
+      "votes": 7,
+      "interest": 436,
       "language": [
         "pol",
         "eng"
@@ -6364,14 +6400,14 @@
       "url": "https://openlibrary.org/works/OL20150260W",
       "score": 4.0229883,
       "votes": 87,
-      "interest": 2003,
+      "interest": 2023,
       "language": [
-        "ita",
-        "heb",
-        "ger",
-        "baq",
-        "spa",
         "pol",
+        "ger",
+        "ita",
+        "spa",
+        "baq",
+        "heb",
         "eng"
       ],
       "subjects": [
@@ -6476,7 +6512,7 @@
       "url": "https://openlibrary.org/works/OL19737574W",
       "score": 4.1153846,
       "votes": 26,
-      "interest": 832,
+      "interest": 846,
       "language": [
         "eng"
       ],
@@ -6895,7 +6931,7 @@
         "Sisters, fiction",
         "Magic, fiction"
       ],
-      "ebookAccess": "no_ebook",
+      "ebookAccess": "printdisabled",
       "editionCount": 21
     },
     {
@@ -7409,6 +7445,34 @@
       "editionCount": 34
     },
     {
+      "id": "book:/works/OL22057778W",
+      "title": "The Mistake",
+      "author": "Elle Kennedy",
+      "year": 2015,
+      "image": "https://covers.openlibrary.org/b/id/10420220-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL22057778W",
+      "score": 3.75,
+      "votes": 16,
+      "interest": 909,
+      "language": [
+        "dut",
+        "tur",
+        "por",
+        "ger",
+        "ita",
+        "eng"
+      ],
+      "subjects": [
+        "College students",
+        "Fiction",
+        "Hockey players",
+        "Series:Off-Campus"
+      ],
+      "ebookAccess": "printdisabled",
+      "editionCount": 11
+    },
+    {
       "id": "book:/works/OL21833211W",
       "title": "Priest",
       "author": "Sierra Simone",
@@ -7428,34 +7492,6 @@
       ],
       "ebookAccess": "printdisabled",
       "editionCount": 5
-    },
-    {
-      "id": "book:/works/OL22057778W",
-      "title": "The Mistake",
-      "author": "Elle Kennedy",
-      "year": 2015,
-      "image": "https://covers.openlibrary.org/b/id/10420220-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL22057778W",
-      "score": 3.75,
-      "votes": 16,
-      "interest": 859,
-      "language": [
-        "tur",
-        "ita",
-        "por",
-        "dut",
-        "ger",
-        "eng"
-      ],
-      "subjects": [
-        "College students",
-        "Fiction",
-        "Hockey players",
-        "Series:Off-Campus"
-      ],
-      "ebookAccess": "printdisabled",
-      "editionCount": 11
     },
     {
       "id": "book:/works/OL17718538W",
@@ -7715,7 +7751,7 @@
       "url": "https://openlibrary.org/works/OL20121596W",
       "score": 4.0526314,
       "votes": 38,
-      "interest": 549,
+      "interest": 569,
       "language": [
         "eng"
       ],
@@ -7803,7 +7839,7 @@
       "url": "https://openlibrary.org/works/OL17310882W",
       "score": 4.418605,
       "votes": 43,
-      "interest": 495,
+      "interest": 500,
       "language": [
         "spa",
         "por",
@@ -9012,7 +9048,7 @@
       "url": "https://openlibrary.org/works/OL5819895W",
       "score": 3.7773108,
       "votes": 238,
-      "interest": 1641,
+      "interest": 1642,
       "language": [
         "fre",
         "pol",
@@ -9984,14 +10020,14 @@
       "image": "https://covers.openlibrary.org/b/id/182352-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL7924135W",
-      "score": 4.010309,
-      "votes": 97,
-      "interest": 495,
+      "score": 4.0392156,
+      "votes": 102,
+      "interest": 517,
       "language": [
         "fre",
         "dut",
-        "spa",
-        "eng"
+        "eng",
+        "spa"
       ],
       "subjects": [
         "series:The Wheel of Time",
@@ -10096,12 +10132,12 @@
       "url": "https://openlibrary.org/works/OL2919959W",
       "score": 4.2954545,
       "votes": 44,
-      "interest": 416,
+      "interest": 417,
       "language": [
-        "eng",
+        "fre",
         "spa",
         "jpn",
-        "fre"
+        "eng"
       ],
       "subjects": [
         "Reading Level-Grade 9",
@@ -10132,13 +10168,13 @@
       "url": "https://openlibrary.org/works/OL261196W",
       "score": 4.0819674,
       "votes": 61,
-      "interest": 356,
+      "interest": 359,
       "language": [
-        "spa",
-        "ice",
         "lat",
-        "eng",
-        "heb"
+        "ice",
+        "spa",
+        "heb",
+        "eng"
       ],
       "subjects": [
         "Stories in rhyme",
@@ -10733,14 +10769,14 @@
       "votes": 88,
       "interest": 454,
       "language": [
-        "eng",
+        "fre",
         "ger",
-        "fin",
         "ita",
         "spa",
         "per",
         "heb",
-        "fre"
+        "fin",
+        "eng"
       ],
       "subjects": [
         "travel",
@@ -11003,16 +11039,16 @@
       "url": "https://openlibrary.org/works/OL27466W",
       "score": 3.9130435,
       "votes": 23,
-      "interest": 211,
+      "interest": 212,
       "language": [
-        "eng",
-        "ger",
-        "bul",
+        "heb",
+        "tur",
         "spa",
         "por",
-        "tur",
-        "heb",
-        "pol"
+        "eng",
+        "bul",
+        "pol",
+        "ger"
       ],
       "subjects": [
         "English Fantasy fiction",
@@ -11284,6 +11320,46 @@
       ],
       "ebookAccess": "borrowable",
       "editionCount": 6
+    },
+    {
+      "id": "book:/works/OL10619251W",
+      "title": "Where's Spot?",
+      "author": "Eric Hill",
+      "year": 1980,
+      "image": "https://covers.openlibrary.org/b/id/1199330-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL10619251W",
+      "score": 4.5555553,
+      "votes": 9,
+      "interest": 142,
+      "language": [
+        "por",
+        "heb",
+        "gle",
+        "chi",
+        "und",
+        "ita",
+        "mul",
+        "ara"
+      ],
+      "subjects": [
+        "Toy and movable books",
+        "Fiction",
+        "Specimens",
+        "Animals",
+        "Dogs",
+        "Juvenile fiction",
+        "Spot (Fictitious character)",
+        "Readers",
+        "Spanish language materials",
+        "Bilingual",
+        "Puppies",
+        "Juvenile literature",
+        "Hindi language materials",
+        "Readers (Elementary)"
+      ],
+      "ebookAccess": "borrowable",
+      "editionCount": 64
     },
     {
       "id": "book:/works/OL9367818W",
@@ -11716,15 +11792,15 @@
       "url": "https://openlibrary.org/works/OL52982W",
       "score": 4.3636365,
       "votes": 11,
-      "interest": 272,
+      "interest": 274,
       "language": [
         "fre",
+        "jpn",
         "chi",
-        "ger",
-        "spa",
         "eng",
-        "gre",
-        "jpn"
+        "spa",
+        "ger",
+        "gre"
       ],
       "subjects": [
         "Juvenile literature",
@@ -11783,6 +11859,38 @@
       ],
       "ebookAccess": "borrowable",
       "editionCount": 104
+    },
+    {
+      "id": "book:/works/OL13977W",
+      "title": "Nine Princes in Amber",
+      "author": "Roger Zelazny",
+      "year": 1970,
+      "image": "https://covers.openlibrary.org/b/id/535139-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL13977W",
+      "score": 3.974359,
+      "votes": 39,
+      "interest": 191,
+      "language": [
+        "fre",
+        "heb",
+        "eng"
+      ],
+      "subjects": [
+        "Parallel Worlds",
+        "Amber (Imaginary place)",
+        "Fiction",
+        "Fantasy",
+        "Reading Level-Grade 11",
+        "Reading Level-Grade 10",
+        "Reading Level-Grade 12",
+        "Large type books",
+        "Amber (imaginary place), fiction",
+        "Fiction, science fiction, general",
+        "Corwin (fictitious character : zelazny), fiction"
+      ],
+      "ebookAccess": "borrowable",
+      "editionCount": 22
     },
     {
       "id": "book:/works/OL500177W",
@@ -11856,38 +11964,6 @@
       ],
       "ebookAccess": "borrowable",
       "editionCount": 113
-    },
-    {
-      "id": "book:/works/OL13977W",
-      "title": "Nine Princes in Amber",
-      "author": "Roger Zelazny",
-      "year": 1970,
-      "image": "https://covers.openlibrary.org/b/id/535139-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL13977W",
-      "score": 3.9736843,
-      "votes": 38,
-      "interest": 180,
-      "language": [
-        "fre",
-        "heb",
-        "eng"
-      ],
-      "subjects": [
-        "Parallel Worlds",
-        "Amber (Imaginary place)",
-        "Fiction",
-        "Fantasy",
-        "Reading Level-Grade 11",
-        "Reading Level-Grade 10",
-        "Reading Level-Grade 12",
-        "Large type books",
-        "Amber (imaginary place), fiction",
-        "Fiction, science fiction, general",
-        "Corwin (fictitious character : zelazny), fiction"
-      ],
-      "ebookAccess": "borrowable",
-      "editionCount": 22
     },
     {
       "id": "book:/works/OL64225W",
@@ -12010,8 +12086,8 @@
       "votes": 18,
       "interest": 152,
       "language": [
-        "eng",
-        "chi"
+        "chi",
+        "eng"
       ],
       "subjects": [
         "Dr. Seuss",
