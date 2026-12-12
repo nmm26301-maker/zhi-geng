@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T12:08:05.365Z",
+  "updatedAt": "2026-12-12T12:21:53.580Z",
   "source": "Open Library / Project Gutenberg",
   "yearCount": 15,
   "count": 389,
@@ -3017,9 +3017,9 @@
       "image": "https://covers.openlibrary.org/b/id/13124827-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL33364737W",
-      "score": 4.0833335,
-      "votes": 12,
-      "interest": 231,
+      "score": 3.8461537,
+      "votes": 13,
+      "interest": 233,
       "language": [
         "eng"
       ],
@@ -3036,7 +3036,7 @@
         "Young Adult Fantasy"
       ],
       "ebookAccess": "printdisabled",
-      "editionCount": 10
+      "editionCount": 11
     },
     {
       "id": "book:/works/OL36775731W",
@@ -10132,12 +10132,12 @@
       "url": "https://openlibrary.org/works/OL2919959W",
       "score": 4.2954545,
       "votes": 44,
-      "interest": 417,
+      "interest": 418,
       "language": [
-        "fre",
         "spa",
-        "jpn",
-        "eng"
+        "fre",
+        "eng",
+        "jpn"
       ],
       "subjects": [
         "Reading Level-Grade 9",
