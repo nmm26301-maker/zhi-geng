@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T12:21:53.580Z",
+  "updatedAt": "2026-12-13T10:03:54.532Z",
   "source": "Open Library / Project Gutenberg",
   "yearCount": 15,
   "count": 389,
@@ -1088,9 +1088,9 @@
       "image": "https://covers.openlibrary.org/b/id/15268683-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL42830484W",
-      "score": 4.030303,
-      "votes": 33,
-      "interest": 998,
+      "score": 4.0571427,
+      "votes": 35,
+      "interest": 1054,
       "language": [
         "ind"
       ],
@@ -1886,7 +1886,7 @@
       "url": "https://openlibrary.org/works/OL37859241W",
       "score": 3.9,
       "votes": 10,
-      "interest": 245,
+      "interest": 247,
       "language": [
         "eng"
       ],
@@ -3443,7 +3443,7 @@
       "url": "https://openlibrary.org/works/OL27092839W",
       "score": 3.875,
       "votes": 16,
-      "interest": 903,
+      "interest": 915,
       "language": [
         "eng"
       ],
@@ -4299,7 +4299,7 @@
       "url": "https://openlibrary.org/works/OL26864096W",
       "score": 4.090909,
       "votes": 11,
-      "interest": 670,
+      "interest": 672,
       "language": [
         "eng"
       ],
@@ -5068,7 +5068,7 @@
       "url": "https://openlibrary.org/works/OL20758187W",
       "score": 4.3,
       "votes": 20,
-      "interest": 542,
+      "interest": 545,
       "language": [
         "eng"
       ],
@@ -5669,10 +5669,10 @@
       "url": "https://openlibrary.org/works/OL20140528W",
       "score": 4.42,
       "votes": 50,
-      "interest": 741,
+      "interest": 744,
       "language": [
-        "eng",
-        "spa"
+        "spa",
+        "eng"
       ],
       "subjects": [
         "Middle school and Teenage life",
@@ -6611,7 +6611,7 @@
       "url": "https://openlibrary.org/works/OL19744698W",
       "score": 4,
       "votes": 11,
-      "interest": 652,
+      "interest": 654,
       "language": [
         "spa",
         "eng"
@@ -7619,10 +7619,10 @@
       "url": "https://openlibrary.org/works/OL34965326W",
       "score": 3.8636363,
       "votes": 22,
-      "interest": 642,
+      "interest": 646,
       "language": [
-        "ind",
         "spa",
+        "ind",
         "eng"
       ],
       "subjects": [
@@ -8561,6 +8561,46 @@
       "editionCount": 21
     },
     {
+      "id": "book:/works/OL16175854W",
+      "title": "Inheritance",
+      "author": "Christopher Paolini",
+      "year": 2010,
+      "image": "https://covers.openlibrary.org/b/id/6973055-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL16175854W",
+      "score": 3.75,
+      "votes": 60,
+      "interest": 408,
+      "language": [
+        "cat",
+        "heb",
+        "spa",
+        "fre",
+        "ger",
+        "vie",
+        "eng",
+        "fin"
+      ],
+      "subjects": [
+        "Fantasy",
+        "Dragons",
+        "Fiction",
+        "Magic",
+        "Imaginary places",
+        "Juvenile fiction",
+        "Fantasy fiction",
+        "Young adult fiction",
+        "American Fantasy fiction",
+        "Children's fiction",
+        "Dragons, fiction",
+        "Inheritance - The Inheritance Cycle",
+        "The Inheritance Cycle",
+        "New York Times bestseller"
+      ],
+      "ebookAccess": "borrowable",
+      "editionCount": 38
+    },
+    {
       "id": "book:/works/OL15110519W",
       "title": "The wimpy kid movie diary",
       "author": "Jeff Kinney",
@@ -8624,45 +8664,6 @@
       ],
       "ebookAccess": "borrowable",
       "editionCount": 20
-    },
-    {
-      "id": "book:/works/OL16175854W",
-      "title": "Inheritance",
-      "author": "Christopher Paolini",
-      "year": 2010,
-      "image": "https://covers.openlibrary.org/b/id/6973055-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL16175854W",
-      "score": 3.7413793,
-      "votes": 58,
-      "interest": 360,
-      "language": [
-        "ger",
-        "heb",
-        "cat",
-        "fre",
-        "vie",
-        "eng",
-        "spa"
-      ],
-      "subjects": [
-        "Fantasy",
-        "Dragons",
-        "Fiction",
-        "Magic",
-        "Imaginary places",
-        "Juvenile fiction",
-        "Fantasy fiction",
-        "Young adult fiction",
-        "American Fantasy fiction",
-        "Children's fiction",
-        "Dragons, fiction",
-        "Inheritance - The Inheritance Cycle",
-        "The Inheritance Cycle",
-        "New York Times bestseller"
-      ],
-      "ebookAccess": "borrowable",
-      "editionCount": 38
     },
     {
       "id": "book:/works/OL15493120W",
@@ -9125,12 +9126,12 @@
       "url": "https://openlibrary.org/works/OL468658W",
       "score": 4.22549,
       "votes": 102,
-      "interest": 1278,
+      "interest": 1283,
       "language": [
-        "chi",
+        "spa",
         "ita",
         "ger",
-        "spa",
+        "chi",
         "eng"
       ],
       "subjects": [
@@ -9857,12 +9858,12 @@
       "url": "https://openlibrary.org/works/OL86707W",
       "score": 4.473054,
       "votes": 167,
-      "interest": 926,
+      "interest": 927,
       "language": [
-        "chi",
         "spa",
-        "eng",
-        "heb"
+        "heb",
+        "chi",
+        "eng"
       ],
       "subjects": [
         "Juvenile Fiction",
@@ -11491,14 +11492,14 @@
       "image": "https://covers.openlibrary.org/b/id/12388102-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL268217W",
-      "score": 4.179487,
-      "votes": 39,
-      "interest": 952,
+      "score": 4.175,
+      "votes": 40,
+      "interest": 955,
       "language": [
-        "eng",
-        "dan",
         "spa",
-        "fre"
+        "fre",
+        "dan",
+        "eng"
       ],
       "subjects": [
         "Children's Middle Grade Books",
