@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-13T10:03:54.532Z",
+  "updatedAt": "2026-12-14T10:51:00.679Z",
   "source": "Open Library / Project Gutenberg",
   "yearCount": 15,
-  "count": 389,
+  "count": 397,
   "items": [
     {
       "id": "book:/works/OL45106188W",
@@ -1137,10 +1137,10 @@
       "url": "https://openlibrary.org/works/OL42487406W",
       "score": 3.9285715,
       "votes": 14,
-      "interest": 538,
+      "interest": 554,
       "language": [
-        "por",
-        "eng"
+        "eng",
+        "por"
       ],
       "subjects": [
         "Young adult fiction, social themes, class differences",
@@ -1699,6 +1699,31 @@
       "editionCount": 2
     },
     {
+      "id": "book:/works/OL44080815W",
+      "title": "This Thing Called Love",
+      "author": "Deblina Bhattacharyya",
+      "year": 2024,
+      "image": "https://covers.openlibrary.org/b/id/15128130-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL44080815W",
+      "score": 3.8095238,
+      "votes": 63,
+      "interest": 2484,
+      "language": [
+        "eng"
+      ],
+      "subjects": [
+        "Fiction",
+        "Romance fiction",
+        "Arranged marriage",
+        "Married people",
+        "Cooks",
+        "Authors"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 2
+    },
+    {
       "id": "book:/works/OL38128674W",
       "title": "Lights Out",
       "author": "Navessa Allen",
@@ -1706,13 +1731,13 @@
       "image": "https://covers.openlibrary.org/b/id/14641117-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL38128674W",
-      "score": 4.1666665,
-      "votes": 48,
-      "interest": 1741,
+      "score": 4.2115383,
+      "votes": 52,
+      "interest": 1839,
       "language": [
+        "spa",
         "eng",
-        "por",
-        "spa"
+        "por"
       ],
       "subjects": [
         "romance",
@@ -1778,6 +1803,32 @@
       ],
       "ebookAccess": "no_ebook",
       "editionCount": 5
+    },
+    {
+      "id": "book:/works/OL37624474W",
+      "title": "I Hope This Doesn't Find You",
+      "author": "Ann Liang",
+      "year": 2024,
+      "image": "https://covers.openlibrary.org/b/id/14576187-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL37624474W",
+      "score": 4.285714,
+      "votes": 21,
+      "interest": 641,
+      "language": [
+        "eng"
+      ],
+      "subjects": [
+        "nyt:young-adult-hardcover=2024-02-25",
+        "New York Times bestseller",
+        "Young adult fiction",
+        "Romance fiction",
+        "High school students",
+        "Electronic mail messages",
+        "Competition (Psychology)"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 3
     },
     {
       "id": "book:/works/OL37576476W",
@@ -2657,9 +2708,9 @@
       "image": "https://covers.openlibrary.org/b/id/13820942-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL34955908W",
-      "score": 3.8695652,
-      "votes": 23,
-      "interest": 631,
+      "score": 3.875,
+      "votes": 24,
+      "interest": 638,
       "language": [
         "eng",
         "dut"
@@ -2754,6 +2805,30 @@
       ],
       "ebookAccess": "no_ebook",
       "editionCount": 2
+    },
+    {
+      "id": "book:/works/OL34744532W",
+      "title": "Fabricante de lágrimas",
+      "author": "Erin Doom",
+      "year": 2023,
+      "image": "https://covers.openlibrary.org/b/id/13464219-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL34744532W",
+      "score": 3.6086957,
+      "votes": 23,
+      "interest": 469,
+      "language": [
+        "spa"
+      ],
+      "subjects": [
+        "Young adult fiction",
+        "Romance fiction",
+        "Orphans",
+        "Adoption",
+        "Legends"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 1
     },
     {
       "id": "book:/works/OL28880495W",
@@ -3577,12 +3652,16 @@
       "url": "https://openlibrary.org/works/OL29189552W",
       "score": 4.5,
       "votes": 10,
-      "interest": 580,
+      "interest": 584,
       "language": [
         "eng"
       ],
       "subjects": [
-        "Fiction, romance, general"
+        "Fiction, romance, general",
+        "Arranged marriage",
+        "Organized crime",
+        "Selective mutism",
+        "Romantic suspense fiction"
       ],
       "ebookAccess": "no_ebook",
       "editionCount": 14
@@ -4305,7 +4384,10 @@
       ],
       "subjects": [
         "Children's fiction",
-        "Biography"
+        "Biography",
+        "Musicians",
+        "Picture books",
+        "Conduct of life"
       ],
       "ebookAccess": "no_ebook",
       "editionCount": 3
@@ -5329,12 +5411,13 @@
       "image": "https://covers.openlibrary.org/b/id/10526129-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL21676651W",
-      "score": 3.7777777,
-      "votes": 18,
-      "interest": 372,
+      "score": 3.8,
+      "votes": 20,
+      "interest": 376,
       "language": [
         "spa",
-        "eng"
+        "eng",
+        "por"
       ],
       "subjects": [
         "nyt:young-adult-hardcover=2020-11-15",
@@ -5344,7 +5427,7 @@
         "Young adult fiction, fantasy, dark fantasy"
       ],
       "ebookAccess": "no_ebook",
-      "editionCount": 10
+      "editionCount": 11
     },
     {
       "id": "book:/works/OL20759125W",
@@ -5660,6 +5743,30 @@
       "editionCount": 10
     },
     {
+      "id": "book:/works/OL24454849W",
+      "title": "October Junction",
+      "author": "Divya Prakash Dubey",
+      "year": 2019,
+      "image": "https://covers.openlibrary.org/b/id/11054950-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL24454849W",
+      "score": 3.8181818,
+      "votes": 33,
+      "interest": 830,
+      "language": [
+        "hin"
+      ],
+      "subjects": [
+        "Hindi fiction",
+        "Fiction",
+        "Love",
+        "Man-woman relationships",
+        "Authors"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 1
+    },
+    {
       "id": "book:/works/OL20140528W",
       "title": "Guts",
       "author": "Raina Telgemeier",
@@ -5669,7 +5776,7 @@
       "url": "https://openlibrary.org/works/OL20140528W",
       "score": 4.42,
       "votes": 50,
-      "interest": 744,
+      "interest": 745,
       "language": [
         "spa",
         "eng"
@@ -5892,6 +5999,29 @@
       "editionCount": 9
     },
     {
+      "id": "book:/works/OL20786985W",
+      "title": "Something I Never Told You",
+      "author": "Shravya Bhinder",
+      "year": 2019,
+      "image": "https://covers.openlibrary.org/b/id/10078644-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL20786985W",
+      "score": 4.5,
+      "votes": 14,
+      "interest": 536,
+      "language": [
+        "eng"
+      ],
+      "subjects": [
+        "English literature",
+        "Fiction",
+        "Romance fiction",
+        "Man-woman relationships"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 1
+    },
+    {
       "id": "book:/works/OL20128158W",
       "title": "Gideon the Ninth",
       "author": "Tamsyn Muir",
@@ -5926,6 +6056,40 @@
       "editionCount": 7
     },
     {
+      "id": "book:/works/OL20454252W",
+      "title": "Find Me",
+      "author": "André Aciman",
+      "year": 2019,
+      "image": "https://covers.openlibrary.org/b/id/9120218-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL20454252W",
+      "score": 3.9285715,
+      "votes": 14,
+      "interest": 503,
+      "language": [
+        "fre",
+        "eng"
+      ],
+      "subjects": [
+        "nyt:combined-print-and-e-book-fiction=2019-11-17",
+        "New York Times bestseller",
+        "New York Times reviewed",
+        "Fiction, gay",
+        "Gay men, fiction",
+        "Musicians, fiction",
+        "Gay men",
+        "Fiction",
+        "FICTION / Literary",
+        "FICTION / LGBT / Gay",
+        "Homosexuels masculins",
+        "Romans, nouvelles",
+        "Homosexualité masculine",
+        "Souvenir"
+      ],
+      "ebookAccess": "printdisabled",
+      "editionCount": 14
+    },
+    {
       "id": "book:/works/OL19859295W",
       "title": "This is How You Lose the Time War",
       "author": "Amal El-Mohtar · Max Gladstone",
@@ -5954,40 +6118,6 @@
         "Fiction"
       ],
       "ebookAccess": "no_ebook",
-      "editionCount": 14
-    },
-    {
-      "id": "book:/works/OL20454252W",
-      "title": "Find Me",
-      "author": "André Aciman",
-      "year": 2019,
-      "image": "https://covers.openlibrary.org/b/id/9120218-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL20454252W",
-      "score": 4.1538463,
-      "votes": 13,
-      "interest": 495,
-      "language": [
-        "fre",
-        "eng"
-      ],
-      "subjects": [
-        "nyt:combined-print-and-e-book-fiction=2019-11-17",
-        "New York Times bestseller",
-        "New York Times reviewed",
-        "Fiction, gay",
-        "Gay men, fiction",
-        "Musicians, fiction",
-        "Gay men",
-        "Fiction",
-        "FICTION / Literary",
-        "FICTION / LGBT / Gay",
-        "Homosexuels masculins",
-        "Romans, nouvelles",
-        "Homosexualité masculine",
-        "Souvenir"
-      ],
-      "ebookAccess": "printdisabled",
       "editionCount": 14
     },
     {
@@ -6027,6 +6157,46 @@
       "editionCount": 28
     },
     {
+      "id": "book:/works/OL20883297W",
+      "title": "Klara and the Sun",
+      "author": "Kazuo Ishiguro",
+      "year": 2019,
+      "image": "https://covers.openlibrary.org/b/id/10648686-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL20883297W",
+      "score": 3.764706,
+      "votes": 51,
+      "interest": 468,
+      "language": [
+        "cat",
+        "tur",
+        "jpn",
+        "spa",
+        "fre",
+        "dan",
+        "swe",
+        "chi"
+      ],
+      "subjects": [
+        "Fiction, science fiction, general",
+        "nyt:combined-print-and-e-book-fiction=2021-03-21",
+        "New York Times bestseller",
+        "Fiction, dystopian",
+        "British and irish fiction (fictional works by one author)",
+        "The Future",
+        "Fiction",
+        "Artificial intelligence",
+        "Robots",
+        "Romance fiction",
+        "Friendship",
+        "Love",
+        "Paid companions (Household employees)",
+        "Intelligence artificielle"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 33
+    },
+    {
       "id": "book:/works/OL21370801W",
       "title": "A Touch of Darkness",
       "author": "Scarlett St. Clair",
@@ -6059,45 +6229,6 @@
       ],
       "ebookAccess": "no_ebook",
       "editionCount": 11
-    },
-    {
-      "id": "book:/works/OL20883297W",
-      "title": "Klara and the Sun",
-      "author": "Kazuo Ishiguro",
-      "year": 2019,
-      "image": "https://covers.openlibrary.org/b/id/10648686-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL20883297W",
-      "score": 3.7755103,
-      "votes": 49,
-      "interest": 459,
-      "language": [
-        "eng",
-        "tur",
-        "dan",
-        "cat",
-        "fre",
-        "por",
-        "spa"
-      ],
-      "subjects": [
-        "Fiction, science fiction, general",
-        "nyt:combined-print-and-e-book-fiction=2021-03-21",
-        "New York Times bestseller",
-        "Fiction, dystopian",
-        "British and irish fiction (fictional works by one author)",
-        "The Future",
-        "Fiction",
-        "Artificial intelligence",
-        "Robots",
-        "Romance fiction",
-        "Friendship",
-        "Love",
-        "Paid companions (Household employees)",
-        "Intelligence artificielle"
-      ],
-      "ebookAccess": "no_ebook",
-      "editionCount": 33
     },
     {
       "id": "book:/works/OL20129837W",
@@ -6566,6 +6697,30 @@
       "editionCount": 11
     },
     {
+      "id": "book:/works/OL34430080W",
+      "title": "Imaginaria",
+      "author": "Kristopher Rodas",
+      "year": 2018,
+      "image": "https://covers.openlibrary.org/b/id/13347687-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL34430080W",
+      "score": 4.571429,
+      "votes": 35,
+      "interest": 739,
+      "language": [
+        "spa"
+      ],
+      "subjects": [
+        "Spanish fiction",
+        "Horror fiction",
+        "Imaginary companions",
+        "Sadness",
+        "Children"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 2
+    },
+    {
       "id": "book:/works/OL17889978W",
       "title": "My Year of Rest and Relaxation",
       "author": "Ottessa Moshfegh",
@@ -6634,6 +6789,31 @@
       ],
       "ebookAccess": "printdisabled",
       "editionCount": 14
+    },
+    {
+      "id": "book:/works/OL22454503W",
+      "title": "Until Love Sets Us Apart",
+      "author": "Aditya Nighhot",
+      "year": 2018,
+      "image": "https://covers.openlibrary.org/b/id/10466612-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL22454503W",
+      "score": 2.92,
+      "votes": 25,
+      "interest": 649,
+      "language": [
+        "hin",
+        "eng"
+      ],
+      "subjects": [
+        "Fiction",
+        "Romance fiction",
+        "Man-woman relationships",
+        "Friendship",
+        "Authors"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 3
     },
     {
       "id": "book:/works/OL19351054W",
@@ -7150,18 +7330,18 @@
       "image": "https://covers.openlibrary.org/b/id/9334159-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL20019347W",
-      "score": 3.7222223,
-      "votes": 72,
-      "interest": 2395,
+      "score": 3.739726,
+      "votes": 73,
+      "interest": 2426,
       "language": [
         "tur",
+        "jpn",
+        "fre",
+        "spa",
         "ita",
         "ger",
-        "spa",
-        "jpn",
-        "pol",
         "eng",
-        "fre"
+        "pol"
       ],
       "subjects": [
         "Japanese fiction",
@@ -7534,6 +7714,31 @@
       "editionCount": 21
     },
     {
+      "id": "book:/works/OL36494600W",
+      "title": "U n Me ... It's Complicated",
+      "author": "Aditya Nighhot",
+      "year": 2015,
+      "image": "https://covers.openlibrary.org/b/id/15126897-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL36494600W",
+      "score": 3.2727273,
+      "votes": 22,
+      "interest": 734,
+      "language": [
+        "eng"
+      ],
+      "subjects": [
+        "Fiction",
+        "Romance fiction",
+        "College students",
+        "Authorship",
+        "Friendship",
+        "Suicide"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 2
+    },
+    {
       "id": "book:/works/OL17181541W",
       "title": "The Sword of Summer",
       "author": "Rick Riordan",
@@ -7751,14 +7956,17 @@
       "url": "https://openlibrary.org/works/OL20121596W",
       "score": 4.0526314,
       "votes": 38,
-      "interest": 569,
+      "interest": 571,
       "language": [
         "eng"
       ],
       "subjects": [
         "Country life",
         "Juvenile fiction",
-        "English literature"
+        "English literature",
+        "Grandparents",
+        "Friendship",
+        "Adventure and adventurers"
       ],
       "ebookAccess": "borrowable",
       "editionCount": 5
@@ -8358,7 +8566,7 @@
       "url": "https://openlibrary.org/works/OL12489W",
       "score": 4.4857144,
       "votes": 35,
-      "interest": 559,
+      "interest": 562,
       "language": [
         "eng"
       ],
