@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T10:51:00.679Z",
+  "updatedAt": "2026-12-15T16:52:21.876Z",
   "source": "Open Library / Project Gutenberg",
   "yearCount": 15,
   "count": 397,
@@ -325,6 +325,39 @@
       "editionCount": 2
     },
     {
+      "id": "book:/works/OL46186529W",
+      "title": "O Erro...",
+      "author": "Bruno Gemin",
+      "year": 2026,
+      "image": "https://covers.openlibrary.org/b/id/15273913-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL46186529W",
+      "score": 5,
+      "votes": 1,
+      "interest": 18,
+      "language": [
+        "por"
+      ],
+      "subjects": [
+        "Science fiction",
+        "Mystery",
+        "Fiction",
+        "Suspense",
+        "Fantasy",
+        "Adventure",
+        "Psychological fiction",
+        "Illustration",
+        "Brazilian literature",
+        "Juvenile fiction",
+        "Mundo Torajo",
+        "Algorithomus",
+        "O Erro",
+        "Suika (Fictitious character)"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 1
+    },
+    {
       "id": "book:/works/OL44983631W",
       "title": "Agnes Aubert's Mystical Cat Shelter",
       "author": "Heather Fawcett",
@@ -537,35 +570,6 @@
         "Adult",
         "Crime",
         "Psychological Thriller"
-      ],
-      "ebookAccess": "no_ebook",
-      "editionCount": 1
-    },
-    {
-      "id": "book:/works/OL46186529W",
-      "title": "O Erro...",
-      "author": "Bruno Gemin",
-      "year": 2026,
-      "image": "https://covers.openlibrary.org/b/id/15273913-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL46186529W",
-      "score": 0,
-      "votes": 0,
-      "interest": 8,
-      "language": [
-        "por"
-      ],
-      "subjects": [
-        "Science fiction",
-        "Mystery",
-        "Fiction",
-        "Suspense",
-        "Fantasy",
-        "Adventure",
-        "Brazilian literature",
-        "Mundo Torajo",
-        "Algorithomus",
-        "O Erro"
       ],
       "ebookAccess": "no_ebook",
       "editionCount": 1
@@ -6414,18 +6418,18 @@
       "image": "https://covers.openlibrary.org/b/id/8747160-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL20068530W",
-      "score": 3.925926,
-      "votes": 135,
-      "interest": 5635,
+      "score": 3.9044118,
+      "votes": 136,
+      "interest": 5713,
       "language": [
-        "chi",
-        "tur",
         "heb",
-        "ger",
-        "por",
+        "tur",
         "spa",
-        "pol",
-        "eng"
+        "ger",
+        "chi",
+        "eng",
+        "por",
+        "pol"
       ],
       "subjects": [
         "Fiction, romance, contemporary, suspense",
@@ -8114,18 +8118,18 @@
       "image": "https://covers.openlibrary.org/b/id/7418786-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL16444438W",
-      "score": 4.175966,
-      "votes": 233,
-      "interest": 4739,
+      "score": 4.1822033,
+      "votes": 236,
+      "interest": 4754,
       "language": [
-        "eng",
-        "kor",
-        "ger",
-        "spa",
+        "cat",
         "jpn",
-        "chi",
-        "por",
-        "cat"
+        "fre",
+        "spa",
+        "ger",
+        "may",
+        "kor",
+        "dut"
       ],
       "subjects": [
         "Cancer—Fiction",
@@ -9255,18 +9259,18 @@
       "image": "https://covers.openlibrary.org/b/id/13921600-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL5819895W",
-      "score": 3.7773108,
-      "votes": 238,
-      "interest": 1642,
+      "score": 3.7824268,
+      "votes": 239,
+      "interest": 1651,
       "language": [
         "fre",
-        "pol",
-        "chi",
-        "ger",
-        "por",
-        "ita",
         "spa",
-        "eng"
+        "ita",
+        "ger",
+        "chi",
+        "eng",
+        "por",
+        "pol"
       ],
       "subjects": [
         "Fantasy",
@@ -9442,18 +9446,18 @@
       "image": "https://covers.openlibrary.org/b/id/12643419-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL5720022W",
-      "score": 3.4552846,
-      "votes": 123,
-      "interest": 1081,
+      "score": 3.452381,
+      "votes": 126,
+      "interest": 1088,
       "language": [
-        "eng",
-        "kor",
-        "ger",
-        "vie",
+        "tur",
         "spa",
-        "tha",
-        "chi",
-        "por"
+        "fre",
+        "ger",
+        "kor",
+        "dut",
+        "vie",
+        "eng"
       ],
       "subjects": [
         "series:Twilight",
@@ -9984,18 +9988,18 @@
       "image": "https://covers.openlibrary.org/b/id/12882940-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL46881W",
-      "score": 4.182243,
-      "votes": 214,
-      "interest": 1839,
+      "score": 4.1813955,
+      "votes": 215,
+      "interest": 1859,
       "language": [
-        "rus",
-        "dut",
-        "chi",
-        "ita",
         "heb",
+        "jpn",
+        "fre",
+        "spa",
+        "ita",
         "ger",
-        "por",
-        "gre"
+        "chi",
+        "eng"
       ],
       "subjects": [
         "dichogamy",
@@ -10854,18 +10858,18 @@
       "image": "https://covers.openlibrary.org/b/id/8489859-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL274574W",
-      "score": 4.0363636,
-      "votes": 55,
-      "interest": 680,
+      "score": 4.017544,
+      "votes": 57,
+      "interest": 701,
       "language": [
-        "tam",
-        "cze",
-        "gre",
-        "por",
         "ara",
-        "fre",
+        "jpn",
         "spa",
-        "rus"
+        "fre",
+        "ita",
+        "ger",
+        "tam",
+        "alb"
       ],
       "subjects": [
         "ritual",
