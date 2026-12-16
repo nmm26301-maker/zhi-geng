@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T16:52:21.876Z",
+  "updatedAt": "2026-12-16T10:13:36.415Z",
   "source": "Open Library / Project Gutenberg",
   "yearCount": 15,
   "count": 397,
@@ -6864,7 +6864,7 @@
       "url": "https://openlibrary.org/works/OL20764592W",
       "score": 4.6153846,
       "votes": 13,
-      "interest": 572,
+      "interest": 584,
       "language": [
         "guj",
         "eng"
@@ -7297,15 +7297,15 @@
       "url": "https://openlibrary.org/works/OL17332479W",
       "score": 4.5416665,
       "votes": 96,
-      "interest": 2581,
+      "interest": 2587,
       "language": [
-        "fre",
         "tur",
-        "por",
+        "fre",
         "ger",
+        "eng",
+        "por",
         "rus",
-        "ukr",
-        "eng"
+        "ukr"
       ],
       "subjects": [
         "Young adult fiction",
@@ -8238,18 +8238,18 @@
       "image": "https://covers.openlibrary.org/b/id/12646459-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL14908941W",
-      "score": 3.839041,
-      "votes": 292,
-      "interest": 1679,
+      "score": 3.8440678,
+      "votes": 295,
+      "interest": 1700,
       "language": [
-        "fre",
-        "pol",
+        "rus",
+        "heb",
+        "ara",
         "tur",
-        "chi",
-        "por",
-        "ger",
+        "spa",
+        "fre",
         "ita",
-        "rus"
+        "ger"
       ],
       "subjects": [
         "New York Times bestseller",
@@ -9949,17 +9949,17 @@
       "image": "https://covers.openlibrary.org/b/id/980232-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL7924103W",
-      "score": 3.9201682,
-      "votes": 238,
-      "interest": 3626,
+      "score": 3.922131,
+      "votes": 244,
+      "interest": 3657,
       "language": [
+        "tur",
         "fre",
-        "chi",
-        "por",
-        "ger",
         "spa",
+        "ger",
+        "chi",
         "eng",
-        "tur"
+        "por"
       ],
       "subjects": [
         "series:The Wheel of Time",
@@ -11252,16 +11252,16 @@
       "url": "https://openlibrary.org/works/OL27466W",
       "score": 3.9130435,
       "votes": 23,
-      "interest": 212,
+      "interest": 214,
       "language": [
         "heb",
         "tur",
         "spa",
-        "por",
-        "eng",
+        "ger",
         "bul",
-        "pol",
-        "ger"
+        "eng",
+        "por",
+        "pol"
       ],
       "subjects": [
         "English Fantasy fiction",
