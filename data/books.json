@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T10:13:36.415Z",
+  "updatedAt": "2026-12-17T03:19:33.364Z",
   "source": "Open Library / Project Gutenberg",
   "yearCount": 15,
   "count": 397,
@@ -339,20 +339,20 @@
         "por"
       ],
       "subjects": [
+        "Fiction",
+        "Juvenile fiction",
+        "Young adult fiction",
         "Science fiction",
         "Mystery",
-        "Fiction",
         "Suspense",
         "Fantasy",
         "Adventure",
         "Psychological fiction",
+        "Epistolary fiction",
+        "Diaries",
         "Illustration",
-        "Brazilian literature",
-        "Juvenile fiction",
-        "Mundo Torajo",
-        "Algorithomus",
-        "O Erro",
-        "Suika (Fictitious character)"
+        "Scientific experiments",
+        "Human experimentation in fiction"
       ],
       "ebookAccess": "no_ebook",
       "editionCount": 1
@@ -1350,17 +1350,17 @@
     {
       "id": "book:/works/OL42407991W",
       "title": "Dream Count",
-      "author": "Chimamanda Ngozi Adichie",
+      "author": "Chimamanda Ngozi Adichie · Chimamanda Ngozi Adichie",
       "year": 2025,
-      "image": "https://covers.openlibrary.org/b/id/15464881-M.jpg",
+      "image": "https://covers.openlibrary.org/b/id/15464945-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL42407991W",
       "score": 3.4,
       "votes": 5,
-      "interest": 110,
+      "interest": 114,
       "language": [
-        "eng",
-        "spa"
+        "spa",
+        "eng"
       ],
       "subjects": [
         "Fiction",
@@ -1371,7 +1371,7 @@
         "Novels"
       ],
       "ebookAccess": "printdisabled",
-      "editionCount": 5
+      "editionCount": 6
     },
     {
       "id": "book:/works/OL42417175W",
@@ -1987,9 +1987,9 @@
       "image": "https://covers.openlibrary.org/b/id/14602781-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL37575309W",
-      "score": 3.25,
-      "votes": 4,
-      "interest": 221,
+      "score": 3.6,
+      "votes": 5,
+      "interest": 225,
       "language": [
         "eng"
       ],
@@ -2513,13 +2513,14 @@
       "image": "https://covers.openlibrary.org/b/id/14567864-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL34774028W",
-      "score": 3.9855072,
-      "votes": 69,
-      "interest": 3062,
+      "score": 3.9577465,
+      "votes": 71,
+      "interest": 3114,
       "language": [
-        "por",
+        "fre",
         "spa",
-        "eng"
+        "eng",
+        "por"
       ],
       "subjects": [
         "Fiction, fantasy, general",
@@ -2527,7 +2528,7 @@
         "Fiction, general"
       ],
       "ebookAccess": "no_ebook",
-      "editionCount": 13
+      "editionCount": 14
     },
     {
       "id": "book:/works/OL34028551W",
@@ -2537,13 +2538,13 @@
       "image": "https://covers.openlibrary.org/b/id/14405746-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL34028551W",
-      "score": 4.3265305,
-      "votes": 49,
-      "interest": 1211,
+      "score": 4.3018866,
+      "votes": 53,
+      "interest": 1229,
       "language": [
-        "eng",
-        "spa",
         "fre",
+        "spa",
+        "eng",
         "ger"
       ],
       "subjects": [
@@ -3959,11 +3960,11 @@
       "url": "https://openlibrary.org/works/OL24390422W",
       "score": 3.8068535,
       "votes": 321,
-      "interest": 15581,
+      "interest": 15678,
       "language": [
-        "eng",
+        "fre",
         "spa",
-        "fre"
+        "eng"
       ],
       "subjects": [
         "Fiction, romance, multicultural & interracial",
@@ -3982,7 +3983,7 @@
         "Serie:Twisted"
       ],
       "ebookAccess": "no_ebook",
-      "editionCount": 18
+      "editionCount": 19
     },
     {
       "id": "book:/works/OL27310398W",
@@ -4234,18 +4235,18 @@
       "image": "https://covers.openlibrary.org/b/id/11200092-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL21745884W",
-      "score": 4.5365853,
-      "votes": 205,
-      "interest": 1608,
+      "score": 4.540284,
+      "votes": 211,
+      "interest": 1655,
       "language": [
-        "eng",
-        "kor",
-        "ger",
-        "fin",
         "spa",
-        "por",
+        "fre",
+        "fin",
+        "eng",
+        "ger",
         "dut",
-        "tur"
+        "por",
+        "kor"
       ],
       "subjects": [
         "hard science-fiction",
@@ -4264,7 +4265,7 @@
         "Survival"
       ],
       "ebookAccess": "printdisabled",
-      "editionCount": 33
+      "editionCount": 34
     },
     {
       "id": "book:/works/OL24706481W",
@@ -5812,14 +5813,14 @@
       "image": "https://covers.openlibrary.org/b/id/8742674-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL19922194W",
-      "score": 3.8723404,
-      "votes": 47,
-      "interest": 721,
+      "score": 3.8979592,
+      "votes": 49,
+      "interest": 726,
       "language": [
         "fre",
         "spa",
-        "dut",
-        "eng"
+        "eng",
+        "dut"
       ],
       "subjects": [
         "Musicians, fiction",
@@ -6967,8 +6968,9 @@
       "url": "https://openlibrary.org/works/OL25197303W",
       "score": 4.75,
       "votes": 4,
-      "interest": 518,
+      "interest": 522,
       "language": [
+        "fre",
         "eng"
       ],
       "subjects": [
