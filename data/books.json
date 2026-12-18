@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T03:19:33.364Z",
+  "updatedAt": "2026-12-18T02:29:47.864Z",
   "source": "Open Library / Project Gutenberg",
   "yearCount": 15,
   "count": 397,
@@ -4065,12 +4065,12 @@
       "image": "https://covers.openlibrary.org/b/id/12821465-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL25515697W",
-      "score": 4.0757575,
-      "votes": 132,
-      "interest": 6027,
+      "score": 4.082707,
+      "votes": 133,
+      "interest": 6103,
       "language": [
-        "eng",
-        "spa"
+        "spa",
+        "eng"
       ],
       "subjects": [
         "Romance",
@@ -5186,18 +5186,18 @@
       "image": "https://covers.openlibrary.org/b/id/10201431-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL20878311W",
-      "score": 3.65,
-      "votes": 20,
-      "interest": 455,
+      "score": 3.6666667,
+      "votes": 21,
+      "interest": 461,
       "language": [
-        "cat",
-        "fre",
         "pol",
-        "dut",
+        "cat",
         "ger",
         "ita",
-        "spa",
-        "heb"
+        "gre",
+        "heb",
+        "fre",
+        "dut"
       ],
       "subjects": [
         "Series:Thursday-Murder-Club",
@@ -6102,13 +6102,13 @@
       "image": "https://covers.openlibrary.org/b/id/8665647-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL19859295W",
-      "score": 4.1,
-      "votes": 30,
-      "interest": 498,
+      "score": 4.129032,
+      "votes": 31,
+      "interest": 503,
       "language": [
+        "eng",
         "por",
-        "ger",
-        "eng"
+        "ger"
       ],
       "subjects": [
         "science fiction",
@@ -6419,18 +6419,18 @@
       "image": "https://covers.openlibrary.org/b/id/8747160-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL20068530W",
-      "score": 3.9044118,
-      "votes": 136,
-      "interest": 5713,
+      "score": 3.8978102,
+      "votes": 137,
+      "interest": 5728,
       "language": [
+        "pol",
+        "eng",
+        "ger",
+        "por",
         "heb",
         "tur",
-        "spa",
-        "ger",
-        "chi",
-        "eng",
-        "por",
-        "pol"
+        "fre",
+        "spa"
       ],
       "subjects": [
         "Fiction, romance, contemporary, suspense",
@@ -6444,7 +6444,7 @@
         "Man-woman relationships"
       ],
       "ebookAccess": "no_ebook",
-      "editionCount": 26
+      "editionCount": 27
     },
     {
       "id": "book:/works/OL20354498W",
@@ -6494,18 +6494,18 @@
       "image": "https://covers.openlibrary.org/b/id/8362947-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL18766691W",
-      "score": 4.271028,
-      "votes": 107,
-      "interest": 2868,
+      "score": 4.2818184,
+      "votes": 110,
+      "interest": 2874,
       "language": [
-        "eng",
+        "chi",
+        "cat",
         "ger",
         "vie",
-        "spa",
-        "chi",
         "gre",
-        "dut",
-        "cat"
+        "tur",
+        "fre",
+        "dut"
       ],
       "subjects": [
         "Solitude",
@@ -9034,18 +9034,18 @@
       "image": "https://covers.openlibrary.org/b/id/12648183-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL16336633W",
-      "score": 3.9112425,
-      "votes": 338,
-      "interest": 7156,
+      "score": 3.914956,
+      "votes": 341,
+      "interest": 7190,
       "language": [
-        "eng",
-        "ger",
-        "vie",
-        "ita",
-        "spa",
-        "tur",
+        "pol",
         "chi",
-        "jpn"
+        "hin",
+        "cat",
+        "ger",
+        "por",
+        "jpn",
+        "vie"
       ],
       "subjects": [
         "Man-woman relationships, fiction",
@@ -10780,17 +10780,17 @@
       "image": "https://covers.openlibrary.org/b/id/9176033-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL45885W",
-      "score": 4.14,
-      "votes": 150,
-      "interest": 1704,
+      "score": 4.145695,
+      "votes": 151,
+      "interest": 1717,
       "language": [
-        "fre",
-        "pol",
-        "dut",
-        "chi",
+        "spa",
+        "swe",
         "por",
-        "ger",
-        "ita",
+        "kor",
+        "wel",
+        "heb",
+        "pol",
         "urd"
       ],
       "subjects": [
