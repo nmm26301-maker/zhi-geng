@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-19T02:18:50.040Z",
+  "updatedAt": "2026-12-20T01:59:32.830Z",
   "source": "Open Library / Project Gutenberg",
   "yearCount": 15,
-  "count": 397,
+  "count": 400,
   "items": [
     {
       "id": "book:/works/OL45106188W",
@@ -148,6 +148,32 @@
       ],
       "ebookAccess": "no_ebook",
       "editionCount": 1
+    },
+    {
+      "id": "book:/works/OL44344307W",
+      "title": "A Parade of Horribles",
+      "author": "Matt Dinniman",
+      "year": 2026,
+      "image": "https://covers.openlibrary.org/b/id/15769650-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL44344307W",
+      "score": 4.5,
+      "votes": 2,
+      "interest": 53,
+      "language": [
+        "eng"
+      ],
+      "subjects": [
+        "series:Dungeon Crawler Carl",
+        "form:novel",
+        "genre:LitRPG",
+        "genre:science fantasy",
+        "universe:Dungeon Crawler Carl",
+        "LitRPG",
+        "Fiction, science fiction, action & adventure"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 5
     },
     {
       "id": "book:/works/OL45033863W",
@@ -1453,6 +1479,34 @@
       ],
       "ebookAccess": "no_ebook",
       "editionCount": 8
+    },
+    {
+      "id": "book:/works/OL42398143W",
+      "title": "The Knight and the Moth",
+      "author": "Rachel Gillig",
+      "year": 2025,
+      "image": "https://covers.openlibrary.org/b/id/15162567-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL42398143W",
+      "score": 4.125,
+      "votes": 8,
+      "interest": 75,
+      "language": [
+        "dut",
+        "eng"
+      ],
+      "subjects": [
+        "Fantasy",
+        "Romantasy",
+        "Romance",
+        "Gothic",
+        "Fiction",
+        "Fantasy Romance",
+        "Adult",
+        "Magic"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 5
     },
     {
       "id": "book:/works/OL42549801W",
@@ -3993,13 +4047,13 @@
       "image": "https://covers.openlibrary.org/b/id/12992962-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL27310398W",
-      "score": 3.5706053,
-      "votes": 347,
-      "interest": 13117,
+      "score": 3.5609064,
+      "votes": 353,
+      "interest": 13392,
       "language": [
-        "eng",
+        "ger",
         "spa",
-        "ger"
+        "eng"
       ],
       "subjects": [
         "Dark Romance",
@@ -4101,7 +4155,7 @@
       "url": "https://openlibrary.org/works/OL27297240W",
       "score": 3.8686132,
       "votes": 137,
-      "interest": 4561,
+      "interest": 4563,
       "language": [
         "spa",
         "eng"
@@ -4977,6 +5031,40 @@
       "editionCount": 13
     },
     {
+      "id": "book:/works/OL20734329W",
+      "title": "Beach Read",
+      "author": "Emily Henry",
+      "year": 2020,
+      "image": "https://covers.openlibrary.org/b/id/9426296-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL20734329W",
+      "score": 3.7027028,
+      "votes": 37,
+      "interest": 715,
+      "language": [
+        "pol",
+        "spa",
+        "eng"
+      ],
+      "subjects": [
+        "American literature",
+        "Fiction, romance, contemporary",
+        "nyt:combined-print-and-e-book-fiction=2020-06-07",
+        "New York Times bestseller",
+        "romance",
+        "Authors",
+        "Fiction",
+        "Vacation homes",
+        "Writer's block",
+        "Man-woman relationships",
+        "Neighbors",
+        "Man-woman relationship",
+        "Beaches"
+      ],
+      "ebookAccess": "printdisabled",
+      "editionCount": 12
+    },
+    {
       "id": "book:/works/OL20639427W",
       "title": "One of us is next",
       "author": "Karen M. McManus · Yaʻel Akhmon",
@@ -5012,40 +5100,6 @@
       ],
       "ebookAccess": "printdisabled",
       "editionCount": 14
-    },
-    {
-      "id": "book:/works/OL20734329W",
-      "title": "Beach Read",
-      "author": "Emily Henry",
-      "year": 2020,
-      "image": "https://covers.openlibrary.org/b/id/9426296-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL20734329W",
-      "score": 3.6857142,
-      "votes": 35,
-      "interest": 696,
-      "language": [
-        "pol",
-        "spa",
-        "eng"
-      ],
-      "subjects": [
-        "American literature",
-        "Fiction, romance, contemporary",
-        "nyt:combined-print-and-e-book-fiction=2020-06-07",
-        "New York Times bestseller",
-        "romance",
-        "Authors",
-        "Fiction",
-        "Vacation homes",
-        "Writer's block",
-        "Man-woman relationships",
-        "Neighbors",
-        "Man-woman relationship",
-        "Beaches"
-      ],
-      "ebookAccess": "printdisabled",
-      "editionCount": 12
     },
     {
       "id": "book:/works/OL27965945W",
@@ -9074,18 +9128,18 @@
       "image": "https://covers.openlibrary.org/b/id/12059372-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL82560W",
-      "score": 4.2600536,
-      "votes": 373,
-      "interest": 5096,
+      "score": 4.2727275,
+      "votes": 385,
+      "interest": 5146,
       "language": [
-        "dut",
-        "dan",
-        "tur",
+        "hun",
+        "ara",
+        "alb",
         "ben",
-        "hin",
-        "gre",
-        "fre",
-        "hun"
+        "spa",
+        "por",
+        "arm",
+        "kor"
       ],
       "subjects": [
         "foster homes",
@@ -9291,7 +9345,7 @@
         "Animals"
       ],
       "ebookAccess": "borrowable",
-      "editionCount": 91
+      "editionCount": 92
     },
     {
       "id": "book:/works/OL17715454W",
@@ -9913,16 +9967,16 @@
       "image": "https://covers.openlibrary.org/b/id/12366765-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL1835957W",
-      "score": 4.072727,
-      "votes": 55,
-      "interest": 377,
+      "score": 4.071429,
+      "votes": 56,
+      "interest": 382,
       "language": [
-        "spa",
-        "baq",
-        "por",
-        "eng",
         "fre",
-        "ger"
+        "spa",
+        "ger",
+        "eng",
+        "por",
+        "baq"
       ],
       "subjects": [
         "Cartoonists",
@@ -9953,15 +10007,15 @@
       "url": "https://openlibrary.org/works/OL7924103W",
       "score": 3.922131,
       "votes": 244,
-      "interest": 3657,
+      "interest": 3660,
       "language": [
+        "chi",
+        "ger",
+        "por",
         "tur",
         "fre",
         "spa",
-        "ger",
-        "chi",
-        "eng",
-        "por"
+        "eng"
       ],
       "subjects": [
         "series:The Wheel of Time",
@@ -11509,6 +11563,39 @@
       ],
       "ebookAccess": "borrowable",
       "editionCount": 3
+    },
+    {
+      "id": "book:/works/OL112983W",
+      "title": "A month in the country",
+      "author": "James Lloyd Carr",
+      "year": 1980,
+      "image": "https://covers.openlibrary.org/b/id/4377309-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL112983W",
+      "score": 4.5384617,
+      "votes": 13,
+      "interest": 148,
+      "language": [
+        "eng"
+      ],
+      "subjects": [
+        "Fiction",
+        "Art restorers",
+        "Mural painting and decoration, Medieval",
+        "Conservation and restoration",
+        "World War, 1914-1918",
+        "Villages",
+        "Veterans",
+        "Medieval Mural painting and decoration",
+        "Fiction, historical",
+        "England, fiction",
+        "Fiction, romance, general",
+        "Fiction, historical, general",
+        "Country life",
+        "Blind, books and reading"
+      ],
+      "ebookAccess": "borrowable",
+      "editionCount": 26
     },
     {
       "id": "book:/works/OL4084691W",
