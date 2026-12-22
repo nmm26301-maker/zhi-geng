@@ -1,9 +1,35 @@
 {
-  "updatedAt": "2026-12-21T02:19:37.271Z",
+  "updatedAt": "2026-12-22T03:58:24.921Z",
   "source": "Open Library / Project Gutenberg",
   "yearCount": 15,
-  "count": 400,
+  "count": 405,
   "items": [
+    {
+      "id": "book:/works/OL45346056W",
+      "title": "Fight or Flight",
+      "author": "Jeff Kinney",
+      "year": 2026,
+      "image": "https://covers.openlibrary.org/b/id/15772915-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL45346056W",
+      "score": 5,
+      "votes": 2,
+      "interest": 133,
+      "language": [
+        "eng"
+      ],
+      "subjects": [
+        "New York Times bestseller",
+        "Bullying",
+        "Friendship",
+        "Middle schools",
+        "Diaries",
+        "Humorous stories",
+        "Juvenile fiction"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 2
+    },
     {
       "id": "book:/works/OL45106188W",
       "title": "King of Gluttony",
@@ -1091,15 +1117,15 @@
     },
     {
       "id": "book:/works/OL42770100W",
-      "title": "Diary of a Wimpy Kid Party Pooper",
+      "title": "Partypooper",
       "author": "Jeff Kinney · liam fay",
       "year": 2025,
       "image": "https://covers.openlibrary.org/b/id/15179458-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL42770100W",
-      "score": 4.431818,
-      "votes": 44,
-      "interest": 1072,
+      "score": 4.369565,
+      "votes": 46,
+      "interest": 1096,
       "language": [
         "eng"
       ],
@@ -2744,9 +2770,9 @@
       "image": "https://covers.openlibrary.org/b/id/13264824-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL28803485W",
-      "score": 4.047619,
-      "votes": 21,
-      "interest": 751,
+      "score": 4.090909,
+      "votes": 22,
+      "interest": 758,
       "language": [
         "dut",
         "eng"
@@ -2801,14 +2827,14 @@
       "image": "https://covers.openlibrary.org/b/id/14596529-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL34025404W",
-      "score": 4.6666665,
-      "votes": 12,
-      "interest": 570,
+      "score": 4.5384617,
+      "votes": 13,
+      "interest": 601,
       "language": [
-        "spa",
         "pol",
-        "por",
         "ger",
+        "por",
+        "spa",
         "eng"
       ],
       "subjects": [
@@ -2980,12 +3006,12 @@
       "image": "https://covers.openlibrary.org/b/id/13442265-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL34490931W",
-      "score": 4.2272725,
-      "votes": 22,
-      "interest": 419,
+      "score": 4.0869565,
+      "votes": 23,
+      "interest": 436,
       "language": [
-        "spa",
         "pol",
+        "spa",
         "eng"
       ],
       "subjects": [
@@ -3032,9 +3058,9 @@
       "image": "https://covers.openlibrary.org/b/id/13233403-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL28607665W",
-      "score": 3.7058823,
-      "votes": 17,
-      "interest": 395,
+      "score": 3.7368422,
+      "votes": 19,
+      "interest": 405,
       "language": [
         "eng"
       ],
@@ -3095,8 +3121,8 @@
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL29327873W",
       "score": 4,
-      "votes": 7,
-      "interest": 263,
+      "votes": 8,
+      "interest": 271,
       "language": [
         "spa",
         "eng"
@@ -3577,7 +3603,7 @@
       "url": "https://openlibrary.org/works/OL27092839W",
       "score": 3.875,
       "votes": 16,
-      "interest": 915,
+      "interest": 919,
       "language": [
         "eng"
       ],
@@ -3606,7 +3632,7 @@
       "url": "https://openlibrary.org/works/OL25960186W",
       "score": 3.9285715,
       "votes": 14,
-      "interest": 833,
+      "interest": 840,
       "language": [
         "eng"
       ],
@@ -4526,6 +4552,30 @@
       "editionCount": 4
     },
     {
+      "id": "book:/works/OL22563730W",
+      "title": "People We Meet On Vacation",
+      "author": "Emily Henry",
+      "year": 2021,
+      "image": "https://covers.openlibrary.org/b/id/10476782-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL22563730W",
+      "score": 3.4848485,
+      "votes": 33,
+      "interest": 627,
+      "language": [
+        "eng"
+      ],
+      "subjects": [
+        "nyt:combined-print-and-e-book-fiction=2021-05-30",
+        "New York Times bestseller",
+        "Fiction, romance, contemporary",
+        "Fiction, women",
+        "American literature"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 9
+    },
+    {
       "id": "book:/works/OL24398747W",
       "title": "You'd Be Home Now",
       "author": "Kathleen Glasgow",
@@ -4550,30 +4600,6 @@
       ],
       "ebookAccess": "no_ebook",
       "editionCount": 5
-    },
-    {
-      "id": "book:/works/OL22563730W",
-      "title": "People We Meet On Vacation",
-      "author": "Emily Henry",
-      "year": 2021,
-      "image": "https://covers.openlibrary.org/b/id/10476782-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL22563730W",
-      "score": 3.516129,
-      "votes": 31,
-      "interest": 618,
-      "language": [
-        "eng"
-      ],
-      "subjects": [
-        "nyt:combined-print-and-e-book-fiction=2021-05-30",
-        "New York Times bestseller",
-        "Fiction, romance, contemporary",
-        "Fiction, women",
-        "American literature"
-      ],
-      "ebookAccess": "no_ebook",
-      "editionCount": 9
     },
     {
       "id": "book:/works/OL28959223W",
@@ -4686,6 +4712,32 @@
       "editionCount": 4
     },
     {
+      "id": "book:/works/OL24311121W",
+      "title": "Rock Paper Scissors",
+      "author": "Alice Feeney",
+      "year": 2021,
+      "image": "https://covers.openlibrary.org/b/id/10826952-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL24311121W",
+      "score": 3.8076923,
+      "votes": 26,
+      "interest": 492,
+      "language": [
+        "fre",
+        "eng"
+      ],
+      "subjects": [
+        "Married people, fiction",
+        "Fiction, thrillers, suspense",
+        "Scotland, fiction",
+        "Fiction, psychological",
+        "Fiction, family life, marriage & divorce",
+        "English literature"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 11
+    },
+    {
       "id": "book:/works/OL24627202W",
       "title": "Things Have Gotten Worse Since We Last Spoke",
       "author": "Eric LaRocca",
@@ -4712,32 +4764,6 @@
       ],
       "ebookAccess": "no_ebook",
       "editionCount": 1
-    },
-    {
-      "id": "book:/works/OL24311121W",
-      "title": "Rock Paper Scissors",
-      "author": "Alice Feeney",
-      "year": 2021,
-      "image": "https://covers.openlibrary.org/b/id/10826952-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL24311121W",
-      "score": 3.826087,
-      "votes": 23,
-      "interest": 469,
-      "language": [
-        "fre",
-        "eng"
-      ],
-      "subjects": [
-        "Married people, fiction",
-        "Fiction, thrillers, suspense",
-        "Scotland, fiction",
-        "Fiction, psychological",
-        "Fiction, family life, marriage & divorce",
-        "English literature"
-      ],
-      "ebookAccess": "no_ebook",
-      "editionCount": 11
     },
     {
       "id": "book:/works/OL20965973W",
@@ -5074,12 +5100,12 @@
       "url": "https://openlibrary.org/works/OL20639427W",
       "score": 4.185185,
       "votes": 27,
-      "interest": 713,
+      "interest": 715,
       "language": [
-        "fre",
         "pol",
-        "spa",
         "heb",
+        "fre",
+        "spa",
         "eng"
       ],
       "subjects": [
@@ -5135,7 +5161,7 @@
       "url": "https://openlibrary.org/works/OL27838518W",
       "score": 4.185185,
       "votes": 27,
-      "interest": 578,
+      "interest": 582,
       "language": [
         "eng"
       ],
@@ -5178,11 +5204,11 @@
       "url": "https://openlibrary.org/works/OL20893680W",
       "score": 4.338028,
       "votes": 71,
-      "interest": 556,
+      "interest": 564,
       "language": [
-        "ita",
+        "spa",
         "eng",
-        "spa"
+        "ita"
       ],
       "subjects": [
         "form:novel",
@@ -5209,7 +5235,7 @@
       "url": "https://openlibrary.org/works/OL20758187W",
       "score": 4.3,
       "votes": 20,
-      "interest": 545,
+      "interest": 553,
       "language": [
         "eng"
       ],
@@ -5280,14 +5306,14 @@
       "image": "https://covers.openlibrary.org/b/id/9945247-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL20780974W",
-      "score": 4.6538463,
-      "votes": 26,
-      "interest": 451,
+      "score": 4.6666665,
+      "votes": 27,
+      "interest": 460,
       "language": [
-        "por",
-        "tur",
         "pol",
-        "eng"
+        "por",
+        "eng",
+        "tur"
       ],
       "subjects": [
         "Serie:The_Trials_of_Apollo",
@@ -5371,11 +5397,11 @@
       "url": "https://openlibrary.org/works/OL20793817W",
       "score": 4.3333335,
       "votes": 24,
-      "interest": 396,
+      "interest": 406,
       "language": [
-        "eng",
+        "ger",
         "spa",
-        "ger"
+        "eng"
       ],
       "subjects": [
         "nyt:combined-print-and-e-book-fiction=2020-09-27",
@@ -5571,14 +5597,14 @@
       "image": "https://covers.openlibrary.org/b/id/9171544-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL20090688W",
-      "score": 4.1791043,
-      "votes": 201,
-      "interest": 5112,
+      "score": 4.182266,
+      "votes": 203,
+      "interest": 5136,
       "language": [
-        "eng",
         "ger",
+        "por",
         "spa",
-        "por"
+        "eng"
       ],
       "subjects": [
         "Fiction, gay",
@@ -5607,14 +5633,14 @@
       "image": "https://covers.openlibrary.org/b/id/9278304-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL20465177W",
-      "score": 4.076923,
-      "votes": 78,
-      "interest": 1659,
+      "score": 4.037975,
+      "votes": 79,
+      "interest": 1675,
       "language": [
         "pol",
-        "eng",
+        "chi",
         "spa",
-        "chi"
+        "eng"
       ],
       "subjects": [
         "Wrecking Ball (Diary of a Wimpy Kid Book 14)",
@@ -5703,6 +5729,42 @@
       "editionCount": 13
     },
     {
+      "id": "book:/works/OL36090166W",
+      "title": "Regretting You",
+      "author": "Colleen Hoover",
+      "year": 2019,
+      "image": "https://covers.openlibrary.org/b/id/8581190-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL36090166W",
+      "score": 4.142857,
+      "votes": 21,
+      "interest": 1011,
+      "language": [
+        "pol",
+        "heb",
+        "fre",
+        "dut",
+        "spa",
+        "eng"
+      ],
+      "subjects": [
+        "American literature",
+        "Mothers and daughters",
+        "Fiction",
+        "Families",
+        "Secrecy",
+        "Life change events",
+        "FICTION / Women",
+        "FICTION / Family Life / General",
+        "FICTION / Romance / Contemporary",
+        "Mother-daughter relationship",
+        "Teenage pregnancy",
+        "Family secrets"
+      ],
+      "ebookAccess": "printdisabled",
+      "editionCount": 11
+    },
+    {
       "id": "book:/works/OL18543708W",
       "title": "The Wicked King",
       "author": "Holly Black",
@@ -5765,41 +5827,6 @@
       ],
       "ebookAccess": "no_ebook",
       "editionCount": 4
-    },
-    {
-      "id": "book:/works/OL36090166W",
-      "title": "Regretting You",
-      "author": "Colleen Hoover",
-      "year": 2019,
-      "image": "https://covers.openlibrary.org/b/id/8581190-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL36090166W",
-      "score": 4.2105265,
-      "votes": 19,
-      "interest": 985,
-      "language": [
-        "spa",
-        "pol",
-        "dut",
-        "eng",
-        "heb"
-      ],
-      "subjects": [
-        "American literature",
-        "Mothers and daughters",
-        "Fiction",
-        "Families",
-        "Secrecy",
-        "Life change events",
-        "FICTION / Women",
-        "FICTION / Family Life / General",
-        "FICTION / Romance / Contemporary",
-        "Mother-daughter relationship",
-        "Teenage pregnancy",
-        "Family secrets"
-      ],
-      "ebookAccess": "printdisabled",
-      "editionCount": 10
     },
     {
       "id": "book:/works/OL24454849W",
@@ -5905,10 +5932,10 @@
       "url": "https://openlibrary.org/works/OL20657486W",
       "score": 3.84,
       "votes": 25,
-      "interest": 654,
+      "interest": 660,
       "language": [
-        "eng",
-        "spa"
+        "spa",
+        "eng"
       ],
       "subjects": [
         "Non-Fiction",
@@ -6081,6 +6108,40 @@
       "editionCount": 1
     },
     {
+      "id": "book:/works/OL20454252W",
+      "title": "Find Me",
+      "author": "André Aciman",
+      "year": 2019,
+      "image": "https://covers.openlibrary.org/b/id/9120218-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL20454252W",
+      "score": 3.9285715,
+      "votes": 14,
+      "interest": 508,
+      "language": [
+        "fre",
+        "eng"
+      ],
+      "subjects": [
+        "nyt:combined-print-and-e-book-fiction=2019-11-17",
+        "New York Times bestseller",
+        "New York Times reviewed",
+        "Fiction, gay",
+        "Gay men, fiction",
+        "Musicians, fiction",
+        "Gay men",
+        "Fiction",
+        "FICTION / Literary",
+        "FICTION / LGBT / Gay",
+        "Homosexuels masculins",
+        "Romans, nouvelles",
+        "Homosexualité masculine",
+        "Souvenir"
+      ],
+      "ebookAccess": "printdisabled",
+      "editionCount": 14
+    },
+    {
       "id": "book:/works/OL20128158W",
       "title": "Gideon the Ninth",
       "author": "Tamsyn Muir",
@@ -6113,40 +6174,6 @@
       ],
       "ebookAccess": "printdisabled",
       "editionCount": 7
-    },
-    {
-      "id": "book:/works/OL20454252W",
-      "title": "Find Me",
-      "author": "André Aciman",
-      "year": 2019,
-      "image": "https://covers.openlibrary.org/b/id/9120218-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL20454252W",
-      "score": 3.9285715,
-      "votes": 14,
-      "interest": 503,
-      "language": [
-        "fre",
-        "eng"
-      ],
-      "subjects": [
-        "nyt:combined-print-and-e-book-fiction=2019-11-17",
-        "New York Times bestseller",
-        "New York Times reviewed",
-        "Fiction, gay",
-        "Gay men, fiction",
-        "Musicians, fiction",
-        "Gay men",
-        "Fiction",
-        "FICTION / Literary",
-        "FICTION / LGBT / Gay",
-        "Homosexuels masculins",
-        "Romans, nouvelles",
-        "Homosexualité masculine",
-        "Souvenir"
-      ],
-      "ebookAccess": "printdisabled",
-      "editionCount": 14
     },
     {
       "id": "book:/works/OL19859295W",
@@ -6223,18 +6250,18 @@
       "image": "https://covers.openlibrary.org/b/id/10648686-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL20883297W",
-      "score": 3.764706,
-      "votes": 51,
-      "interest": 468,
+      "score": 3.7692308,
+      "votes": 52,
+      "interest": 473,
       "language": [
-        "cat",
-        "tur",
-        "jpn",
-        "spa",
-        "fre",
-        "dan",
         "swe",
-        "chi"
+        "chi",
+        "cat",
+        "por",
+        "dan",
+        "jpn",
+        "tur",
+        "fre"
       ],
       "subjects": [
         "Fiction, science fiction, general",
@@ -6290,6 +6317,32 @@
       "editionCount": 11
     },
     {
+      "id": "book:/works/OL20149092W",
+      "title": "How to Make Friends with the Dark",
+      "author": "Kathleen Glasgow",
+      "year": 2019,
+      "image": "https://covers.openlibrary.org/b/id/8793300-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL20149092W",
+      "score": 2.857143,
+      "votes": 7,
+      "interest": 439,
+      "language": [
+        "pol",
+        "eng"
+      ],
+      "subjects": [
+        "Children's fiction",
+        "Death, fiction",
+        "Grief, fiction",
+        "Orphans, fiction",
+        "Single-parent families, fiction",
+        "Mothers and daughters, fiction"
+      ],
+      "ebookAccess": "printdisabled",
+      "editionCount": 10
+    },
+    {
       "id": "book:/works/OL20129837W",
       "title": "The Testaments",
       "author": "Margaret Atwood",
@@ -6326,32 +6379,6 @@
       ],
       "ebookAccess": "printdisabled",
       "editionCount": 23
-    },
-    {
-      "id": "book:/works/OL20149092W",
-      "title": "How to Make Friends with the Dark",
-      "author": "Kathleen Glasgow",
-      "year": 2019,
-      "image": "https://covers.openlibrary.org/b/id/8793300-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL20149092W",
-      "score": 2.857143,
-      "votes": 7,
-      "interest": 436,
-      "language": [
-        "pol",
-        "eng"
-      ],
-      "subjects": [
-        "Children's fiction",
-        "Death, fiction",
-        "Grief, fiction",
-        "Orphans, fiction",
-        "Single-parent families, fiction",
-        "Mothers and daughters, fiction"
-      ],
-      "ebookAccess": "printdisabled",
-      "editionCount": 10
     },
     {
       "id": "book:/works/OL20140593W",
@@ -6663,15 +6690,15 @@
       "image": "https://covers.openlibrary.org/b/id/8739376-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL18012166W",
-      "score": 4.179487,
-      "votes": 117,
-      "interest": 1195,
+      "score": 4.1869917,
+      "votes": 123,
+      "interest": 1208,
       "language": [
-        "eng",
-        "por",
         "pol",
+        "por",
         "tur",
-        "dut"
+        "dut",
+        "eng"
       ],
       "subjects": [
         "Fantasy",
@@ -6936,6 +6963,43 @@
       "editionCount": 3
     },
     {
+      "id": "book:/works/OL17868260W",
+      "title": "The Burning Maze",
+      "author": "Rick Riordan",
+      "year": 2018,
+      "image": "https://covers.openlibrary.org/b/id/8174272-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL17868260W",
+      "score": 4.4,
+      "votes": 15,
+      "interest": 525,
+      "language": [
+        "pol",
+        "cat",
+        "por",
+        "heb",
+        "tur",
+        "spa",
+        "eng"
+      ],
+      "subjects": [
+        "Serie:The_Trials_of_Apollo",
+        "Children's fiction",
+        "Fantasy fiction",
+        "Gods, fiction",
+        "Adventure and adventurers, fiction",
+        "Greek Mythology",
+        "Greek Gods",
+        "Fiction",
+        "Oracles",
+        "Juvenile fiction",
+        "nyt:series-books=2018-05-20",
+        "New York Times bestseller"
+      ],
+      "ebookAccess": "printdisabled",
+      "editionCount": 23
+    },
+    {
       "id": "book:/works/OL19655889W",
       "title": "A Court of Frost and Starlight",
       "author": "Sarah J. Maas",
@@ -6974,43 +7038,6 @@
       ],
       "ebookAccess": "printdisabled",
       "editionCount": 27
-    },
-    {
-      "id": "book:/works/OL17868260W",
-      "title": "The Burning Maze",
-      "author": "Rick Riordan",
-      "year": 2018,
-      "image": "https://covers.openlibrary.org/b/id/8174272-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL17868260W",
-      "score": 4.4,
-      "votes": 15,
-      "interest": 522,
-      "language": [
-        "por",
-        "cat",
-        "pol",
-        "eng",
-        "spa",
-        "heb",
-        "tur"
-      ],
-      "subjects": [
-        "Serie:The_Trials_of_Apollo",
-        "Children's fiction",
-        "Fantasy fiction",
-        "Gods, fiction",
-        "Adventure and adventurers, fiction",
-        "Greek Mythology",
-        "Greek Gods",
-        "Fiction",
-        "Oracles",
-        "Juvenile fiction",
-        "nyt:series-books=2018-05-20",
-        "New York Times bestseller"
-      ],
-      "ebookAccess": "printdisabled",
-      "editionCount": 23
     },
     {
       "id": "book:/works/OL25197303W",
@@ -7076,11 +7103,11 @@
       "url": "https://openlibrary.org/works/OL20157354W",
       "score": 4.4,
       "votes": 15,
-      "interest": 372,
+      "interest": 376,
       "language": [
-        "eng",
+        "fre",
         "spa",
-        "fre"
+        "eng"
       ],
       "subjects": [
         "Assassins",
@@ -7100,6 +7127,41 @@
       ],
       "ebookAccess": "printdisabled",
       "editionCount": 10
+    },
+    {
+      "id": "book:/works/OL19661009W",
+      "title": "The Tattooist of Auschwitz",
+      "author": "Heather Morris · Heather Morris",
+      "year": 2018,
+      "image": "https://covers.openlibrary.org/b/id/8572962-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL19661009W",
+      "score": 4.4333334,
+      "votes": 30,
+      "interest": 362,
+      "language": [
+        "pol",
+        "eng",
+        "tur"
+      ],
+      "subjects": [
+        "Fiction, biographical",
+        "Holocaust, jewish (1939-1945), fiction",
+        "World war, 1939-1945, fiction",
+        "Jews, fiction",
+        "Fiction, historical, general",
+        "Man-woman relationships",
+        "Tattoo artists",
+        "World War, 1939-1945",
+        "Holocaust, Jewish (1939-1945)",
+        "Jews",
+        "Auschwitz (Concentration camp)",
+        "Fiction",
+        "Fiction, historical",
+        "nyt:combined-print-and-e-book-fiction=2018-09-23"
+      ],
+      "ebookAccess": "printdisabled",
+      "editionCount": 23
     },
     {
       "id": "book:/works/OL17852712W",
@@ -7210,41 +7272,6 @@
       "editionCount": 10
     },
     {
-      "id": "book:/works/OL19661009W",
-      "title": "The Tattooist of Auschwitz",
-      "author": "Heather Morris · Heather Morris",
-      "year": 2018,
-      "image": "https://covers.openlibrary.org/b/id/8572962-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL19661009W",
-      "score": 4.413793,
-      "votes": 29,
-      "interest": 359,
-      "language": [
-        "pol",
-        "eng",
-        "tur"
-      ],
-      "subjects": [
-        "Fiction, biographical",
-        "Holocaust, jewish (1939-1945), fiction",
-        "World war, 1939-1945, fiction",
-        "Jews, fiction",
-        "Fiction, historical, general",
-        "Man-woman relationships",
-        "Tattoo artists",
-        "World War, 1939-1945",
-        "Holocaust, Jewish (1939-1945)",
-        "Jews",
-        "Auschwitz (Concentration camp)",
-        "Fiction",
-        "Fiction, historical",
-        "nyt:combined-print-and-e-book-fiction=2018-09-23"
-      ],
-      "ebookAccess": "printdisabled",
-      "editionCount": 23
-    },
-    {
       "id": "book:/works/OL19352982W",
       "title": "Kingdom of Ash",
       "author": "Sarah J. Maas",
@@ -7351,17 +7378,17 @@
       "image": "https://covers.openlibrary.org/b/id/12667417-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL17332479W",
-      "score": 4.5416665,
-      "votes": 96,
-      "interest": 2587,
+      "score": 4.5360823,
+      "votes": 97,
+      "interest": 2596,
       "language": [
+        "ger",
+        "por",
+        "ukr",
+        "rus",
         "tur",
         "fre",
-        "ger",
-        "eng",
-        "por",
-        "rus",
-        "ukr"
+        "eng"
       ],
       "subjects": [
         "Young adult fiction",
@@ -7602,6 +7629,46 @@
       "editionCount": 11
     },
     {
+      "id": "book:/works/OL17267509W",
+      "title": "Old School",
+      "author": "Jeff Kinney",
+      "year": 2015,
+      "image": "https://covers.openlibrary.org/b/id/8314206-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL17267509W",
+      "score": 4.4424777,
+      "votes": 113,
+      "interest": 1286,
+      "language": [
+        "pol",
+        "wel",
+        "eng",
+        "ger",
+        "por",
+        "jpn",
+        "fre",
+        "baq"
+      ],
+      "subjects": [
+        "Spanish language materials",
+        "Diaries",
+        "Juvenile fiction",
+        "Fiction",
+        "Family life",
+        "Electronics",
+        "Spanish language",
+        "Reading materials",
+        "Electronicas",
+        "Novela",
+        "Vida familiar",
+        "Diarios",
+        "Materiales lectura en idioma espanol",
+        "cool"
+      ],
+      "ebookAccess": "borrowable",
+      "editionCount": 47
+    },
+    {
       "id": "book:/works/OL35223328W",
       "title": "Married at first sight",
       "author": "Gu Lingfei",
@@ -7659,14 +7726,14 @@
       "image": "https://covers.openlibrary.org/b/id/10092261-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL20796936W",
-      "score": 4.046875,
-      "votes": 64,
-      "interest": 959,
+      "score": 4.060606,
+      "votes": 66,
+      "interest": 978,
       "language": [
-        "eng",
         "ger",
+        "dut",
         "por",
-        "dut"
+        "eng"
       ],
       "subjects": [
         "nyt:combined-print-and-e-book-fiction=2020-10-25",
@@ -7806,18 +7873,18 @@
       "image": "https://covers.openlibrary.org/b/id/13012106-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL17181541W",
-      "score": 4.327869,
-      "votes": 61,
-      "interest": 711,
+      "score": 4.306452,
+      "votes": 62,
+      "interest": 723,
       "language": [
-        "spa",
-        "por",
-        "fre",
         "pol",
-        "dut",
+        "cat",
+        "por",
         "heb",
-        "eng",
-        "cat"
+        "tur",
+        "fre",
+        "dut",
+        "spa"
       ],
       "subjects": [
         "Serie:Magnus_Chase_and_the_Gods_of_Asgard",
@@ -7846,14 +7913,14 @@
       "image": "https://covers.openlibrary.org/b/id/12303551-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL17357353W",
-      "score": 4.232143,
-      "votes": 56,
-      "interest": 675,
+      "score": 4.2280703,
+      "votes": 57,
+      "interest": 678,
       "language": [
-        "por",
         "srp",
-        "eng",
-        "heb"
+        "por",
+        "heb",
+        "eng"
       ],
       "subjects": [
         "LGBT",
@@ -8032,6 +8099,40 @@
       "editionCount": 5
     },
     {
+      "id": "book:/works/OL17843967W",
+      "title": "Everything, Everything",
+      "author": "Nicola Yoon · Eric Chevreau (Traduction)",
+      "year": 2015,
+      "image": "https://covers.openlibrary.org/b/id/8140499-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL17843967W",
+      "score": 4.125,
+      "votes": 40,
+      "interest": 521,
+      "language": [
+        "pol",
+        "eng"
+      ],
+      "subjects": [
+        "Chronically ill children",
+        "Parent and teenager",
+        "Love",
+        "Racially mixed people",
+        "First loves",
+        "Allergy",
+        "Severe combined immunodeficiency",
+        "Home care",
+        "Patients",
+        "Mothers and daughters",
+        "Fiction",
+        "Friendship",
+        "Juvenile fiction",
+        "Love stories"
+      ],
+      "ebookAccess": "printdisabled",
+      "editionCount": 25
+    },
+    {
       "id": "book:/works/OL17373843W",
       "title": "Children of Time",
       "author": "Adrian Tchaikovsky",
@@ -8062,40 +8163,6 @@
       ],
       "ebookAccess": "printdisabled",
       "editionCount": 12
-    },
-    {
-      "id": "book:/works/OL17843967W",
-      "title": "Everything, Everything",
-      "author": "Nicola Yoon · Eric Chevreau (Traduction)",
-      "year": 2015,
-      "image": "https://covers.openlibrary.org/b/id/8140499-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL17843967W",
-      "score": 4.125,
-      "votes": 40,
-      "interest": 516,
-      "language": [
-        "pol",
-        "eng"
-      ],
-      "subjects": [
-        "Chronically ill children",
-        "Parent and teenager",
-        "Love",
-        "Racially mixed people",
-        "First loves",
-        "Allergy",
-        "Severe combined immunodeficiency",
-        "Home care",
-        "Patients",
-        "Mothers and daughters",
-        "Fiction",
-        "Friendship",
-        "Juvenile fiction",
-        "Love stories"
-      ],
-      "ebookAccess": "printdisabled",
-      "editionCount": 25
     },
     {
       "id": "book:/works/OL17310882W",
@@ -8174,18 +8241,18 @@
       "image": "https://covers.openlibrary.org/b/id/7418786-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL16444438W",
-      "score": 4.1822033,
-      "votes": 236,
-      "interest": 4754,
+      "score": 4.1814346,
+      "votes": 237,
+      "interest": 4775,
       "language": [
-        "cat",
-        "jpn",
-        "fre",
+        "pol",
+        "chi",
         "spa",
+        "cat",
         "ger",
-        "may",
-        "kor",
-        "dut"
+        "por",
+        "vie",
+        "rus"
       ],
       "subjects": [
         "Cancer—Fiction",
@@ -8214,18 +8281,18 @@
       "image": "https://covers.openlibrary.org/b/id/12848687-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL15401200W",
-      "score": 4.4153004,
-      "votes": 183,
-      "interest": 2562,
+      "score": 4.4010696,
+      "votes": 187,
+      "interest": 2627,
       "language": [
-        "rus",
-        "dut",
+        "pol",
         "chi",
-        "tur",
-        "vie",
         "cat",
-        "heb",
-        "ger"
+        "ger",
+        "por",
+        "vie",
+        "rus",
+        "heb"
       ],
       "subjects": [
         "Serie:The_Heroes_of_Olympus",
@@ -8285,6 +8352,86 @@
       ],
       "ebookAccess": "borrowable",
       "editionCount": 88
+    },
+    {
+      "id": "book:/works/OL17603394W",
+      "title": "Double Down",
+      "author": "Jeff Kinney",
+      "year": 2010,
+      "image": "https://covers.openlibrary.org/b/id/7888937-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL17603394W",
+      "score": 4.4925375,
+      "votes": 134,
+      "interest": 1786,
+      "language": [
+        "wel",
+        "pol",
+        "spa",
+        "jpn",
+        "baq",
+        "dut",
+        "chi",
+        "eng"
+      ],
+      "subjects": [
+        "Motion pictures",
+        "JUVENILE FICTION",
+        "JUVENILE FICTION / Humorous Stories",
+        "Comics & Graphic Novels",
+        "Video games",
+        "Family life",
+        "Fiction",
+        "Comics & Graphic Novels - General",
+        "JUVENILE FICTION / Social Themes / Friendship",
+        "Families",
+        "Diaries",
+        "Halloween",
+        "Children's Books/Ages 9-12 Fiction",
+        "General"
+      ],
+      "ebookAccess": "borrowable",
+      "editionCount": 53
+    },
+    {
+      "id": "book:/works/OL16224122W",
+      "title": "Cabin Fever",
+      "author": "Jeff Kinney",
+      "year": 2010,
+      "image": "https://covers.openlibrary.org/b/id/7247522-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL16224122W",
+      "score": 4.472973,
+      "votes": 148,
+      "interest": 1748,
+      "language": [
+        "pol",
+        "wel",
+        "eng",
+        "cat",
+        "ger",
+        "por",
+        "jpn",
+        "ita"
+      ],
+      "subjects": [
+        "New York Times bestseller",
+        "nyt:series_books=2009-01-10",
+        "Diary Of A Wimpy Kid Book 06 Cabin Fever",
+        "Families",
+        "Middle schools",
+        "Diary fiction",
+        "Juvenile fiction",
+        "Holidays",
+        "Blizzards",
+        "Boredom",
+        "Children's stories",
+        "Greg Heffley",
+        "Fiction",
+        "Friendship"
+      ],
+      "ebookAccess": "borrowable",
+      "editionCount": 59
     },
     {
       "id": "book:/works/OL14908941W",
@@ -8397,17 +8544,17 @@
       "image": "https://covers.openlibrary.org/b/id/14658316-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL15358691W",
-      "score": 4.514793,
-      "votes": 169,
-      "interest": 1210,
+      "score": 4.508772,
+      "votes": 171,
+      "interest": 1236,
       "language": [
         "pol",
-        "por",
         "ger",
-        "spa",
-        "eng",
+        "por",
+        "tur",
         "heb",
-        "tur"
+        "spa",
+        "eng"
       ],
       "subjects": [
         "New York Times Bestseller",
@@ -8429,39 +8576,44 @@
       "editionCount": 30
     },
     {
-      "id": "book:/works/OL15640090W",
-      "title": "It's Not Summer Without You",
-      "author": "Jenny Han",
+      "id": "book:/works/OL16002468W",
+      "title": "11/22/63",
+      "author": "Stephen King",
       "year": 2010,
-      "image": "https://covers.openlibrary.org/b/id/14428232-M.jpg",
+      "image": "https://covers.openlibrary.org/b/id/10713447-M.jpg",
       "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL15640090W",
-      "score": 4.138889,
-      "votes": 36,
-      "interest": 1073,
+      "url": "https://openlibrary.org/works/OL16002468W",
+      "score": 4.0983605,
+      "votes": 122,
+      "interest": 1089,
       "language": [
         "eng",
-        "spa",
-        "fre"
+        "por",
+        "ita",
+        "rus",
+        "heb",
+        "fre",
+        "dut",
+        "spa"
       ],
       "subjects": [
-        "Coming of age",
-        "Summer",
-        "Interpersonal relations",
-        "Vacation homes",
-        "Friendship",
-        "Beaches",
+        "Assassination",
+        "Time travel",
         "Fiction",
-        "nyt:paperback-books=2011-05-15",
+        "Reading Level-Grade 7",
+        "Reading Level-Grade 9",
+        "Reading Level-Grade 8",
+        "Reading Level-Grade 11",
+        "Reading Level-Grade 10",
+        "Reading Level-Grade 12",
+        "Fiction, alternative history",
+        "Large type books",
+        "nyt:combined-print-and-e-book-fiction=2011-11-27",
         "New York Times bestseller",
-        "Children's fiction",
-        "Interpersonal relations, fiction",
-        "Summer, fiction",
-        "Friendship, fiction",
-        "Vacations, fiction"
+        "New York Times reviewed"
       ],
       "ebookAccess": "borrowable",
-      "editionCount": 19
+      "editionCount": 52
     },
     {
       "id": "book:/works/OL15192743W",
@@ -8471,18 +8623,18 @@
       "image": "https://covers.openlibrary.org/b/id/7396124-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL15192743W",
-      "score": 4.2473116,
-      "votes": 93,
-      "interest": 1045,
+      "score": 4.255319,
+      "votes": 94,
+      "interest": 1077,
       "language": [
-        "fre",
-        "cat",
-        "bul",
-        "spa",
-        "wel",
         "pol",
+        "chi",
+        "wel",
+        "bul",
+        "cat",
+        "ger",
         "jpn",
-        "dut"
+        "kor"
       ],
       "subjects": [
         "nyt:series_books=2009-01-10",
@@ -8502,6 +8654,41 @@
       ],
       "ebookAccess": "borrowable",
       "editionCount": 49
+    },
+    {
+      "id": "book:/works/OL15640090W",
+      "title": "It's Not Summer Without You",
+      "author": "Jenny Han",
+      "year": 2010,
+      "image": "https://covers.openlibrary.org/b/id/14428232-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL15640090W",
+      "score": 4.1621623,
+      "votes": 37,
+      "interest": 1076,
+      "language": [
+        "fre",
+        "spa",
+        "eng"
+      ],
+      "subjects": [
+        "Coming of age",
+        "Summer",
+        "Interpersonal relations",
+        "Vacation homes",
+        "Friendship",
+        "Beaches",
+        "Fiction",
+        "nyt:paperback-books=2011-05-15",
+        "New York Times bestseller",
+        "Children's fiction",
+        "Interpersonal relations, fiction",
+        "Summer, fiction",
+        "Friendship, fiction",
+        "Vacations, fiction"
+      ],
+      "ebookAccess": "borrowable",
+      "editionCount": 19
     },
     {
       "id": "book:/works/OL20411060W",
@@ -8762,17 +8949,17 @@
       "image": "https://covers.openlibrary.org/b/id/8261369-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL15168588W",
-      "score": 3.8888888,
-      "votes": 45,
-      "interest": 471,
+      "score": 3.8913043,
+      "votes": 46,
+      "interest": 481,
       "language": [
-        "dut",
+        "ger",
         "ita",
         "heb",
-        "ger",
+        "fre",
+        "dut",
         "spa",
-        "eng",
-        "fre"
+        "eng"
       ],
       "subjects": [
         "FICTION",
@@ -9088,9 +9275,9 @@
       "image": "https://covers.openlibrary.org/b/id/12648183-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL16336633W",
-      "score": 3.914956,
-      "votes": 341,
-      "interest": 7190,
+      "score": 3.915452,
+      "votes": 343,
+      "interest": 7200,
       "language": [
         "pol",
         "chi",
@@ -9170,14 +9357,14 @@
       "url": "https://openlibrary.org/works/OL5819962W",
       "score": 4.2746477,
       "votes": 142,
-      "interest": 4731,
+      "interest": 4746,
       "language": [
-        "eng",
-        "spa",
-        "por",
         "cat",
+        "por",
         "rus",
-        "heb"
+        "heb",
+        "spa",
+        "eng"
       ],
       "subjects": [
         "Beaches",
@@ -9206,18 +9393,18 @@
       "image": "https://covers.openlibrary.org/b/id/11408459-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL76833W",
-      "score": 3.6560283,
-      "votes": 282,
-      "interest": 1965,
+      "score": 3.6585367,
+      "votes": 287,
+      "interest": 1999,
       "language": [
         "cmn",
-        "glg",
-        "slv",
-        "eng",
-        "spa",
-        "ice",
+        "hun",
         "ara",
-        "ita"
+        "spa",
+        "por",
+        "slv",
+        "glg",
+        "srp"
       ],
       "subjects": [
         "heparin",
@@ -9315,9 +9502,9 @@
       "image": "https://covers.openlibrary.org/b/id/13921600-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL5819895W",
-      "score": 3.7842324,
-      "votes": 241,
-      "interest": 1656,
+      "score": 3.789256,
+      "votes": 242,
+      "interest": 1659,
       "language": [
         "pol",
         "chi",
@@ -9355,15 +9542,15 @@
       "image": "https://covers.openlibrary.org/b/id/7990753-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL17715454W",
-      "score": 3.7333333,
-      "votes": 60,
-      "interest": 1425,
+      "score": 3.7910447,
+      "votes": 67,
+      "interest": 1446,
       "language": [
-        "fre",
         "pol",
+        "ger",
+        "fre",
         "dut",
-        "eng",
-        "ger"
+        "eng"
       ],
       "subjects": [
         "Serie:Caraval",
@@ -9542,13 +9729,13 @@
       "image": "https://covers.openlibrary.org/b/id/492893-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL8464993W",
-      "score": 4.4130435,
-      "votes": 46,
-      "interest": 1076,
+      "score": 4.425532,
+      "votes": 47,
+      "interest": 1087,
       "language": [
-        "eng",
+        "chi",
         "spa",
-        "chi"
+        "eng"
       ],
       "subjects": [
         "Fiction, Romance, Historical, Regency",
@@ -9800,13 +9987,13 @@
       "url": "https://openlibrary.org/works/OL80763W",
       "score": 3.9189188,
       "votes": 37,
-      "interest": 558,
+      "interest": 565,
       "language": [
-        "eng",
         "ger",
-        "spa",
         "por",
-        "fre"
+        "fre",
+        "spa",
+        "eng"
       ],
       "subjects": [
         "Juvenile Fiction",
@@ -9971,12 +10158,12 @@
       "votes": 56,
       "interest": 382,
       "language": [
+        "ger",
+        "por",
+        "baq",
         "fre",
         "spa",
-        "ger",
-        "eng",
-        "por",
-        "baq"
+        "eng"
       ],
       "subjects": [
         "Cartoonists",
@@ -10007,7 +10194,7 @@
       "url": "https://openlibrary.org/works/OL7924103W",
       "score": 3.922131,
       "votes": 244,
-      "interest": 3660,
+      "interest": 3665,
       "language": [
         "chi",
         "ger",
@@ -10128,10 +10315,10 @@
       "votes": 167,
       "interest": 927,
       "language": [
-        "spa",
-        "heb",
         "chi",
-        "eng"
+        "spa",
+        "eng",
+        "heb"
       ],
       "subjects": [
         "Juvenile Fiction",
@@ -10289,14 +10476,15 @@
       "image": "https://covers.openlibrary.org/b/id/182352-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL7924135W",
-      "score": 4.0392156,
-      "votes": 102,
-      "interest": 517,
+      "score": 4.0485435,
+      "votes": 103,
+      "interest": 520,
       "language": [
+        "por",
         "fre",
         "dut",
-        "eng",
-        "spa"
+        "spa",
+        "eng"
       ],
       "subjects": [
         "series:The Wheel of Time",
@@ -10365,7 +10553,7 @@
       "url": "https://openlibrary.org/works/OL516681W",
       "score": 4.327586,
       "votes": 58,
-      "interest": 453,
+      "interest": 462,
       "language": [
         "fre",
         "spa",
@@ -10435,14 +10623,14 @@
       "image": "https://covers.openlibrary.org/b/id/5020952-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL261196W",
-      "score": 4.0819674,
-      "votes": 61,
-      "interest": 359,
+      "score": 4.080645,
+      "votes": 62,
+      "interest": 362,
       "language": [
-        "lat",
         "ice",
-        "spa",
+        "lat",
         "heb",
+        "spa",
         "eng"
       ],
       "subjects": [
@@ -10474,12 +10662,12 @@
       "url": "https://openlibrary.org/works/OL77104W",
       "score": 4.125,
       "votes": 40,
-      "interest": 332,
+      "interest": 333,
       "language": [
-        "eng",
         "ger",
-        "ita",
-        "por"
+        "por",
+        "eng",
+        "ita"
       ],
       "subjects": [
         "Fiction",
@@ -10540,13 +10728,13 @@
       "url": "https://openlibrary.org/works/OL16585191W",
       "score": 4.3333335,
       "votes": 24,
-      "interest": 319,
+      "interest": 322,
       "language": [
-        "eng",
-        "spa",
         "pol",
-        "fre",
+        "eng",
         "tur",
+        "fre",
+        "spa",
         "chi"
       ],
       "subjects": [
@@ -10628,16 +10816,16 @@
       "url": "https://openlibrary.org/works/OL134383W",
       "score": 3.8888888,
       "votes": 27,
-      "interest": 289,
+      "interest": 291,
       "language": [
-        "fre",
-        "dut",
-        "jpn",
         "chi",
-        "eng",
+        "ger",
         "por",
+        "jpn",
         "ita",
-        "spa"
+        "fin",
+        "fre",
+        "dut"
       ],
       "subjects": [
         "Fiction",
@@ -10656,7 +10844,7 @@
         "Fiction, mystery & detective, women sleuths"
       ],
       "ebookAccess": "borrowable",
-      "editionCount": 86
+      "editionCount": 87
     },
     {
       "id": "book:/works/OL134880W",
@@ -10834,18 +11022,18 @@
       "image": "https://covers.openlibrary.org/b/id/9176033-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL45885W",
-      "score": 4.145695,
-      "votes": 151,
-      "interest": 1717,
+      "score": 4.144737,
+      "votes": 152,
+      "interest": 1720,
       "language": [
-        "spa",
-        "swe",
-        "por",
-        "kor",
-        "wel",
-        "heb",
         "pol",
-        "urd"
+        "wel",
+        "swe",
+        "chi",
+        "ger",
+        "ukr",
+        "urd",
+        "por"
       ],
       "subjects": [
         "Open Library Staff Picks",
@@ -11034,17 +11222,17 @@
       "image": "https://covers.openlibrary.org/b/id/2195715-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL3501723W",
-      "score": 3.784091,
-      "votes": 88,
-      "interest": 454,
+      "score": 3.7977529,
+      "votes": 89,
+      "interest": 482,
       "language": [
-        "fre",
+        "per",
         "ger",
         "ita",
-        "spa",
-        "per",
         "heb",
         "fin",
+        "fre",
+        "spa",
         "eng"
       ],
       "subjects": [
@@ -11308,16 +11496,16 @@
       "url": "https://openlibrary.org/works/OL27466W",
       "score": 3.9130435,
       "votes": 23,
-      "interest": 214,
+      "interest": 215,
       "language": [
+        "pol",
+        "bul",
+        "ger",
+        "por",
         "heb",
         "tur",
         "spa",
-        "ger",
-        "bul",
-        "eng",
-        "por",
-        "pol"
+        "eng"
       ],
       "subjects": [
         "English Fantasy fiction",
@@ -11717,18 +11905,18 @@
       "image": "https://covers.openlibrary.org/b/id/6498519-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL45804W",
-      "score": 3.9430895,
-      "votes": 123,
-      "interest": 1555,
+      "score": 3.951613,
+      "votes": 124,
+      "interest": 1566,
       "language": [
-        "fre",
         "pol",
-        "jpn",
+        "wel",
         "chi",
         "ger",
-        "dan",
-        "rus",
-        "ita"
+        "baq",
+        "jpn",
+        "ast",
+        "sco"
       ],
       "subjects": [
         "Animals",
@@ -11793,14 +11981,14 @@
       "image": "https://covers.openlibrary.org/b/id/12388102-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL268217W",
-      "score": 4.175,
-      "votes": 40,
-      "interest": 955,
+      "score": 4.1707315,
+      "votes": 41,
+      "interest": 957,
       "language": [
-        "spa",
         "fre",
-        "dan",
-        "eng"
+        "spa",
+        "eng",
+        "dan"
       ],
       "subjects": [
         "Children's Middle Grade Books",
@@ -11908,13 +12096,13 @@
       "image": "https://covers.openlibrary.org/b/id/7762286-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL5092623W",
-      "score": 4.142857,
-      "votes": 49,
-      "interest": 493,
+      "score": 4.16,
+      "votes": 50,
+      "interest": 494,
       "language": [
-        "eng",
         "und",
-        "spa"
+        "spa",
+        "eng"
       ],
       "subjects": [
         "Ficción juvenil",
