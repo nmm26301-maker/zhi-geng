@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T03:58:24.921Z",
+  "updatedAt": "2026-12-23T03:23:27.428Z",
   "source": "Open Library / Project Gutenberg",
   "yearCount": 15,
   "count": 405,
@@ -1454,27 +1454,6 @@
       "editionCount": 3
     },
     {
-      "id": "book:/works/OL42455033W",
-      "title": "Phantom",
-      "author": "H. D. Carlton",
-      "year": 2025,
-      "image": "https://covers.openlibrary.org/b/id/15170466-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL42455033W",
-      "score": 5,
-      "votes": 1,
-      "interest": 98,
-      "language": [
-        "eng"
-      ],
-      "subjects": [
-        "Fiction, romance, general",
-        "Fiction, thrillers, general"
-      ],
-      "ebookAccess": "no_ebook",
-      "editionCount": 5
-    },
-    {
       "id": "book:/works/OL44071772W",
       "title": "The Court of the Dead",
       "author": "Rick Riordan · Mark Oshiro",
@@ -1482,9 +1461,9 @@
       "image": "https://covers.openlibrary.org/b/id/15126005-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL44071772W",
-      "score": 4.5,
-      "votes": 4,
-      "interest": 86,
+      "score": 4.6,
+      "votes": 5,
+      "interest": 101,
       "language": [
         "eng",
         "pol"
@@ -1505,6 +1484,27 @@
       ],
       "ebookAccess": "no_ebook",
       "editionCount": 8
+    },
+    {
+      "id": "book:/works/OL42455033W",
+      "title": "Phantom",
+      "author": "H. D. Carlton",
+      "year": 2025,
+      "image": "https://covers.openlibrary.org/b/id/15170466-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL42455033W",
+      "score": 5,
+      "votes": 1,
+      "interest": 98,
+      "language": [
+        "eng"
+      ],
+      "subjects": [
+        "Fiction, romance, general",
+        "Fiction, thrillers, general"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 5
     },
     {
       "id": "book:/works/OL42398143W",
@@ -2091,7 +2091,7 @@
       "url": "https://openlibrary.org/works/OL37572598W",
       "score": 4.25,
       "votes": 4,
-      "interest": 182,
+      "interest": 192,
       "language": [
         "ger",
         "eng"
@@ -2142,6 +2142,34 @@
       ],
       "ebookAccess": "no_ebook",
       "editionCount": 6
+    },
+    {
+      "id": "book:/works/OL37575890W",
+      "title": "Funny Story",
+      "author": "Emily Henry",
+      "year": 2024,
+      "image": "https://covers.openlibrary.org/b/id/14625690-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL37575890W",
+      "score": 4.125,
+      "votes": 8,
+      "interest": 160,
+      "language": [
+        "eng"
+      ],
+      "subjects": [
+        "American literature",
+        "nyt:combined-print-and-e-book-fiction=2024-05-12",
+        "New York Times bestseller",
+        "LCGFT: Romance fiction",
+        "LCGFT: Novels",
+        "Romance fiction",
+        "Novel",
+        "fiction",
+        "romance"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 7
     },
     {
       "id": "book:/works/OL37588041W",
@@ -2232,34 +2260,6 @@
       "editionCount": 3
     },
     {
-      "id": "book:/works/OL37575890W",
-      "title": "Funny Story",
-      "author": "Emily Henry",
-      "year": 2024,
-      "image": "https://covers.openlibrary.org/b/id/14625690-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL37575890W",
-      "score": 4.125,
-      "votes": 8,
-      "interest": 144,
-      "language": [
-        "eng"
-      ],
-      "subjects": [
-        "American literature",
-        "nyt:combined-print-and-e-book-fiction=2024-05-12",
-        "New York Times bestseller",
-        "LCGFT: Romance fiction",
-        "LCGFT: Novels",
-        "Romance fiction",
-        "Novel",
-        "fiction",
-        "romance"
-      ],
-      "ebookAccess": "no_ebook",
-      "editionCount": 7
-    },
-    {
       "id": "book:/works/OL36506504W",
       "title": "James",
       "author": "Percival L. Everett",
@@ -2338,6 +2338,48 @@
       ],
       "ebookAccess": "printdisabled",
       "editionCount": 6
+    },
+    {
+      "id": "book:/works/OL37567597W",
+      "title": "Blue Sisters",
+      "author": "Coco Mellors",
+      "year": 2024,
+      "image": "https://covers.openlibrary.org/b/id/14579522-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL37567597W",
+      "score": 4.3333335,
+      "votes": 3,
+      "interest": 121,
+      "language": [
+        "eng"
+      ],
+      "subjects": [
+        "nyt:hardcover-fiction=2024-09-22",
+        "New York Times bestseller"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 8
+    },
+    {
+      "id": "book:/works/OL37588865W",
+      "title": "続・森崎書店の日々",
+      "author": "Satoshi Yagisawa",
+      "year": 2024,
+      "image": "https://covers.openlibrary.org/b/id/15235502-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL37588865W",
+      "score": 4,
+      "votes": 4,
+      "interest": 120,
+      "language": [
+        "eng"
+      ],
+      "subjects": [
+        "Fiction and Literature",
+        "General fiction"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 4
     },
     {
       "id": "book:/works/OL37247638W",
@@ -2450,27 +2492,6 @@
       "editionCount": 4
     },
     {
-      "id": "book:/works/OL37588865W",
-      "title": "続・森崎書店の日々",
-      "author": "Satoshi Yagisawa",
-      "year": 2024,
-      "image": "https://covers.openlibrary.org/b/id/15235502-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL37588865W",
-      "score": 4,
-      "votes": 4,
-      "interest": 110,
-      "language": [
-        "eng"
-      ],
-      "subjects": [
-        "Fiction and Literature",
-        "General fiction"
-      ],
-      "ebookAccess": "no_ebook",
-      "editionCount": 4
-    },
-    {
       "id": "book:/works/OL37618590W",
       "title": "We Used to Live Here",
       "author": "Marcus Kliewer",
@@ -2530,27 +2551,6 @@
       "editionCount": 5
     },
     {
-      "id": "book:/works/OL37567597W",
-      "title": "Blue Sisters",
-      "author": "Coco Mellors",
-      "year": 2024,
-      "image": "https://covers.openlibrary.org/b/id/14579522-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL37567597W",
-      "score": 4,
-      "votes": 2,
-      "interest": 99,
-      "language": [
-        "eng"
-      ],
-      "subjects": [
-        "nyt:hardcover-fiction=2024-09-22",
-        "New York Times bestseller"
-      ],
-      "ebookAccess": "no_ebook",
-      "editionCount": 8
-    },
-    {
       "id": "book:/works/OL29226517W",
       "title": "Fourth Wing",
       "author": "Rebecca Yarros",
@@ -2593,13 +2593,13 @@
       "image": "https://covers.openlibrary.org/b/id/14567864-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL34774028W",
-      "score": 3.9577465,
-      "votes": 71,
-      "interest": 3114,
+      "score": 3.9166667,
+      "votes": 72,
+      "interest": 3128,
       "language": [
-        "fre",
-        "spa",
         "eng",
+        "spa",
+        "fre",
         "por"
       ],
       "subjects": [
@@ -3415,16 +3415,16 @@
       "image": "https://covers.openlibrary.org/b/id/15105883-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL27729743W",
-      "score": 3.75,
-      "votes": 32,
-      "interest": 2555,
+      "score": 3.7428572,
+      "votes": 35,
+      "interest": 2664,
       "language": [
-        "eng",
-        "ger",
         "spa",
-        "por",
+        "ger",
+        "eng",
+        "pol",
         "dut",
-        "pol"
+        "por"
       ],
       "subjects": [
         "nyt:trade-fiction-paperback=2023-05-14",
@@ -4454,6 +4454,30 @@
       "editionCount": 19
     },
     {
+      "id": "book:/works/OL25555522W",
+      "title": "Hooked",
+      "author": "Emily McIntire",
+      "year": 2021,
+      "image": "https://covers.openlibrary.org/b/id/15774156-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL25555522W",
+      "score": 4.4,
+      "votes": 20,
+      "interest": 697,
+      "language": [
+        "eng"
+      ],
+      "subjects": [
+        "Fiction, romance, general",
+        "Fiction, general",
+        "Fiction",
+        "Violence",
+        "Dark Contemporary Romance"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 8
+    },
+    {
       "id": "book:/works/OL26864096W",
       "title": "Ikigai",
       "author": "Chiemi Souen · Flor Kaneshiro",
@@ -4504,30 +4528,6 @@
       ],
       "ebookAccess": "no_ebook",
       "editionCount": 6
-    },
-    {
-      "id": "book:/works/OL25555522W",
-      "title": "Hooked",
-      "author": "Emily McIntire",
-      "year": 2021,
-      "image": "https://covers.openlibrary.org/b/id/14420484-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL25555522W",
-      "score": 4.6,
-      "votes": 15,
-      "interest": 666,
-      "language": [
-        "eng"
-      ],
-      "subjects": [
-        "Fiction, romance, general",
-        "Fiction, general",
-        "Fiction",
-        "Violence",
-        "Dark Contemporary Romance"
-      ],
-      "ebookAccess": "no_ebook",
-      "editionCount": 7
     },
     {
       "id": "book:/works/OL25957469W",
@@ -4764,46 +4764,6 @@
       ],
       "ebookAccess": "no_ebook",
       "editionCount": 1
-    },
-    {
-      "id": "book:/works/OL20965973W",
-      "title": "The Midnight Library",
-      "author": "Matt Haig",
-      "year": 2020,
-      "image": "https://covers.openlibrary.org/b/id/10313767-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL20965973W",
-      "score": 4.0416665,
-      "votes": 96,
-      "interest": 2510,
-      "language": [
-        "rum",
-        "tur",
-        "fre",
-        "ger",
-        "swe",
-        "gre",
-        "eng",
-        "por"
-      ],
-      "subjects": [
-        "Fiction",
-        "Fantasy",
-        "Contemporary",
-        "Magical Realism",
-        "Science Fiction",
-        "Mental Health",
-        "Adult",
-        "Novels",
-        "nyt:combined-print-and-e-book-fiction=2020-10-18",
-        "New York Times bestseller",
-        "New York Times reviewed",
-        "Fiction, science fiction, general",
-        "Fiction, fantasy, general",
-        "Future life"
-      ],
-      "ebookAccess": "no_ebook",
-      "editionCount": 27
     },
     {
       "id": "book:/works/OL21084352W",
@@ -5057,6 +5017,43 @@
       "editionCount": 13
     },
     {
+      "id": "book:/works/OL20639427W",
+      "title": "One of us is next",
+      "author": "Karen M. McManus · Yaʻel Akhmon",
+      "year": 2020,
+      "image": "https://covers.openlibrary.org/b/id/9255512-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL20639427W",
+      "score": 4.185185,
+      "votes": 27,
+      "interest": 716,
+      "language": [
+        "spa",
+        "fre",
+        "eng",
+        "pol",
+        "heb"
+      ],
+      "subjects": [
+        "Young adult fiction, mysteries & detective stories",
+        "Young adult fiction, school & education, general",
+        "Young adult fiction, thrillers & suspense",
+        "Young adult fiction, social themes, friendship",
+        "Children's fiction",
+        "nyt:young-adult-hardcover=2020-01-26",
+        "New York Times bestseller",
+        "Young adult fiction, thrillers & suspense, general",
+        "High school students",
+        "Fiction",
+        "High schools",
+        "Large type books",
+        "Mystery and detective stories",
+        "Truth or dare (Game)"
+      ],
+      "ebookAccess": "printdisabled",
+      "editionCount": 14
+    },
+    {
       "id": "book:/works/OL20734329W",
       "title": "Beach Read",
       "author": "Emily Henry",
@@ -5089,43 +5086,6 @@
       ],
       "ebookAccess": "printdisabled",
       "editionCount": 12
-    },
-    {
-      "id": "book:/works/OL20639427W",
-      "title": "One of us is next",
-      "author": "Karen M. McManus · Yaʻel Akhmon",
-      "year": 2020,
-      "image": "https://covers.openlibrary.org/b/id/9255512-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL20639427W",
-      "score": 4.185185,
-      "votes": 27,
-      "interest": 715,
-      "language": [
-        "pol",
-        "heb",
-        "fre",
-        "spa",
-        "eng"
-      ],
-      "subjects": [
-        "Young adult fiction, mysteries & detective stories",
-        "Young adult fiction, school & education, general",
-        "Young adult fiction, thrillers & suspense",
-        "Young adult fiction, social themes, friendship",
-        "Children's fiction",
-        "nyt:young-adult-hardcover=2020-01-26",
-        "New York Times bestseller",
-        "Young adult fiction, thrillers & suspense, general",
-        "High school students",
-        "Fiction",
-        "High schools",
-        "Large type books",
-        "Mystery and detective stories",
-        "Truth or dare (Game)"
-      ],
-      "ebookAccess": "printdisabled",
-      "editionCount": 14
     },
     {
       "id": "book:/works/OL27965945W",
@@ -5268,16 +5228,16 @@
       "url": "https://openlibrary.org/works/OL20878311W",
       "score": 3.6666667,
       "votes": 21,
-      "interest": 461,
+      "interest": 462,
       "language": [
-        "pol",
+        "spa",
         "cat",
-        "ger",
-        "ita",
         "gre",
-        "heb",
         "fre",
-        "dut"
+        "ger",
+        "eng",
+        "ita",
+        "pol"
       ],
       "subjects": [
         "Series:Thursday-Murder-Club",
@@ -5522,13 +5482,14 @@
       "image": "https://covers.openlibrary.org/b/id/10239163-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL20759125W",
-      "score": 3.9655173,
-      "votes": 29,
-      "interest": 362,
+      "score": 3.8823528,
+      "votes": 34,
+      "interest": 375,
       "language": [
-        "spa",
         "ger",
-        "eng"
+        "eng",
+        "spa",
+        "fre"
       ],
       "subjects": [
         "English literature",
@@ -5624,6 +5585,46 @@
       ],
       "ebookAccess": "no_ebook",
       "editionCount": 23
+    },
+    {
+      "id": "book:/works/OL20965973W",
+      "title": "The Midnight Library",
+      "author": "Matt Haig",
+      "year": 2019,
+      "image": "https://covers.openlibrary.org/b/id/10313767-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL20965973W",
+      "score": 4.051282,
+      "votes": 117,
+      "interest": 2922,
+      "language": [
+        "spa",
+        "rum",
+        "swe",
+        "gre",
+        "fre",
+        "ger",
+        "eng",
+        "tur"
+      ],
+      "subjects": [
+        "Fiction",
+        "Fantasy",
+        "Contemporary",
+        "Magical Realism",
+        "Science Fiction",
+        "Mental Health",
+        "Adult",
+        "Novels",
+        "nyt:combined-print-and-e-book-fiction=2020-10-18",
+        "New York Times bestseller",
+        "New York Times reviewed",
+        "Fiction, science fiction, general",
+        "Fiction, fantasy, general",
+        "Future life"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 30
     },
     {
       "id": "book:/works/OL20465177W",
@@ -6026,10 +6027,10 @@
       "url": "https://openlibrary.org/works/OL20783698W",
       "score": 4.2352943,
       "votes": 34,
-      "interest": 556,
+      "interest": 560,
       "language": [
-        "fre",
-        "eng"
+        "eng",
+        "fre"
       ],
       "subjects": [
         "Fiction, coming of age",
@@ -6759,9 +6760,10 @@
       "url": "https://openlibrary.org/works/OL18199566W",
       "score": 4.25641,
       "votes": 39,
-      "interest": 805,
+      "interest": 810,
       "language": [
-        "eng"
+        "eng",
+        "fre"
       ],
       "subjects": [
         "Children's fiction",
@@ -6780,7 +6782,7 @@
         "Fiction"
       ],
       "ebookAccess": "printdisabled",
-      "editionCount": 11
+      "editionCount": 12
     },
     {
       "id": "book:/works/OL34430080W",
@@ -7105,9 +7107,9 @@
       "votes": 15,
       "interest": 376,
       "language": [
-        "fre",
+        "eng",
         "spa",
-        "eng"
+        "fre"
       ],
       "subjects": [
         "Assassins",
@@ -7459,14 +7461,14 @@
       "url": "https://openlibrary.org/works/OL17610986W",
       "score": 4.365517,
       "votes": 145,
-      "interest": 2357,
+      "interest": 2373,
       "language": [
-        "eng",
-        "ger",
         "spa",
-        "dut",
         "fre",
-        "pol"
+        "ger",
+        "eng",
+        "pol",
+        "dut"
       ],
       "subjects": [
         "Juvenile fiction",
@@ -7485,7 +7487,7 @@
         "Fiction"
       ],
       "ebookAccess": "printdisabled",
-      "editionCount": 34
+      "editionCount": 35
     },
     {
       "id": "book:/works/OL17356883W",
@@ -11412,6 +11414,41 @@
       "editionCount": 49
     },
     {
+      "id": "book:/works/OL167167W",
+      "title": "Virgin",
+      "author": "James Patterson",
+      "year": 1980,
+      "image": "https://covers.openlibrary.org/b/id/6954235-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL167167W",
+      "score": 3.6666667,
+      "votes": 6,
+      "interest": 240,
+      "language": [
+        "eng",
+        "tur",
+        "fre"
+      ],
+      "subjects": [
+        "Fiction",
+        "Women private investigators",
+        "Catholics",
+        "Teenage pregnancy",
+        "Prophecies",
+        "Ex-nuns",
+        "Good and evil",
+        "Pregnant women",
+        "Suspense",
+        "Fiction, christian, suspense",
+        "Boston (mass.), fiction",
+        "Catholic church, clergy, fiction",
+        "Fiction, mystery & detective, women sleuths",
+        "Private investigators, fiction"
+      ],
+      "ebookAccess": "borrowable",
+      "editionCount": 45
+    },
+    {
       "id": "book:/works/OL46917W",
       "title": "Sphere",
       "author": "Michael Crichton",
@@ -11450,41 +11487,6 @@
       ],
       "ebookAccess": "borrowable",
       "editionCount": 70
-    },
-    {
-      "id": "book:/works/OL167167W",
-      "title": "Virgin",
-      "author": "James Patterson",
-      "year": 1980,
-      "image": "https://covers.openlibrary.org/b/id/6954235-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL167167W",
-      "score": 3.6666667,
-      "votes": 6,
-      "interest": 224,
-      "language": [
-        "tur",
-        "fre",
-        "eng"
-      ],
-      "subjects": [
-        "Fiction",
-        "Women private investigators",
-        "Catholics",
-        "Teenage pregnancy",
-        "Prophecies",
-        "Ex-nuns",
-        "Good and evil",
-        "Pregnant women",
-        "Suspense",
-        "Fiction, christian, suspense",
-        "Boston (mass.), fiction",
-        "Catholic church, clergy, fiction",
-        "Fiction, mystery & detective, women sleuths",
-        "Private investigators, fiction"
-      ],
-      "ebookAccess": "borrowable",
-      "editionCount": 45
     },
     {
       "id": "book:/works/OL27466W",
@@ -11732,27 +11734,6 @@
       "editionCount": 19
     },
     {
-      "id": "book:/works/OL11277303W",
-      "title": "Obsession",
-      "author": "Charlotte Lamb",
-      "year": 1980,
-      "image": "https://covers.openlibrary.org/b/id/6773410-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL11277303W",
-      "score": 3.8181818,
-      "votes": 22,
-      "interest": 148,
-      "language": [
-        "eng"
-      ],
-      "subjects": [
-        "Fiction in English",
-        "Fiction"
-      ],
-      "ebookAccess": "borrowable",
-      "editionCount": 3
-    },
-    {
       "id": "book:/works/OL112983W",
       "title": "A month in the country",
       "author": "James Lloyd Carr",
@@ -11762,7 +11743,7 @@
       "url": "https://openlibrary.org/works/OL112983W",
       "score": 4.5384617,
       "votes": 13,
-      "interest": 148,
+      "interest": 150,
       "language": [
         "eng"
       ],
@@ -11784,6 +11765,27 @@
       ],
       "ebookAccess": "borrowable",
       "editionCount": 26
+    },
+    {
+      "id": "book:/works/OL11277303W",
+      "title": "Obsession",
+      "author": "Charlotte Lamb",
+      "year": 1980,
+      "image": "https://covers.openlibrary.org/b/id/6773410-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL11277303W",
+      "score": 3.8181818,
+      "votes": 22,
+      "interest": 148,
+      "language": [
+        "eng"
+      ],
+      "subjects": [
+        "Fiction in English",
+        "Fiction"
+      ],
+      "ebookAccess": "borrowable",
+      "editionCount": 3
     },
     {
       "id": "book:/works/OL4084691W",
@@ -12321,16 +12323,16 @@
       "url": "https://openlibrary.org/works/OL472594W",
       "score": 4.090909,
       "votes": 11,
-      "interest": 229,
+      "interest": 232,
       "language": [
-        "dut",
         "chi",
-        "vie",
-        "ita",
+        "spa",
+        "fre",
         "ger",
-        "por",
         "und",
-        "spa"
+        "eng",
+        "ita",
+        "dut"
       ],
       "subjects": [
         "Fiction",
@@ -12490,6 +12492,32 @@
       "editionCount": 9
     },
     {
+      "id": "book:/works/OL1960472W",
+      "title": "The Science Fiction Hall of Fame -- Volume One",
+      "author": "Robert Silverberg · Robert A. Heinlein",
+      "year": 1970,
+      "image": "https://covers.openlibrary.org/b/id/6941459-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL1960472W",
+      "score": 4,
+      "votes": 7,
+      "interest": 159,
+      "language": [
+        "eng"
+      ],
+      "subjects": [
+        "Science fiction",
+        "American Science fiction",
+        "English Science fiction",
+        "Science fiction, american",
+        "Science fiction, english",
+        "Fiction, science fiction, collections & anthologies",
+        "Long Now Manual for Civilization"
+      ],
+      "ebookAccess": "borrowable",
+      "editionCount": 31
+    },
+    {
       "id": "book:/works/OL67368W",
       "title": "Desperate Characters",
       "author": "Paula Fox",
@@ -12517,32 +12545,6 @@
       ],
       "ebookAccess": "printdisabled",
       "editionCount": 15
-    },
-    {
-      "id": "book:/works/OL1960472W",
-      "title": "The Science Fiction Hall of Fame -- Volume One",
-      "author": "Robert Silverberg · Robert A. Heinlein",
-      "year": 1970,
-      "image": "https://covers.openlibrary.org/b/id/6941459-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL1960472W",
-      "score": 4.5,
-      "votes": 6,
-      "interest": 156,
-      "language": [
-        "eng"
-      ],
-      "subjects": [
-        "Science fiction",
-        "American Science fiction",
-        "English Science fiction",
-        "Science fiction, american",
-        "Science fiction, english",
-        "Fiction, science fiction, collections & anthologies",
-        "Long Now Manual for Civilization"
-      ],
-      "ebookAccess": "borrowable",
-      "editionCount": 31
     },
     {
       "id": "book:/works/OL3771180W",
