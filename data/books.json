@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T03:23:27.428Z",
+  "updatedAt": "2026-12-24T03:27:07.805Z",
   "source": "Open Library / Project Gutenberg",
   "yearCount": 15,
   "count": 405,
@@ -2772,7 +2772,7 @@
       "url": "https://openlibrary.org/works/OL28803485W",
       "score": 4.090909,
       "votes": 22,
-      "interest": 758,
+      "interest": 761,
       "language": [
         "dut",
         "eng"
@@ -2783,7 +2783,7 @@
         "Love & Romance"
       ],
       "ebookAccess": "no_ebook",
-      "editionCount": 8
+      "editionCount": 9
     },
     {
       "id": "book:/works/OL34955908W",
@@ -4108,14 +4108,14 @@
       "image": "https://covers.openlibrary.org/b/id/10601402-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL24178205W",
-      "score": 4.128788,
-      "votes": 264,
-      "interest": 9707,
+      "score": 4.111111,
+      "votes": 270,
+      "interest": 9756,
       "language": [
-        "dut",
-        "por",
         "ita",
         "spa",
+        "dut",
+        "por",
         "eng"
       ],
       "subjects": [
@@ -4390,14 +4390,14 @@
       "image": "https://covers.openlibrary.org/b/id/10716589-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL24236112W",
-      "score": 4.487805,
-      "votes": 41,
-      "interest": 1364,
+      "score": 4.340909,
+      "votes": 44,
+      "interest": 1395,
       "language": [
-        "ger",
-        "eng",
+        "spa",
         "ita",
-        "spa"
+        "ger",
+        "eng"
       ],
       "subjects": [
         "Children's fiction",
@@ -4405,12 +4405,12 @@
         "a good girl's guide to murder",
         "as good as dead",
         "Pip Fitz-Amobi",
+        "thriller",
+        "humor",
         "Stalking in fiction",
+        "violence",
         "swears",
-        "drugs and alcohol",
-        "Violence",
-        "Thriller",
-        "Humor"
+        "drugs and alcohol"
       ],
       "ebookAccess": "no_ebook",
       "editionCount": 19
@@ -4937,9 +4937,9 @@
       "image": "https://covers.openlibrary.org/b/id/9946539-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL20781257W",
-      "score": 4.15625,
-      "votes": 32,
-      "interest": 876,
+      "score": 4.181818,
+      "votes": 33,
+      "interest": 930,
       "language": [
         "eng"
       ],
@@ -5028,11 +5028,11 @@
       "votes": 27,
       "interest": 716,
       "language": [
-        "spa",
         "fre",
-        "eng",
         "pol",
-        "heb"
+        "eng",
+        "heb",
+        "spa"
       ],
       "subjects": [
         "Young adult fiction, mysteries & detective stories",
@@ -5045,10 +5045,7 @@
         "Young adult fiction, thrillers & suspense, general",
         "High school students",
         "Fiction",
-        "High schools",
-        "Large type books",
-        "Mystery and detective stories",
-        "Truth or dare (Game)"
+        "High schools"
       ],
       "ebookAccess": "printdisabled",
       "editionCount": 14
@@ -5271,9 +5268,9 @@
       "interest": 460,
       "language": [
         "pol",
+        "tur",
         "por",
-        "eng",
-        "tur"
+        "eng"
       ],
       "subjects": [
         "Serie:The_Trials_of_Apollo",
@@ -5286,7 +5283,7 @@
     },
     {
       "id": "book:/works/OL20742637W",
-      "title": "The Guest List",
+      "title": "Guest List",
       "author": "Lucy Foley · Victoria Horrillo Ledesma",
       "year": 2020,
       "image": "https://covers.openlibrary.org/b/id/10096112-M.jpg",
@@ -5294,7 +5291,7 @@
       "url": "https://openlibrary.org/works/OL20742637W",
       "score": 4.642857,
       "votes": 14,
-      "interest": 418,
+      "interest": 425,
       "language": [
         "por",
         "eng"
@@ -5326,9 +5323,9 @@
       "image": "https://covers.openlibrary.org/b/id/10533096-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL20768985W",
-      "score": 3.5,
-      "votes": 6,
-      "interest": 410,
+      "score": 3.5714285,
+      "votes": 7,
+      "interest": 414,
       "language": [
         "eng",
         "ger"
@@ -5484,12 +5481,12 @@
       "url": "https://openlibrary.org/works/OL20759125W",
       "score": 3.8823528,
       "votes": 34,
-      "interest": 375,
+      "interest": 376,
       "language": [
-        "ger",
-        "eng",
         "spa",
-        "fre"
+        "ger",
+        "fre",
+        "eng"
       ],
       "subjects": [
         "English literature",
@@ -6976,13 +6973,13 @@
       "votes": 15,
       "interest": 525,
       "language": [
-        "pol",
-        "cat",
         "por",
-        "heb",
         "tur",
-        "spa",
-        "eng"
+        "cat",
+        "pol",
+        "eng",
+        "heb",
+        "spa"
       ],
       "subjects": [
         "Serie:The_Trials_of_Apollo",
@@ -9096,12 +9093,12 @@
       "image": "https://covers.openlibrary.org/b/id/6582736-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL15370343W",
-      "score": 4.09375,
-      "votes": 32,
-      "interest": 383,
+      "score": 4.090909,
+      "votes": 33,
+      "interest": 389,
       "language": [
-        "eng",
-        "vie"
+        "vie",
+        "eng"
       ],
       "subjects": [
         "New York Times bestseller",
@@ -9239,16 +9236,16 @@
       "image": "https://covers.openlibrary.org/b/id/8888850-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL20234863W",
-      "score": 4.205405,
-      "votes": 185,
-      "interest": 7425,
+      "score": 4.188172,
+      "votes": 186,
+      "interest": 7525,
       "language": [
-        "por",
         "fre",
-        "eng",
         "spa",
+        "tur",
         "ger",
-        "tur"
+        "por",
+        "eng"
       ],
       "subjects": [
         "Children's fiction",
@@ -9317,18 +9314,18 @@
       "image": "https://covers.openlibrary.org/b/id/12059372-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL82560W",
-      "score": 4.2727275,
-      "votes": 385,
-      "interest": 5146,
+      "score": 4.271318,
+      "votes": 387,
+      "interest": 5157,
       "language": [
-        "hun",
-        "ara",
-        "alb",
-        "ben",
         "spa",
-        "por",
-        "arm",
-        "kor"
+        "vie",
+        "tur",
+        "urd",
+        "heb",
+        "eng",
+        "jpn",
+        "ben"
       ],
       "subjects": [
         "foster homes",
@@ -9347,7 +9344,7 @@
         "Fiction"
       ],
       "ebookAccess": "borrowable",
-      "editionCount": 244
+      "editionCount": 250
     },
     {
       "id": "book:/works/OL5819962W",
@@ -10732,12 +10729,12 @@
       "votes": 24,
       "interest": 322,
       "language": [
-        "pol",
-        "eng",
-        "tur",
-        "fre",
         "spa",
-        "chi"
+        "pol",
+        "chi",
+        "eng",
+        "fre",
+        "tur"
       ],
       "subjects": [
         "Fairy tales",
@@ -11987,10 +11984,10 @@
       "votes": 41,
       "interest": 957,
       "language": [
-        "fre",
         "spa",
-        "eng",
-        "dan"
+        "dan",
+        "fre",
+        "eng"
       ],
       "subjects": [
         "Children's Middle Grade Books",
@@ -11999,14 +11996,14 @@
         "menarche",
         "Christians",
         "Jews",
+        "prayer",
         "sanitary napkins",
         "menstruation",
         "Seven Minutes in Heaven",
         "Religions",
         "Fiction",
         "Adolescent girls",
-        "Teenage girls",
-        "Children's fiction"
+        "Teenage girls"
       ],
       "ebookAccess": "printdisabled",
       "editionCount": 66
