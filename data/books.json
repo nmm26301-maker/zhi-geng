@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T03:27:07.805Z",
+  "updatedAt": "2026-12-25T03:13:28.793Z",
   "source": "Open Library / Project Gutenberg",
   "yearCount": 15,
   "count": 405,
@@ -3286,14 +3286,15 @@
       "image": "https://covers.openlibrary.org/b/id/12749873-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL27733867W",
-      "score": 4.0165095,
-      "votes": 424,
-      "interest": 19707,
+      "score": 4.023202,
+      "votes": 431,
+      "interest": 19802,
       "language": [
-        "spa",
-        "por",
+        "ger",
+        "eng",
         "fre",
-        "eng"
+        "spa",
+        "por"
       ],
       "subjects": [
         "Contemporary",
@@ -4038,13 +4039,13 @@
       "image": "https://covers.openlibrary.org/b/id/12940491-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL24390422W",
-      "score": 3.8068535,
-      "votes": 321,
-      "interest": 15678,
+      "score": 3.8055556,
+      "votes": 324,
+      "interest": 15840,
       "language": [
-        "fre",
+        "eng",
         "spa",
-        "eng"
+        "fre"
       ],
       "subjects": [
         "Fiction, romance, multicultural & interracial",
@@ -4063,7 +4064,7 @@
         "Serie:Twisted"
       ],
       "ebookAccess": "no_ebook",
-      "editionCount": 19
+      "editionCount": 20
     },
     {
       "id": "book:/works/OL27310398W",
@@ -4073,13 +4074,13 @@
       "image": "https://covers.openlibrary.org/b/id/12992962-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL27310398W",
-      "score": 3.5609064,
-      "votes": 353,
-      "interest": 13392,
+      "score": 3.567039,
+      "votes": 358,
+      "interest": 13547,
       "language": [
-        "ger",
+        "eng",
         "spa",
-        "eng"
+        "ger"
       ],
       "subjects": [
         "Dark Romance",
@@ -4213,9 +4214,9 @@
       "image": "https://covers.openlibrary.org/b/id/11182600-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL24542623W",
-      "score": 3.8,
-      "votes": 80,
-      "interest": 3731,
+      "score": 3.8433735,
+      "votes": 83,
+      "interest": 3811,
       "language": [
         "eng"
       ],
@@ -4315,18 +4316,18 @@
       "image": "https://covers.openlibrary.org/b/id/11200092-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL21745884W",
-      "score": 4.540284,
-      "votes": 211,
-      "interest": 1655,
+      "score": 4.546729,
+      "votes": 214,
+      "interest": 1677,
       "language": [
-        "spa",
-        "fre",
-        "fin",
-        "eng",
-        "ger",
         "dut",
-        "por",
-        "kor"
+        "ger",
+        "eng",
+        "kor",
+        "fre",
+        "spa",
+        "tur",
+        "fin"
       ],
       "subjects": [
         "hard science-fiction",
@@ -4805,18 +4806,18 @@
       "image": "https://covers.openlibrary.org/b/id/14421833-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL20716197W",
-      "score": 4.2244897,
-      "votes": 49,
-      "interest": 1775,
+      "score": 4.2,
+      "votes": 50,
+      "interest": 1845,
       "language": [
         "dut",
-        "por",
-        "ger",
-        "cat",
         "rum",
+        "ger",
         "eng",
         "spa",
-        "heb"
+        "cat",
+        "heb",
+        "tur"
       ],
       "subjects": [
         "Snow",
@@ -5557,12 +5558,12 @@
       "url": "https://openlibrary.org/works/OL20090688W",
       "score": 4.182266,
       "votes": 203,
-      "interest": 5136,
+      "interest": 5140,
       "language": [
-        "ger",
-        "por",
+        "eng",
         "spa",
-        "eng"
+        "por",
+        "ger"
       ],
       "subjects": [
         "Fiction, gay",
@@ -5633,12 +5634,12 @@
       "url": "https://openlibrary.org/works/OL20465177W",
       "score": 4.037975,
       "votes": 79,
-      "interest": 1675,
+      "interest": 1682,
       "language": [
-        "pol",
-        "chi",
+        "eng",
         "spa",
-        "eng"
+        "chi",
+        "pol"
       ],
       "subjects": [
         "Wrecking Ball (Diary of a Wimpy Kid Book 14)",
@@ -6425,16 +6426,18 @@
       "image": "https://covers.openlibrary.org/b/id/9407338-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL19096402W",
-      "score": 4.059091,
-      "votes": 220,
-      "interest": 6180,
+      "score": 4.030303,
+      "votes": 231,
+      "interest": 6401,
       "language": [
-        "tur",
-        "cat",
+        "rum",
         "ger",
+        "eng",
+        "spa",
+        "cat",
         "est",
-        "por",
-        "eng"
+        "tur",
+        "por"
       ],
       "subjects": [
         "Fiction, psychological",
@@ -6463,12 +6466,12 @@
       "image": "https://covers.openlibrary.org/b/id/8361789-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL17850410W",
-      "score": 4.0165744,
-      "votes": 181,
-      "interest": 6028,
+      "score": 3.9891891,
+      "votes": 185,
+      "interest": 6110,
       "language": [
-        "dut",
         "eng",
+        "dut",
         "heb"
       ],
       "subjects": [
@@ -6500,16 +6503,16 @@
       "url": "https://openlibrary.org/works/OL20068530W",
       "score": 3.8978102,
       "votes": 137,
-      "interest": 5728,
+      "interest": 5747,
       "language": [
-        "pol",
-        "eng",
+        "fre",
         "ger",
-        "por",
+        "eng",
+        "spa",
         "heb",
         "tur",
-        "fre",
-        "spa"
+        "por",
+        "chi"
       ],
       "subjects": [
         "Fiction, romance, contemporary, suspense",
@@ -6573,18 +6576,18 @@
       "image": "https://covers.openlibrary.org/b/id/8362947-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL18766691W",
-      "score": 4.2818184,
-      "votes": 110,
-      "interest": 2874,
+      "score": 4.276786,
+      "votes": 112,
+      "interest": 2878,
       "language": [
-        "chi",
-        "cat",
+        "dut",
+        "fre",
+        "eng",
         "ger",
         "vie",
-        "gre",
-        "tur",
-        "fre",
-        "dut"
+        "spa",
+        "cat",
+        "gre"
       ],
       "subjects": [
         "Solitude",
@@ -6613,17 +6616,18 @@
       "image": "https://covers.openlibrary.org/b/id/8794265-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL20150260W",
-      "score": 4.0229883,
-      "votes": 87,
-      "interest": 2023,
+      "score": 4.0113635,
+      "votes": 88,
+      "interest": 2038,
       "language": [
-        "pol",
         "ger",
+        "eng",
+        "fre",
         "ita",
         "spa",
-        "baq",
+        "cat",
         "heb",
-        "eng"
+        "pol"
       ],
       "subjects": [
         "romance",
@@ -6652,14 +6656,15 @@
       "image": "https://covers.openlibrary.org/b/id/10317914-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL19747970W",
-      "score": 3.8139534,
-      "votes": 43,
-      "interest": 1520,
+      "score": 3.840909,
+      "votes": 44,
+      "interest": 1540,
       "language": [
+        "ger",
+        "eng",
         "por",
         "pol",
-        "ger",
-        "eng"
+        "ita"
       ],
       "subjects": [
         "Fiction",
@@ -7456,16 +7461,17 @@
       "image": "https://covers.openlibrary.org/b/id/7894142-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL17610986W",
-      "score": 4.365517,
-      "votes": 145,
-      "interest": 2373,
+      "score": 4.342466,
+      "votes": 146,
+      "interest": 2377,
       "language": [
-        "spa",
-        "fre",
+        "dut",
         "ger",
         "eng",
-        "pol",
-        "dut"
+        "fre",
+        "spa",
+        "tur",
+        "pol"
       ],
       "subjects": [
         "Juvenile fiction",
@@ -7494,18 +7500,18 @@
       "image": "https://covers.openlibrary.org/b/id/7434883-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL17356883W",
-      "score": 4.1460676,
-      "votes": 89,
-      "interest": 2086,
+      "score": 4.1041665,
+      "votes": 96,
+      "interest": 2199,
       "language": [
-        "pol",
         "fre",
-        "por",
         "eng",
+        "ger",
         "spa",
-        "chi",
         "tur",
-        "ger"
+        "por",
+        "chi",
+        "pol"
       ],
       "subjects": [
         "Love & Romance",
@@ -7536,13 +7542,14 @@
       "url": "https://openlibrary.org/works/OL17864836W",
       "score": 3.86,
       "votes": 50,
-      "interest": 1748,
+      "interest": 1800,
       "language": [
         "dut",
-        "tur",
-        "ita",
+        "eng",
         "spa",
-        "eng"
+        "tur",
+        "pol",
+        "ita"
       ],
       "subjects": [
         "Romance literature",
@@ -8235,23 +8242,23 @@
     {
       "id": "book:/works/OL16444438W",
       "title": "The Fault in Our Stars",
-      "author": "John Green · Laia Font Mateu",
+      "author": "John Green",
       "year": 2010,
       "image": "https://covers.openlibrary.org/b/id/7418786-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL16444438W",
       "score": 4.1814346,
       "votes": 237,
-      "interest": 4775,
+      "interest": 4783,
       "language": [
-        "pol",
-        "chi",
-        "spa",
-        "cat",
+        "dut",
+        "rus",
+        "may",
+        "fre",
+        "eng",
         "ger",
-        "por",
-        "vie",
-        "rus"
+        "kor",
+        "vie"
       ],
       "subjects": [
         "Cancer—Fiction",
@@ -8280,18 +8287,18 @@
       "image": "https://covers.openlibrary.org/b/id/12848687-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL15401200W",
-      "score": 4.4010696,
-      "votes": 187,
-      "interest": 2627,
+      "score": 4.4042554,
+      "votes": 188,
+      "interest": 2637,
       "language": [
-        "pol",
-        "chi",
-        "cat",
-        "ger",
-        "por",
-        "vie",
+        "dut",
         "rus",
-        "heb"
+        "fre",
+        "ger",
+        "eng",
+        "vie",
+        "spa",
+        "cat"
       ],
       "subjects": [
         "Serie:The_Heroes_of_Olympus",
@@ -8320,18 +8327,18 @@
       "image": "https://covers.openlibrary.org/b/id/13274634-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL15719630W",
-      "score": 3.9910314,
-      "votes": 223,
-      "interest": 2255,
+      "score": 3.9956522,
+      "votes": 230,
+      "interest": 2292,
       "language": [
-        "eng",
-        "spa",
-        "por",
         "dut",
+        "fre",
+        "eng",
         "swe",
-        "tur",
+        "spa",
         "heb",
-        "fre"
+        "tur",
+        "por"
       ],
       "subjects": [
         "New York Times bestseller",
@@ -8402,16 +8409,16 @@
       "url": "https://openlibrary.org/works/OL16224122W",
       "score": 4.472973,
       "votes": 148,
-      "interest": 1748,
+      "interest": 1754,
       "language": [
-        "pol",
         "wel",
-        "eng",
-        "cat",
         "ger",
-        "por",
-        "jpn",
-        "ita"
+        "eng",
+        "ita",
+        "spa",
+        "cat",
+        "heb",
+        "jpn"
       ],
       "subjects": [
         "New York Times bestseller",
@@ -9238,14 +9245,14 @@
       "url": "https://openlibrary.org/works/OL20234863W",
       "score": 4.188172,
       "votes": 186,
-      "interest": 7525,
+      "interest": 7529,
       "language": [
         "fre",
+        "eng",
+        "ger",
         "spa",
         "tur",
-        "ger",
-        "por",
-        "eng"
+        "por"
       ],
       "subjects": [
         "Children's fiction",
@@ -9276,16 +9283,16 @@
       "url": "https://openlibrary.org/works/OL16336633W",
       "score": 3.915452,
       "votes": 343,
-      "interest": 7200,
+      "interest": 7209,
       "language": [
-        "pol",
-        "chi",
-        "hin",
-        "cat",
+        "dut",
+        "rus",
+        "fre",
+        "eng",
         "ger",
-        "por",
-        "jpn",
-        "vie"
+        "srp",
+        "vie",
+        "hin"
       ],
       "subjects": [
         "Man-woman relationships, fiction",
@@ -9318,14 +9325,14 @@
       "votes": 387,
       "interest": 5157,
       "language": [
-        "spa",
-        "vie",
-        "tur",
-        "urd",
-        "heb",
+        "nor",
+        "hun",
+        "dut",
         "eng",
-        "jpn",
-        "ben"
+        "swe",
+        "lit",
+        "vie",
+        "ara"
       ],
       "subjects": [
         "foster homes",
@@ -9503,16 +9510,16 @@
       "url": "https://openlibrary.org/works/OL5819895W",
       "score": 3.789256,
       "votes": 242,
-      "interest": 1659,
+      "interest": 1661,
       "language": [
-        "pol",
-        "chi",
+        "baq",
         "ger",
-        "por",
-        "ita",
+        "eng",
         "fre",
         "spa",
-        "eng"
+        "por",
+        "chi",
+        "pol"
       ],
       "subjects": [
         "Fantasy",
@@ -9543,13 +9550,14 @@
       "url": "https://openlibrary.org/works/OL17715454W",
       "score": 3.7910447,
       "votes": 67,
-      "interest": 1446,
+      "interest": 1455,
       "language": [
-        "pol",
-        "ger",
-        "fre",
         "dut",
-        "eng"
+        "ger",
+        "eng",
+        "fre",
+        "fin",
+        "pol"
       ],
       "subjects": [
         "Serie:Caraval",
@@ -9568,7 +9576,7 @@
         "American Fantasy fiction"
       ],
       "ebookAccess": "printdisabled",
-      "editionCount": 27
+      "editionCount": 28
     },
     {
       "id": "book:/works/OL468658W",
@@ -10230,18 +10238,18 @@
       "image": "https://covers.openlibrary.org/b/id/12882940-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL46881W",
-      "score": 4.1813955,
-      "votes": 215,
-      "interest": 1859,
+      "score": 4.18894,
+      "votes": 217,
+      "interest": 1873,
       "language": [
-        "heb",
-        "jpn",
+        "dut",
+        "rus",
         "fre",
-        "spa",
-        "ita",
+        "eng",
         "ger",
-        "chi",
-        "eng"
+        "spa",
+        "gre",
+        "heb"
       ],
       "subjects": [
         "dichogamy",
@@ -11023,16 +11031,16 @@
       "url": "https://openlibrary.org/works/OL45885W",
       "score": 4.144737,
       "votes": 152,
-      "interest": 1720,
+      "interest": 1722,
       "language": [
-        "pol",
-        "wel",
+        "dut",
+        "sco",
+        "fre",
+        "eng",
+        "kor",
         "swe",
-        "chi",
         "ger",
-        "ukr",
-        "urd",
-        "por"
+        "chi"
       ],
       "subjects": [
         "Open Library Staff Picks",
@@ -11906,16 +11914,16 @@
       "url": "https://openlibrary.org/works/OL45804W",
       "score": 3.951613,
       "votes": 124,
-      "interest": 1566,
+      "interest": 1569,
       "language": [
-        "pol",
-        "wel",
-        "chi",
+        "sco",
+        "rus",
+        "fre",
+        "eng",
         "ger",
-        "baq",
-        "jpn",
-        "ast",
-        "sco"
+        "ita",
+        "chi",
+        "ast"
       ],
       "subjects": [
         "Animals",
@@ -11984,10 +11992,10 @@
       "votes": 41,
       "interest": 957,
       "language": [
+        "eng",
         "spa",
         "dan",
-        "fre",
-        "eng"
+        "fre"
       ],
       "subjects": [
         "Children's Middle Grade Books",
