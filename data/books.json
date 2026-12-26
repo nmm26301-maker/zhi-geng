@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T03:13:28.793Z",
+  "updatedAt": "2026-12-26T03:07:49.281Z",
   "source": "Open Library / Project Gutenberg",
   "yearCount": 15,
   "count": 405,
@@ -1242,14 +1242,15 @@
       "image": "https://covers.openlibrary.org/b/id/15137810-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL42543873W",
-      "score": 3.625,
-      "votes": 8,
-      "interest": 307,
+      "score": 3.9,
+      "votes": 10,
+      "interest": 340,
       "language": [
-        "eng",
         "dut",
+        "fre",
+        "eng",
         "spa",
-        "fre"
+        "por"
       ],
       "subjects": [
         "Fantasy",
@@ -1263,7 +1264,7 @@
         "Enemies To Lovers"
       ],
       "ebookAccess": "no_ebook",
-      "editionCount": 9
+      "editionCount": 10
     },
     {
       "id": "book:/works/OL42544936W",
@@ -1507,6 +1508,34 @@
       "editionCount": 5
     },
     {
+      "id": "book:/works/OL42414694W",
+      "title": "The Correspondent",
+      "author": "Virginia Evans",
+      "year": 2025,
+      "image": "https://covers.openlibrary.org/b/id/15777025-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL42414694W",
+      "score": 4,
+      "votes": 4,
+      "interest": 88,
+      "language": [
+        "eng",
+        "spa"
+      ],
+      "subjects": [
+        "Fiction",
+        "Literary Fiction",
+        "Contemporary",
+        "Family",
+        "Books About Books",
+        "Adult",
+        "Grief",
+        "Adult fiction"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 6
+    },
+    {
       "id": "book:/works/OL42398143W",
       "title": "The Knight and the Moth",
       "author": "Rachel Gillig",
@@ -1561,34 +1590,6 @@
       ],
       "ebookAccess": "no_ebook",
       "editionCount": 4
-    },
-    {
-      "id": "book:/works/OL42414694W",
-      "title": "The Correspondent",
-      "author": "Virginia Evans",
-      "year": 2025,
-      "image": "https://covers.openlibrary.org/b/id/15254278-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL42414694W",
-      "score": 4.3333335,
-      "votes": 3,
-      "interest": 70,
-      "language": [
-        "spa",
-        "eng"
-      ],
-      "subjects": [
-        "Fiction",
-        "Literary Fiction",
-        "Contemporary",
-        "Family",
-        "Books About Books",
-        "Adult",
-        "Grief",
-        "Adult fiction"
-      ],
-      "ebookAccess": "no_ebook",
-      "editionCount": 5
     },
     {
       "id": "book:/works/OL42407794W",
@@ -1790,9 +1791,9 @@
       "image": "https://covers.openlibrary.org/b/id/15128130-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL44080815W",
-      "score": 3.8095238,
-      "votes": 63,
-      "interest": 2484,
+      "score": 3.765625,
+      "votes": 64,
+      "interest": 2503,
       "language": [
         "eng"
       ],
@@ -2558,14 +2559,14 @@
       "image": "https://covers.openlibrary.org/b/id/14407898-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL29226517W",
-      "score": 4.3083334,
-      "votes": 120,
-      "interest": 3626,
+      "score": 4.348485,
+      "votes": 132,
+      "interest": 3788,
       "language": [
-        "ger",
         "eng",
         "spa",
-        "gre"
+        "gre",
+        "ger"
       ],
       "subjects": [
         "Fantasía",
@@ -3288,7 +3289,7 @@
       "url": "https://openlibrary.org/works/OL27733867W",
       "score": 4.023202,
       "votes": 431,
-      "interest": 19802,
+      "interest": 19804,
       "language": [
         "ger",
         "eng",
@@ -3323,12 +3324,12 @@
       "image": "https://covers.openlibrary.org/b/id/14425197-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL27818823W",
-      "score": 4.1022725,
-      "votes": 176,
-      "interest": 6017,
+      "score": 4.094972,
+      "votes": 179,
+      "interest": 6074,
       "language": [
-        "spa",
-        "eng"
+        "eng",
+        "spa"
       ],
       "subjects": [
         "Romance",
@@ -4074,9 +4075,9 @@
       "image": "https://covers.openlibrary.org/b/id/12992962-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL27310398W",
-      "score": 3.567039,
-      "votes": 358,
-      "interest": 13547,
+      "score": 3.5682452,
+      "votes": 359,
+      "interest": 13565,
       "language": [
         "eng",
         "spa",
@@ -4174,18 +4175,18 @@
     },
     {
       "id": "book:/works/OL27297240W",
-      "title": "Hunting Adeline",
+      "title": "No, it is an original English-language work",
       "author": "H. D. Carlton",
       "year": 2021,
       "image": "https://covers.openlibrary.org/b/id/14614757-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL27297240W",
-      "score": 3.8686132,
-      "votes": 137,
-      "interest": 4563,
+      "score": 3.8055556,
+      "votes": 144,
+      "interest": 4633,
       "language": [
-        "spa",
-        "eng"
+        "eng",
+        "spa"
       ],
       "subjects": [
         "Fiction",
@@ -4774,15 +4775,15 @@
       "image": "https://covers.openlibrary.org/b/id/11466695-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL21084352W",
-      "score": 4.1710525,
-      "votes": 76,
-      "interest": 2227,
+      "score": 4.177215,
+      "votes": 79,
+      "interest": 2286,
       "language": [
-        "pol",
-        "ger",
-        "spa",
-        "eng",
         "rum",
+        "ger",
+        "eng",
+        "spa",
+        "pol",
         "ita"
       ],
       "subjects": [
@@ -5516,18 +5517,18 @@
       "image": "https://covers.openlibrary.org/b/id/13156188-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL20646061W",
-      "score": 4.06599,
-      "votes": 197,
-      "interest": 6909,
+      "score": 4.0544553,
+      "votes": 202,
+      "interest": 7070,
       "language": [
-        "pol",
         "dut",
-        "tur",
-        "por",
         "ger",
-        "ita",
+        "eng",
+        "ang",
         "spa",
-        "heb"
+        "heb",
+        "tur",
+        "por"
       ],
       "subjects": [
         "Cold cases (Criminal investigation)--Fiction.",
@@ -5634,7 +5635,7 @@
       "url": "https://openlibrary.org/works/OL20465177W",
       "score": 4.037975,
       "votes": 79,
-      "interest": 1682,
+      "interest": 1684,
       "language": [
         "eng",
         "spa",
@@ -6428,7 +6429,7 @@
       "url": "https://openlibrary.org/works/OL19096402W",
       "score": 4.030303,
       "votes": 231,
-      "interest": 6401,
+      "interest": 6406,
       "language": [
         "rum",
         "ger",
@@ -6468,7 +6469,7 @@
       "url": "https://openlibrary.org/works/OL17850410W",
       "score": 3.9891891,
       "votes": 185,
-      "interest": 6110,
+      "interest": 6118,
       "language": [
         "eng",
         "dut",
@@ -7421,18 +7422,18 @@
       "image": "https://covers.openlibrary.org/b/id/9334159-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL20019347W",
-      "score": 3.739726,
-      "votes": 73,
-      "interest": 2426,
+      "score": 3.76,
+      "votes": 75,
+      "interest": 2458,
       "language": [
+        "fre",
+        "eng",
+        "ger",
+        "spa",
         "tur",
         "jpn",
-        "fre",
-        "spa",
-        "ita",
-        "ger",
-        "eng",
-        "pol"
+        "pol",
+        "ita"
       ],
       "subjects": [
         "Japanese fiction",
@@ -7463,7 +7464,7 @@
       "url": "https://openlibrary.org/works/OL17610986W",
       "score": 4.342466,
       "votes": 146,
-      "interest": 2377,
+      "interest": 2378,
       "language": [
         "dut",
         "ger",
@@ -7502,7 +7503,7 @@
       "url": "https://openlibrary.org/works/OL17356883W",
       "score": 4.1041665,
       "votes": 96,
-      "interest": 2199,
+      "interest": 2201,
       "language": [
         "fre",
         "eng",
@@ -8249,7 +8250,7 @@
       "url": "https://openlibrary.org/works/OL16444438W",
       "score": 4.1814346,
       "votes": 237,
-      "interest": 4783,
+      "interest": 4785,
       "language": [
         "dut",
         "rus",
@@ -8409,7 +8410,7 @@
       "url": "https://openlibrary.org/works/OL16224122W",
       "score": 4.472973,
       "votes": 148,
-      "interest": 1754,
+      "interest": 1756,
       "language": [
         "wel",
         "ger",
@@ -9245,7 +9246,7 @@
       "url": "https://openlibrary.org/works/OL20234863W",
       "score": 4.188172,
       "votes": 186,
-      "interest": 7529,
+      "interest": 7533,
       "language": [
         "fre",
         "eng",
@@ -9283,7 +9284,7 @@
       "url": "https://openlibrary.org/works/OL16336633W",
       "score": 3.915452,
       "votes": 343,
-      "interest": 7209,
+      "interest": 7211,
       "language": [
         "dut",
         "rus",
@@ -9323,7 +9324,7 @@
       "url": "https://openlibrary.org/works/OL82560W",
       "score": 4.271318,
       "votes": 387,
-      "interest": 5157,
+      "interest": 5163,
       "language": [
         "nor",
         "hun",
@@ -9401,16 +9402,16 @@
       "url": "https://openlibrary.org/works/OL76833W",
       "score": 3.6585367,
       "votes": 287,
-      "interest": 1999,
+      "interest": 2004,
       "language": [
-        "cmn",
         "hun",
-        "ara",
-        "spa",
-        "por",
-        "slv",
-        "glg",
-        "srp"
+        "dut",
+        "eng",
+        "swe",
+        "lit",
+        "srp",
+        "vie",
+        "ara"
       ],
       "subjects": [
         "heparin",
@@ -9771,9 +9772,9 @@
       "image": "https://covers.openlibrary.org/b/id/8314147-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL17116910W",
-      "score": 4.4791665,
-      "votes": 48,
-      "interest": 1024,
+      "score": 4.4897957,
+      "votes": 49,
+      "interest": 1061,
       "language": [
         "eng",
         "spa",
@@ -10445,16 +10446,16 @@
       "url": "https://openlibrary.org/works/OL81606W",
       "score": 4,
       "votes": 23,
-      "interest": 520,
+      "interest": 525,
       "language": [
-        "rus",
-        "dut",
-        "ita",
-        "por",
         "und",
+        "dut",
+        "rus",
+        "fre",
+        "eng",
         "spa",
-        "pol",
-        "eng"
+        "por",
+        "pol"
       ],
       "subjects": [
         "cuckoo clocks",
@@ -11071,16 +11072,16 @@
       "url": "https://openlibrary.org/works/OL8996439W",
       "score": 4.149606,
       "votes": 127,
-      "interest": 835,
+      "interest": 840,
       "language": [
-        "dut",
-        "por",
-        "cat",
-        "pol",
-        "fre",
-        "eng",
         "hun",
-        "ita"
+        "dut",
+        "rus",
+        "ger",
+        "eng",
+        "fre",
+        "cze",
+        "spa"
       ],
       "subjects": [
         "Novela de misterio",
@@ -11151,16 +11152,16 @@
       "url": "https://openlibrary.org/works/OL81623W",
       "score": 3.892857,
       "votes": 28,
-      "interest": 615,
+      "interest": 620,
       "language": [
+        "und",
+        "dut",
+        "rus",
+        "fre",
         "eng",
         "ger",
         "spa",
-        "dut",
-        "rus",
-        "tur",
-        "und",
-        "fre"
+        "tur"
       ],
       "subjects": [
         "Fiction",
@@ -12677,18 +12678,18 @@
       "image": "https://covers.openlibrary.org/b/id/9486827-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL274550W",
-      "score": 4.6,
-      "votes": 5,
-      "interest": 133,
+      "score": 4.5,
+      "votes": 6,
+      "interest": 141,
       "language": [
-        "spa",
-        "ger",
-        "fre",
-        "alb",
-        "eng",
         "rus",
+        "fre",
+        "eng",
+        "ger",
+        "ara",
+        "spa",
         "pol",
-        "ara"
+        "alb"
       ],
       "subjects": [
         "Biography",
