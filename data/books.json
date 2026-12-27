@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T03:07:49.281Z",
+  "updatedAt": "2026-12-27T02:40:20.427Z",
   "source": "Open Library / Project Gutenberg",
   "yearCount": 15,
   "count": 405,
@@ -2596,12 +2596,12 @@
       "url": "https://openlibrary.org/works/OL34774028W",
       "score": 3.9166667,
       "votes": 72,
-      "interest": 3128,
+      "interest": 3141,
       "language": [
         "eng",
         "spa",
-        "fre",
-        "por"
+        "por",
+        "fre"
       ],
       "subjects": [
         "Fiction, fantasy, general",
@@ -3419,14 +3419,14 @@
       "url": "https://openlibrary.org/works/OL27729743W",
       "score": 3.7428572,
       "votes": 35,
-      "interest": 2664,
+      "interest": 2693,
       "language": [
-        "spa",
+        "dut",
         "ger",
         "eng",
-        "pol",
-        "dut",
-        "por"
+        "spa",
+        "por",
+        "pol"
       ],
       "subjects": [
         "nyt:trade-fiction-paperback=2023-05-14",
@@ -4042,10 +4042,11 @@
       "url": "https://openlibrary.org/works/OL24390422W",
       "score": 3.8055556,
       "votes": 324,
-      "interest": 15840,
+      "interest": 15875,
       "language": [
         "eng",
         "spa",
+        "por",
         "fre"
       ],
       "subjects": [
@@ -5559,7 +5560,7 @@
       "url": "https://openlibrary.org/works/OL20090688W",
       "score": 4.182266,
       "votes": 203,
-      "interest": 5140,
+      "interest": 5144,
       "language": [
         "eng",
         "spa",
@@ -5635,10 +5636,11 @@
       "url": "https://openlibrary.org/works/OL20465177W",
       "score": 4.037975,
       "votes": 79,
-      "interest": 1684,
+      "interest": 1685,
       "language": [
         "eng",
         "spa",
+        "tur",
         "chi",
         "pol"
       ],
@@ -6467,9 +6469,9 @@
       "image": "https://covers.openlibrary.org/b/id/8361789-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL17850410W",
-      "score": 3.9891891,
-      "votes": 185,
-      "interest": 6118,
+      "score": 3.9946237,
+      "votes": 186,
+      "interest": 6126,
       "language": [
         "eng",
         "dut",
@@ -6537,18 +6539,18 @@
       "image": "https://covers.openlibrary.org/b/id/9020805-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL20354498W",
-      "score": 4.3567567,
-      "votes": 185,
-      "interest": 3556,
+      "score": 4.360215,
+      "votes": 186,
+      "interest": 3584,
       "language": [
-        "cat",
-        "fre",
-        "rus",
-        "spa",
-        "pol",
-        "gle",
         "dut",
-        "eng"
+        "rus",
+        "ger",
+        "eng",
+        "fre",
+        "srp",
+        "gle",
+        "spa"
       ],
       "subjects": [
         "Young adult fiction, comics & graphic novels, lgbt",
@@ -6577,9 +6579,9 @@
       "image": "https://covers.openlibrary.org/b/id/8362947-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL18766691W",
-      "score": 4.276786,
-      "votes": 112,
-      "interest": 2878,
+      "score": 4.283186,
+      "votes": 113,
+      "interest": 2882,
       "language": [
         "dut",
         "fre",
@@ -8250,7 +8252,7 @@
       "url": "https://openlibrary.org/works/OL16444438W",
       "score": 4.1814346,
       "votes": 237,
-      "interest": 4785,
+      "interest": 4789,
       "language": [
         "dut",
         "rus",
@@ -8258,8 +8260,8 @@
         "fre",
         "eng",
         "ger",
-        "kor",
-        "vie"
+        "swe",
+        "kor"
       ],
       "subjects": [
         "Cancer—Fiction",
@@ -8290,7 +8292,7 @@
       "url": "https://openlibrary.org/works/OL15401200W",
       "score": 4.4042554,
       "votes": 188,
-      "interest": 2637,
+      "interest": 2638,
       "language": [
         "dut",
         "rus",
@@ -8370,16 +8372,16 @@
       "url": "https://openlibrary.org/works/OL17603394W",
       "score": 4.4925375,
       "votes": 134,
-      "interest": 1786,
+      "interest": 1793,
       "language": [
-        "wel",
-        "pol",
+        "dut",
+        "eng",
+        "chi",
         "spa",
         "jpn",
-        "baq",
-        "dut",
-        "chi",
-        "eng"
+        "wel",
+        "pol",
+        "baq"
       ],
       "subjects": [
         "Motion pictures",
@@ -8448,18 +8450,18 @@
       "image": "https://covers.openlibrary.org/b/id/12646459-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL14908941W",
-      "score": 3.8440678,
-      "votes": 295,
-      "interest": 1700,
+      "score": 3.847176,
+      "votes": 301,
+      "interest": 1729,
       "language": [
         "rus",
-        "heb",
-        "ara",
-        "tur",
-        "spa",
         "fre",
-        "ita",
-        "ger"
+        "eng",
+        "ger",
+        "vie",
+        "ara",
+        "spa",
+        "gre"
       ],
       "subjects": [
         "New York Times bestseller",
@@ -9324,7 +9326,7 @@
       "url": "https://openlibrary.org/works/OL82560W",
       "score": 4.271318,
       "votes": 387,
-      "interest": 5163,
+      "interest": 5167,
       "language": [
         "nor",
         "hun",
@@ -9402,7 +9404,7 @@
       "url": "https://openlibrary.org/works/OL76833W",
       "score": 3.6585367,
       "votes": 287,
-      "interest": 2004,
+      "interest": 2008,
       "language": [
         "hun",
         "dut",
@@ -11032,7 +11034,7 @@
       "url": "https://openlibrary.org/works/OL45885W",
       "score": 4.144737,
       "votes": 152,
-      "interest": 1722,
+      "interest": 1723,
       "language": [
         "dut",
         "sco",
