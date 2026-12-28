@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T02:40:20.427Z",
+  "updatedAt": "2026-12-28T02:55:49.623Z",
   "source": "Open Library / Project Gutenberg",
   "yearCount": 15,
   "count": 405,
@@ -291,6 +291,29 @@
       ],
       "ebookAccess": "no_ebook",
       "editionCount": 2
+    },
+    {
+      "id": "book:/works/OL44660267W",
+      "title": "Platform Decay",
+      "author": "Martha Wells",
+      "year": 2026,
+      "image": "https://covers.openlibrary.org/b/id/15154430-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL44660267W",
+      "score": 4,
+      "votes": 3,
+      "interest": 30,
+      "language": [
+        "eng"
+      ],
+      "subjects": [
+        "The Murderbot Diaries",
+        "science fiction",
+        "Robots",
+        "Artificial intelligence"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 3
     },
     {
       "id": "book:/works/OL45106187W",
@@ -707,29 +730,6 @@
       "editionCount": 1
     },
     {
-      "id": "book:/works/OL44660267W",
-      "title": "Platform Decay",
-      "author": "Martha Wells",
-      "year": 2026,
-      "image": "https://covers.openlibrary.org/b/id/15154430-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL44660267W",
-      "score": 4,
-      "votes": 1,
-      "interest": 6,
-      "language": [
-        "eng"
-      ],
-      "subjects": [
-        "The Murderbot Diaries",
-        "science fiction",
-        "Robots",
-        "Artificial intelligence"
-      ],
-      "ebookAccess": "no_ebook",
-      "editionCount": 3
-    },
-    {
       "id": "book:/works/OL45346558W",
       "title": "Kin",
       "author": "Tayari Jones",
@@ -1053,15 +1053,15 @@
       "image": "https://covers.openlibrary.org/b/id/14847911-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL43426400W",
-      "score": 4.5348835,
-      "votes": 43,
-      "interest": 1542,
+      "score": 4.4693875,
+      "votes": 49,
+      "interest": 1697,
       "language": [
+        "dut",
+        "ger",
         "eng",
         "spa",
-        "ita",
-        "dut",
-        "ger"
+        "ita"
       ],
       "subjects": [
         "Dystopia",
@@ -1080,7 +1080,7 @@
         "Interpersonal relations"
       ],
       "ebookAccess": "printdisabled",
-      "editionCount": 12
+      "editionCount": 13
     },
     {
       "id": "book:/works/OL41943074W",
@@ -1816,12 +1816,13 @@
       "image": "https://covers.openlibrary.org/b/id/14641117-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL38128674W",
-      "score": 4.2115383,
-      "votes": 52,
-      "interest": 1839,
+      "score": 4.148148,
+      "votes": 54,
+      "interest": 2045,
       "language": [
-        "spa",
         "eng",
+        "ind",
+        "spa",
         "por"
       ],
       "subjects": [
@@ -4076,9 +4077,9 @@
       "image": "https://covers.openlibrary.org/b/id/12992962-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL27310398W",
-      "score": 3.5682452,
-      "votes": 359,
-      "interest": 13565,
+      "score": 3.5638888,
+      "votes": 360,
+      "interest": 13630,
       "language": [
         "eng",
         "spa",
@@ -4111,15 +4112,15 @@
       "image": "https://covers.openlibrary.org/b/id/10601402-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL24178205W",
-      "score": 4.111111,
-      "votes": 270,
-      "interest": 9756,
+      "score": 4.103321,
+      "votes": 271,
+      "interest": 9771,
       "language": [
-        "ita",
-        "spa",
         "dut",
+        "eng",
+        "spa",
         "por",
-        "eng"
+        "ita"
       ],
       "subjects": [
         "American literature",
@@ -4318,18 +4319,18 @@
       "image": "https://covers.openlibrary.org/b/id/11200092-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL21745884W",
-      "score": 4.546729,
-      "votes": 214,
-      "interest": 1677,
+      "score": 4.548837,
+      "votes": 215,
+      "interest": 1693,
       "language": [
         "dut",
+        "rum",
         "ger",
         "eng",
         "kor",
         "fre",
         "spa",
-        "tur",
-        "fin"
+        "tur"
       ],
       "subjects": [
         "hard science-fiction",
@@ -5518,9 +5519,9 @@
       "image": "https://covers.openlibrary.org/b/id/13156188-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL20646061W",
-      "score": 4.0544553,
-      "votes": 202,
-      "interest": 7070,
+      "score": 4.0539217,
+      "votes": 204,
+      "interest": 7087,
       "language": [
         "dut",
         "ger",
@@ -6117,12 +6118,12 @@
       "image": "https://covers.openlibrary.org/b/id/9120218-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL20454252W",
-      "score": 3.9285715,
-      "votes": 14,
-      "interest": 508,
+      "score": 3.7333333,
+      "votes": 15,
+      "interest": 511,
       "language": [
-        "fre",
-        "eng"
+        "eng",
+        "fre"
       ],
       "subjects": [
         "nyt:combined-print-and-e-book-fiction=2019-11-17",
@@ -6429,9 +6430,9 @@
       "image": "https://covers.openlibrary.org/b/id/9407338-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL19096402W",
-      "score": 4.030303,
-      "votes": 231,
-      "interest": 6406,
+      "score": 4.021459,
+      "votes": 233,
+      "interest": 6431,
       "language": [
         "rum",
         "ger",
@@ -6504,18 +6505,18 @@
       "image": "https://covers.openlibrary.org/b/id/8747160-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL20068530W",
-      "score": 3.8978102,
-      "votes": 137,
-      "interest": 5747,
+      "score": 3.8985507,
+      "votes": 138,
+      "interest": 5767,
       "language": [
+        "dut",
         "fre",
         "ger",
         "eng",
         "spa",
         "heb",
         "tur",
-        "por",
-        "chi"
+        "por"
       ],
       "subjects": [
         "Fiction, romance, contemporary, suspense",
@@ -6619,9 +6620,9 @@
       "image": "https://covers.openlibrary.org/b/id/8794265-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL20150260W",
-      "score": 4.0113635,
-      "votes": 88,
-      "interest": 2038,
+      "score": 4.0111113,
+      "votes": 90,
+      "interest": 2043,
       "language": [
         "ger",
         "eng",
@@ -6649,7 +6650,7 @@
         "New Fiction"
       ],
       "ebookAccess": "printdisabled",
-      "editionCount": 28
+      "editionCount": 29
     },
     {
       "id": "book:/works/OL19747970W",
@@ -7385,17 +7386,17 @@
       "image": "https://covers.openlibrary.org/b/id/12667417-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL17332479W",
-      "score": 4.5360823,
-      "votes": 97,
-      "interest": 2596,
+      "score": 4.5408163,
+      "votes": 98,
+      "interest": 2607,
       "language": [
-        "ger",
-        "por",
-        "ukr",
         "rus",
-        "tur",
         "fre",
-        "eng"
+        "eng",
+        "ger",
+        "ukr",
+        "tur",
+        "por"
       ],
       "subjects": [
         "Young adult fiction",
@@ -7424,9 +7425,9 @@
       "image": "https://covers.openlibrary.org/b/id/9334159-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL20019347W",
-      "score": 3.76,
-      "votes": 75,
-      "interest": 2458,
+      "score": 3.7532468,
+      "votes": 77,
+      "interest": 2462,
       "language": [
         "fre",
         "eng",
@@ -7505,7 +7506,7 @@
       "url": "https://openlibrary.org/works/OL17356883W",
       "score": 4.1041665,
       "votes": 96,
-      "interest": 2201,
+      "interest": 2208,
       "language": [
         "fre",
         "eng",
@@ -7737,12 +7738,12 @@
       "url": "https://openlibrary.org/works/OL20796936W",
       "score": 4.060606,
       "votes": 66,
-      "interest": 978,
+      "interest": 985,
       "language": [
-        "ger",
-        "dut",
+        "eng",
         "por",
-        "eng"
+        "dut",
+        "ger"
       ],
       "subjects": [
         "nyt:combined-print-and-e-book-fiction=2020-10-25",
@@ -8292,7 +8293,7 @@
       "url": "https://openlibrary.org/works/OL15401200W",
       "score": 4.4042554,
       "votes": 188,
-      "interest": 2638,
+      "interest": 2640,
       "language": [
         "dut",
         "rus",
@@ -8400,7 +8401,7 @@
         "General"
       ],
       "ebookAccess": "borrowable",
-      "editionCount": 53
+      "editionCount": 52
     },
     {
       "id": "book:/works/OL16224122W",
@@ -8421,7 +8422,7 @@
         "spa",
         "cat",
         "heb",
-        "jpn"
+        "tur"
       ],
       "subjects": [
         "New York Times bestseller",
@@ -8450,9 +8451,9 @@
       "image": "https://covers.openlibrary.org/b/id/12646459-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL14908941W",
-      "score": 3.847176,
-      "votes": 301,
-      "interest": 1729,
+      "score": 3.8382838,
+      "votes": 303,
+      "interest": 1734,
       "language": [
         "rus",
         "fre",
@@ -8879,6 +8880,40 @@
       "editionCount": 4
     },
     {
+      "id": "book:/works/OL15414803W",
+      "title": "The Scorch Trials",
+      "author": "James Dashner",
+      "year": 2010,
+      "image": "https://covers.openlibrary.org/b/id/6636110-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL15414803W",
+      "score": 3.7580645,
+      "votes": 62,
+      "interest": 525,
+      "language": [
+        "eng",
+        "chi"
+      ],
+      "subjects": [
+        "Science fiction",
+        "Survival",
+        "Fiction",
+        "Solar flares",
+        "Mutation (Biology)",
+        "Science",
+        "Experiments",
+        "Telepathy",
+        "Leadership in adolescents",
+        "Survival skills",
+        "Juvenile fiction",
+        "Young adult fiction",
+        "Juvenile works",
+        "Young adult works"
+      ],
+      "ebookAccess": "borrowable",
+      "editionCount": 13
+    },
+    {
       "id": "book:/works/OL15518787W",
       "title": "The Hunger Games Trilogy (Hunger Games / Catching Fire / Mockingjay)",
       "author": "Suzanne Collins",
@@ -8915,40 +8950,6 @@
       ],
       "ebookAccess": "borrowable",
       "editionCount": 29
-    },
-    {
-      "id": "book:/works/OL15414803W",
-      "title": "The Scorch Trials",
-      "author": "James Dashner",
-      "year": 2010,
-      "image": "https://covers.openlibrary.org/b/id/6636110-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL15414803W",
-      "score": 3.737705,
-      "votes": 61,
-      "interest": 516,
-      "language": [
-        "chi",
-        "eng"
-      ],
-      "subjects": [
-        "Science fiction",
-        "Survival",
-        "Fiction",
-        "Solar flares",
-        "Mutation (Biology)",
-        "Science",
-        "Experiments",
-        "Telepathy",
-        "Leadership in adolescents",
-        "Survival skills",
-        "Juvenile fiction",
-        "Young adult fiction",
-        "Juvenile works",
-        "Young adult works"
-      ],
-      "ebookAccess": "borrowable",
-      "editionCount": 13
     },
     {
       "id": "book:/works/OL15168588W",
@@ -9248,7 +9249,7 @@
       "url": "https://openlibrary.org/works/OL20234863W",
       "score": 4.188172,
       "votes": 186,
-      "interest": 7533,
+      "interest": 7549,
       "language": [
         "fre",
         "eng",
@@ -9284,9 +9285,9 @@
       "image": "https://covers.openlibrary.org/b/id/12648183-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL16336633W",
-      "score": 3.915452,
-      "votes": 343,
-      "interest": 7211,
+      "score": 3.9069767,
+      "votes": 344,
+      "interest": 7222,
       "language": [
         "dut",
         "rus",
@@ -9324,9 +9325,9 @@
       "image": "https://covers.openlibrary.org/b/id/12059372-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL82560W",
-      "score": 4.271318,
-      "votes": 387,
-      "interest": 5167,
+      "score": 4.268041,
+      "votes": 388,
+      "interest": 5172,
       "language": [
         "nor",
         "hun",
@@ -9354,7 +9355,7 @@
         "Fiction"
       ],
       "ebookAccess": "borrowable",
-      "editionCount": 250
+      "editionCount": 251
     },
     {
       "id": "book:/works/OL5819962W",
@@ -9404,7 +9405,7 @@
       "url": "https://openlibrary.org/works/OL76833W",
       "score": 3.6585367,
       "votes": 287,
-      "interest": 2008,
+      "interest": 2010,
       "language": [
         "hun",
         "dut",
@@ -9511,9 +9512,9 @@
       "image": "https://covers.openlibrary.org/b/id/13921600-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL5819895W",
-      "score": 3.789256,
-      "votes": 242,
-      "interest": 1661,
+      "score": 3.7901235,
+      "votes": 243,
+      "interest": 1667,
       "language": [
         "baq",
         "ger",
@@ -9551,9 +9552,9 @@
       "image": "https://covers.openlibrary.org/b/id/7990753-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL17715454W",
-      "score": 3.7910447,
-      "votes": 67,
-      "interest": 1455,
+      "score": 3.75,
+      "votes": 68,
+      "interest": 1461,
       "language": [
         "dut",
         "ger",
@@ -9579,7 +9580,7 @@
         "American Fantasy fiction"
       ],
       "ebookAccess": "printdisabled",
-      "editionCount": 28
+      "editionCount": 29
     },
     {
       "id": "book:/works/OL468658W",
