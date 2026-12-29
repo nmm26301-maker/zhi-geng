@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T02:55:49.623Z",
+  "updatedAt": "2026-12-29T04:42:26.964Z",
   "source": "Open Library / Project Gutenberg",
   "yearCount": 15,
   "count": 405,
@@ -1053,14 +1053,15 @@
       "image": "https://covers.openlibrary.org/b/id/14847911-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL43426400W",
-      "score": 4.4693875,
-      "votes": 49,
-      "interest": 1697,
+      "score": 4.48,
+      "votes": 50,
+      "interest": 1712,
       "language": [
-        "dut",
-        "ger",
-        "eng",
+        "por",
         "spa",
+        "dut",
+        "eng",
+        "ger",
         "ita"
       ],
       "subjects": [
@@ -1080,7 +1081,7 @@
         "Interpersonal relations"
       ],
       "ebookAccess": "printdisabled",
-      "editionCount": 13
+      "editionCount": 14
     },
     {
       "id": "book:/works/OL41943074W",
@@ -3290,13 +3291,13 @@
       "url": "https://openlibrary.org/works/OL27733867W",
       "score": 4.023202,
       "votes": 431,
-      "interest": 19804,
+      "interest": 19818,
       "language": [
-        "ger",
-        "eng",
         "fre",
+        "por",
         "spa",
-        "por"
+        "eng",
+        "ger"
       ],
       "subjects": [
         "Contemporary",
@@ -3327,7 +3328,7 @@
       "url": "https://openlibrary.org/works/OL27818823W",
       "score": 4.094972,
       "votes": 179,
-      "interest": 6074,
+      "interest": 6086,
       "language": [
         "eng",
         "spa"
@@ -3359,9 +3360,9 @@
       "image": "https://covers.openlibrary.org/b/id/12928487-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL27245843W",
-      "score": 3.8055556,
-      "votes": 108,
-      "interest": 4680,
+      "score": 3.8181818,
+      "votes": 110,
+      "interest": 4764,
       "language": [
         "eng",
         "spa"
@@ -3487,14 +3488,14 @@
       "image": "https://covers.openlibrary.org/b/id/13198561-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL34224558W",
-      "score": 3.3181818,
-      "votes": 22,
-      "interest": 1542,
+      "score": 3.3333333,
+      "votes": 24,
+      "interest": 1698,
       "language": [
-        "ger",
         "por",
-        "fre",
-        "eng"
+        "eng",
+        "ger",
+        "fre"
       ],
       "subjects": [
         "Thriller",
@@ -4149,12 +4150,12 @@
       "image": "https://covers.openlibrary.org/b/id/12821465-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL25515697W",
-      "score": 4.082707,
-      "votes": 133,
-      "interest": 6107,
+      "score": 4.0735292,
+      "votes": 136,
+      "interest": 6168,
       "language": [
-        "spa",
-        "eng"
+        "eng",
+        "spa"
       ],
       "subjects": [
         "Romance",
@@ -4321,7 +4322,7 @@
       "url": "https://openlibrary.org/works/OL21745884W",
       "score": 4.548837,
       "votes": 215,
-      "interest": 1693,
+      "interest": 1694,
       "language": [
         "dut",
         "rum",
@@ -5521,7 +5522,7 @@
       "url": "https://openlibrary.org/works/OL20646061W",
       "score": 4.0539217,
       "votes": 204,
-      "interest": 7087,
+      "interest": 7096,
       "language": [
         "dut",
         "ger",
@@ -5561,11 +5562,12 @@
       "url": "https://openlibrary.org/works/OL20090688W",
       "score": 4.182266,
       "votes": 203,
-      "interest": 5144,
+      "interest": 5146,
       "language": [
-        "eng",
-        "spa",
         "por",
+        "pol",
+        "spa",
+        "eng",
         "ger"
       ],
       "subjects": [
@@ -5595,17 +5597,17 @@
       "image": "https://covers.openlibrary.org/b/id/10313767-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL20965973W",
-      "score": 4.051282,
-      "votes": 117,
-      "interest": 2922,
+      "score": 4.0423727,
+      "votes": 118,
+      "interest": 2948,
       "language": [
-        "spa",
         "rum",
-        "swe",
-        "gre",
-        "fre",
         "ger",
         "eng",
+        "fre",
+        "swe",
+        "spa",
+        "gre",
         "tur"
       ],
       "subjects": [
@@ -5637,13 +5639,14 @@
       "url": "https://openlibrary.org/works/OL20465177W",
       "score": 4.037975,
       "votes": 79,
-      "interest": 1685,
+      "interest": 1687,
       "language": [
         "eng",
         "spa",
         "tur",
         "chi",
-        "pol"
+        "pol",
+        "baq"
       ],
       "subjects": [
         "Wrecking Ball (Diary of a Wimpy Kid Book 14)",
@@ -6432,16 +6435,16 @@
       "url": "https://openlibrary.org/works/OL19096402W",
       "score": 4.021459,
       "votes": 233,
-      "interest": 6431,
+      "interest": 6439,
       "language": [
         "rum",
         "ger",
         "eng",
+        "fre",
         "spa",
         "cat",
         "est",
-        "tur",
-        "por"
+        "tur"
       ],
       "subjects": [
         "Fiction, psychological",
@@ -6470,13 +6473,14 @@
       "image": "https://covers.openlibrary.org/b/id/8361789-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL17850410W",
-      "score": 3.9946237,
-      "votes": 186,
-      "interest": 6126,
+      "score": 4,
+      "votes": 188,
+      "interest": 6138,
       "language": [
-        "eng",
+        "heb",
         "dut",
-        "heb"
+        "spa",
+        "eng"
       ],
       "subjects": [
         "Fairies--Fiction.",
@@ -6507,12 +6511,12 @@
       "url": "https://openlibrary.org/works/OL20068530W",
       "score": 3.8985507,
       "votes": 138,
-      "interest": 5767,
+      "interest": 5774,
       "language": [
         "dut",
         "fre",
-        "ger",
         "eng",
+        "ger",
         "spa",
         "heb",
         "tur",
@@ -6582,7 +6586,7 @@
       "url": "https://openlibrary.org/works/OL18766691W",
       "score": 4.283186,
       "votes": 113,
-      "interest": 2882,
+      "interest": 2883,
       "language": [
         "dut",
         "fre",
@@ -6622,16 +6626,16 @@
       "url": "https://openlibrary.org/works/OL20150260W",
       "score": 4.0111113,
       "votes": 90,
-      "interest": 2043,
+      "interest": 2045,
       "language": [
-        "ger",
-        "eng",
         "fre",
-        "ita",
-        "spa",
+        "pol",
         "cat",
+        "spa",
+        "ita",
         "heb",
-        "pol"
+        "eng",
+        "ger"
       ],
       "subjects": [
         "romance",
@@ -6662,12 +6666,12 @@
       "url": "https://openlibrary.org/works/OL19747970W",
       "score": 3.840909,
       "votes": 44,
-      "interest": 1540,
+      "interest": 1543,
       "language": [
-        "ger",
-        "eng",
         "por",
         "pol",
+        "eng",
+        "ger",
         "ita"
       ],
       "subjects": [
@@ -7388,15 +7392,16 @@
       "url": "https://openlibrary.org/works/OL17332479W",
       "score": 4.5408163,
       "votes": 98,
-      "interest": 2607,
+      "interest": 2610,
       "language": [
-        "rus",
         "fre",
-        "eng",
-        "ger",
+        "por",
         "ukr",
+        "rus",
+        "dut",
         "tur",
-        "por"
+        "eng",
+        "ger"
       ],
       "subjects": [
         "Young adult fiction",
@@ -7429,14 +7434,14 @@
       "votes": 77,
       "interest": 2462,
       "language": [
+        "jpn",
         "fre",
+        "pol",
+        "spa",
+        "ita",
         "eng",
         "ger",
-        "spa",
-        "tur",
-        "jpn",
-        "pol",
-        "ita"
+        "tur"
       ],
       "subjects": [
         "Japanese fiction",
@@ -7467,7 +7472,7 @@
       "url": "https://openlibrary.org/works/OL17610986W",
       "score": 4.342466,
       "votes": 146,
-      "interest": 2378,
+      "interest": 2381,
       "language": [
         "dut",
         "ger",
@@ -7504,9 +7509,9 @@
       "image": "https://covers.openlibrary.org/b/id/7434883-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL17356883W",
-      "score": 4.1041665,
-      "votes": 96,
-      "interest": 2208,
+      "score": 4.09,
+      "votes": 100,
+      "interest": 2228,
       "language": [
         "fre",
         "eng",
@@ -8253,16 +8258,16 @@
       "url": "https://openlibrary.org/works/OL16444438W",
       "score": 4.1814346,
       "votes": 237,
-      "interest": 4789,
+      "interest": 4797,
       "language": [
-        "dut",
-        "rus",
-        "may",
-        "fre",
-        "eng",
-        "ger",
         "swe",
-        "kor"
+        "chi",
+        "fre",
+        "por",
+        "jpn",
+        "rus",
+        "vie",
+        "pol"
       ],
       "subjects": [
         "Cancer—Fiction",
@@ -8293,7 +8298,7 @@
       "url": "https://openlibrary.org/works/OL15401200W",
       "score": 4.4042554,
       "votes": 188,
-      "interest": 2640,
+      "interest": 2643,
       "language": [
         "dut",
         "rus",
@@ -8333,16 +8338,16 @@
       "url": "https://openlibrary.org/works/OL15719630W",
       "score": 3.9956522,
       "votes": 230,
-      "interest": 2292,
+      "interest": 2296,
       "language": [
         "dut",
         "fre",
         "eng",
         "swe",
         "spa",
+        "gre",
         "heb",
-        "tur",
-        "por"
+        "tur"
       ],
       "subjects": [
         "New York Times bestseller",
@@ -8371,9 +8376,9 @@
       "image": "https://covers.openlibrary.org/b/id/7888937-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL17603394W",
-      "score": 4.4925375,
-      "votes": 134,
-      "interest": 1793,
+      "score": 4.470588,
+      "votes": 136,
+      "interest": 1799,
       "language": [
         "dut",
         "eng",
@@ -8401,7 +8406,7 @@
         "General"
       ],
       "ebookAccess": "borrowable",
-      "editionCount": 52
+      "editionCount": 51
     },
     {
       "id": "book:/works/OL16224122W",
@@ -8413,16 +8418,16 @@
       "url": "https://openlibrary.org/works/OL16224122W",
       "score": 4.472973,
       "votes": 148,
-      "interest": 1756,
+      "interest": 1757,
       "language": [
         "wel",
         "ger",
         "eng",
         "ita",
-        "spa",
+        "bul",
         "cat",
         "heb",
-        "tur"
+        "spa"
       ],
       "subjects": [
         "New York Times bestseller",
@@ -8455,14 +8460,14 @@
       "votes": 303,
       "interest": 1734,
       "language": [
-        "rus",
+        "chi",
         "fre",
-        "eng",
-        "ger",
+        "por",
+        "pol",
         "vie",
-        "ara",
-        "spa",
-        "gre"
+        "rus",
+        "cat",
+        "spa"
       ],
       "subjects": [
         "New York Times bestseller",
@@ -9249,7 +9254,7 @@
       "url": "https://openlibrary.org/works/OL20234863W",
       "score": 4.188172,
       "votes": 186,
-      "interest": 7549,
+      "interest": 7554,
       "language": [
         "fre",
         "eng",
@@ -9287,7 +9292,7 @@
       "url": "https://openlibrary.org/works/OL16336633W",
       "score": 3.9069767,
       "votes": 344,
-      "interest": 7222,
+      "interest": 7229,
       "language": [
         "dut",
         "rus",
@@ -9367,14 +9372,15 @@
       "url": "https://openlibrary.org/works/OL5819962W",
       "score": 4.2746477,
       "votes": 142,
-      "interest": 4746,
+      "interest": 4752,
       "language": [
-        "cat",
-        "por",
         "rus",
-        "heb",
+        "eng",
         "spa",
-        "eng"
+        "cat",
+        "heb",
+        "tur",
+        "por"
       ],
       "subjects": [
         "Beaches",
@@ -9403,9 +9409,9 @@
       "image": "https://covers.openlibrary.org/b/id/11408459-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL76833W",
-      "score": 3.6585367,
-      "votes": 287,
-      "interest": 2010,
+      "score": 3.65625,
+      "votes": 288,
+      "interest": 2012,
       "language": [
         "hun",
         "dut",
@@ -9514,16 +9520,16 @@
       "url": "https://openlibrary.org/works/OL5819895W",
       "score": 3.7901235,
       "votes": 243,
-      "interest": 1667,
+      "interest": 1668,
       "language": [
         "baq",
         "ger",
         "eng",
         "fre",
         "spa",
+        "cat",
         "por",
-        "chi",
-        "pol"
+        "chi"
       ],
       "subjects": [
         "Fantasy",
@@ -10203,17 +10209,17 @@
       "image": "https://covers.openlibrary.org/b/id/980232-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL7924103W",
-      "score": 3.922131,
-      "votes": 244,
-      "interest": 3665,
+      "score": 3.9227643,
+      "votes": 246,
+      "interest": 3674,
       "language": [
-        "chi",
         "ger",
-        "por",
-        "tur",
+        "eng",
         "fre",
         "spa",
-        "eng"
+        "tur",
+        "por",
+        "chi"
       ],
       "subjects": [
         "series:The Wheel of Time",
@@ -11035,7 +11041,7 @@
       "url": "https://openlibrary.org/works/OL45885W",
       "score": 4.144737,
       "votes": 152,
-      "interest": 1723,
+      "interest": 1724,
       "language": [
         "dut",
         "sco",
@@ -11918,16 +11924,16 @@
       "url": "https://openlibrary.org/works/OL45804W",
       "score": 3.951613,
       "votes": 124,
-      "interest": 1569,
+      "interest": 1572,
       "language": [
-        "sco",
+        "ast",
         "rus",
-        "fre",
-        "eng",
-        "ger",
-        "ita",
+        "jpn",
+        "dan",
         "chi",
-        "ast"
+        "fre",
+        "pol",
+        "spa"
       ],
       "subjects": [
         "Animals",
