@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T04:42:26.964Z",
+  "updatedAt": "2026-12-30T03:34:11.315Z",
   "source": "Open Library / Project Gutenberg",
   "yearCount": 15,
   "count": 405,
@@ -293,6 +293,35 @@
       "editionCount": 2
     },
     {
+      "id": "book:/works/OL45106187W",
+      "title": "Love Song",
+      "author": "Elle Kennedy",
+      "year": 2026,
+      "image": "https://covers.openlibrary.org/b/id/15210477-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL45106187W",
+      "score": 1,
+      "votes": 1,
+      "interest": 38,
+      "language": [
+        "eng",
+        "dut"
+      ],
+      "subjects": [
+        "Romance",
+        "Friends to Lovers",
+        "Contemporary Romance",
+        "Forced Proximity",
+        "Contemporary",
+        "Sports Romance",
+        "New Adult",
+        "College",
+        "Fiction"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 2
+    },
+    {
       "id": "book:/works/OL44660267W",
       "title": "Platform Decay",
       "author": "Martha Wells",
@@ -314,35 +343,6 @@
       ],
       "ebookAccess": "no_ebook",
       "editionCount": 3
-    },
-    {
-      "id": "book:/works/OL45106187W",
-      "title": "Love Song",
-      "author": "Elle Kennedy",
-      "year": 2026,
-      "image": "https://covers.openlibrary.org/b/id/15276726-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL45106187W",
-      "score": 1,
-      "votes": 1,
-      "interest": 25,
-      "language": [
-        "dut",
-        "eng"
-      ],
-      "subjects": [
-        "Romance",
-        "Friends to Lovers",
-        "Contemporary Romance",
-        "Forced Proximity",
-        "Contemporary",
-        "Sports Romance",
-        "New Adult",
-        "College",
-        "Fiction"
-      ],
-      "ebookAccess": "no_ebook",
-      "editionCount": 2
     },
     {
       "id": "book:/works/OL45607440W",
@@ -3291,7 +3291,7 @@
       "url": "https://openlibrary.org/works/OL27733867W",
       "score": 4.023202,
       "votes": 431,
-      "interest": 19818,
+      "interest": 19821,
       "language": [
         "fre",
         "por",
@@ -3419,16 +3419,16 @@
       "image": "https://covers.openlibrary.org/b/id/15105883-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL27729743W",
-      "score": 3.7428572,
-      "votes": 35,
-      "interest": 2693,
+      "score": 3.6666667,
+      "votes": 36,
+      "interest": 2712,
       "language": [
-        "dut",
-        "ger",
-        "eng",
-        "spa",
         "por",
-        "pol"
+        "pol",
+        "spa",
+        "dut",
+        "eng",
+        "ger"
       ],
       "subjects": [
         "nyt:trade-fiction-paperback=2023-05-14",
@@ -4044,12 +4044,12 @@
       "url": "https://openlibrary.org/works/OL24390422W",
       "score": 3.8055556,
       "votes": 324,
-      "interest": 15875,
+      "interest": 15924,
       "language": [
         "eng",
         "spa",
-        "por",
-        "fre"
+        "fre",
+        "por"
       ],
       "subjects": [
         "Fiction, romance, multicultural & interracial",
@@ -4152,7 +4152,7 @@
       "url": "https://openlibrary.org/works/OL25515697W",
       "score": 4.0735292,
       "votes": 136,
-      "interest": 6168,
+      "interest": 6172,
       "language": [
         "eng",
         "spa"
@@ -4322,16 +4322,16 @@
       "url": "https://openlibrary.org/works/OL21745884W",
       "score": 4.548837,
       "votes": 215,
-      "interest": 1694,
+      "interest": 1695,
       "language": [
-        "dut",
-        "rum",
-        "ger",
-        "eng",
-        "kor",
+        "chi",
         "fre",
+        "por",
+        "pol",
+        "kor",
+        "rum",
         "spa",
-        "tur"
+        "dut"
       ],
       "subjects": [
         "hard science-fiction",
@@ -4778,15 +4778,15 @@
       "image": "https://covers.openlibrary.org/b/id/11466695-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL21084352W",
-      "score": 4.177215,
-      "votes": 79,
-      "interest": 2286,
+      "score": 4.1875,
+      "votes": 80,
+      "interest": 2294,
       "language": [
         "rum",
-        "ger",
-        "eng",
-        "spa",
         "pol",
+        "spa",
+        "eng",
+        "ger",
         "ita"
       ],
       "subjects": [
@@ -4880,9 +4880,9 @@
       "image": "https://covers.openlibrary.org/b/id/11311896-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL24633409W",
-      "score": 4.25,
-      "votes": 24,
-      "interest": 1578,
+      "score": 4.2413793,
+      "votes": 29,
+      "interest": 1644,
       "language": [
         "dut",
         "eng"
@@ -5520,18 +5520,18 @@
       "image": "https://covers.openlibrary.org/b/id/13156188-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL20646061W",
-      "score": 4.0539217,
-      "votes": 204,
-      "interest": 7096,
+      "score": 4.0585365,
+      "votes": 205,
+      "interest": 7106,
       "language": [
-        "dut",
-        "ger",
-        "eng",
         "ang",
+        "por",
+        "pol",
         "spa",
-        "heb",
+        "ita",
+        "dut",
         "tur",
-        "por"
+        "eng"
       ],
       "subjects": [
         "Cold cases (Criminal investigation)--Fiction.",
@@ -5641,11 +5641,11 @@
       "votes": 79,
       "interest": 1687,
       "language": [
-        "eng",
-        "spa",
-        "tur",
         "chi",
         "pol",
+        "spa",
+        "tur",
+        "eng",
         "baq"
       ],
       "subjects": [
@@ -5672,12 +5672,12 @@
       "image": "https://covers.openlibrary.org/b/id/15226452-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL25434351W",
-      "score": 3.826087,
-      "votes": 23,
-      "interest": 1142,
+      "score": 3.7777777,
+      "votes": 27,
+      "interest": 1226,
       "language": [
-        "spa",
-        "eng"
+        "eng",
+        "spa"
       ],
       "subjects": [
         "Series:Game-Changers",
@@ -5692,7 +5692,7 @@
         "Queer"
       ],
       "ebookAccess": "no_ebook",
-      "editionCount": 7
+      "editionCount": 8
     },
     {
       "id": "book:/works/OL20354499W",
@@ -6435,16 +6435,16 @@
       "url": "https://openlibrary.org/works/OL19096402W",
       "score": 4.021459,
       "votes": 233,
-      "interest": 6439,
+      "interest": 6452,
       "language": [
-        "rum",
-        "ger",
-        "eng",
         "fre",
-        "spa",
+        "por",
+        "rum",
         "cat",
+        "spa",
         "est",
-        "tur"
+        "tur",
+        "eng"
       ],
       "subjects": [
         "Fiction, psychological",
@@ -6511,16 +6511,16 @@
       "url": "https://openlibrary.org/works/OL20068530W",
       "score": 3.8985507,
       "votes": 138,
-      "interest": 5774,
+      "interest": 5775,
       "language": [
-        "dut",
+        "chi",
         "fre",
-        "eng",
-        "ger",
+        "por",
+        "pol",
         "spa",
-        "heb",
+        "dut",
         "tur",
-        "por"
+        "eng"
       ],
       "subjects": [
         "Fiction, romance, contemporary, suspense",
@@ -6546,16 +6546,16 @@
       "url": "https://openlibrary.org/works/OL20354498W",
       "score": 4.360215,
       "votes": 186,
-      "interest": 3584,
+      "interest": 3586,
       "language": [
-        "dut",
-        "rus",
-        "ger",
-        "eng",
         "fre",
-        "srp",
-        "gle",
-        "spa"
+        "pol",
+        "rus",
+        "cat",
+        "spa",
+        "ger",
+        "dut",
+        "eng"
       ],
       "subjects": [
         "Young adult fiction, comics & graphic novels, lgbt",
@@ -6586,15 +6586,15 @@
       "url": "https://openlibrary.org/works/OL18766691W",
       "score": 4.283186,
       "votes": 113,
-      "interest": 2883,
+      "interest": 2884,
       "language": [
-        "dut",
+        "chi",
         "fre",
-        "eng",
-        "ger",
         "vie",
-        "spa",
         "cat",
+        "spa",
+        "dut",
+        "tur",
         "gre"
       ],
       "subjects": [
@@ -7363,13 +7363,13 @@
       "image": "https://covers.openlibrary.org/b/id/9219001-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL20018811W",
-      "score": 4.0833335,
-      "votes": 84,
-      "interest": 3429,
+      "score": 4.1136365,
+      "votes": 88,
+      "interest": 3469,
       "language": [
         "dut",
-        "ger",
-        "eng"
+        "eng",
+        "ger"
       ],
       "subjects": [
         "Long-distance relationships",
@@ -7432,16 +7432,16 @@
       "url": "https://openlibrary.org/works/OL20019347W",
       "score": 3.7532468,
       "votes": 77,
-      "interest": 2462,
+      "interest": 2464,
       "language": [
-        "jpn",
         "fre",
+        "jpn",
         "pol",
         "spa",
-        "ita",
+        "tur",
         "eng",
         "ger",
-        "tur"
+        "ita"
       ],
       "subjects": [
         "Japanese fiction",
@@ -8298,16 +8298,16 @@
       "url": "https://openlibrary.org/works/OL15401200W",
       "score": 4.4042554,
       "votes": 188,
-      "interest": 2643,
+      "interest": 2646,
       "language": [
-        "dut",
-        "rus",
+        "chi",
         "fre",
-        "ger",
-        "eng",
+        "por",
+        "pol",
         "vie",
-        "spa",
-        "cat"
+        "rus",
+        "cat",
+        "spa"
       ],
       "subjects": [
         "Serie:The_Heroes_of_Olympus",
@@ -8378,16 +8378,16 @@
       "url": "https://openlibrary.org/works/OL17603394W",
       "score": 4.470588,
       "votes": 136,
-      "interest": 1799,
+      "interest": 1800,
       "language": [
-        "dut",
-        "eng",
         "chi",
-        "spa",
         "jpn",
-        "wel",
         "pol",
-        "baq"
+        "spa",
+        "dut",
+        "tur",
+        "eng",
+        "wel"
       ],
       "subjects": [
         "Motion pictures",
@@ -8559,16 +8559,16 @@
       "image": "https://covers.openlibrary.org/b/id/14658316-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL15358691W",
-      "score": 4.508772,
-      "votes": 171,
-      "interest": 1236,
+      "score": 4.5116277,
+      "votes": 172,
+      "interest": 1247,
       "language": [
+        "heb",
+        "por",
         "pol",
         "ger",
-        "por",
-        "tur",
-        "heb",
         "spa",
+        "tur",
         "eng"
       ],
       "subjects": [
@@ -8588,7 +8588,7 @@
         "Fiction, fantasy, general"
       ],
       "ebookAccess": "printdisabled",
-      "editionCount": 30
+      "editionCount": 35
     },
     {
       "id": "book:/works/OL16002468W",
@@ -9292,16 +9292,16 @@
       "url": "https://openlibrary.org/works/OL16336633W",
       "score": 3.9069767,
       "votes": 344,
-      "interest": 7229,
+      "interest": 7231,
       "language": [
-        "dut",
-        "rus",
+        "chi",
         "fre",
-        "eng",
-        "ger",
-        "srp",
+        "por",
+        "pol",
         "vie",
-        "hin"
+        "rus",
+        "jpn",
+        "cat"
       ],
       "subjects": [
         "Man-woman relationships, fiction",
@@ -9374,13 +9374,13 @@
       "votes": 142,
       "interest": 4752,
       "language": [
+        "por",
         "rus",
-        "eng",
-        "spa",
         "cat",
-        "heb",
+        "spa",
         "tur",
-        "por"
+        "eng",
+        "heb"
       ],
       "subjects": [
         "Beaches",
@@ -9411,16 +9411,16 @@
       "url": "https://openlibrary.org/works/OL76833W",
       "score": 3.65625,
       "votes": 288,
-      "interest": 2012,
+      "interest": 2013,
       "language": [
-        "hun",
-        "dut",
-        "eng",
         "swe",
         "lit",
-        "srp",
-        "vie",
-        "ara"
+        "fre",
+        "pol",
+        "ger",
+        "slv",
+        "dut",
+        "tur"
       ],
       "subjects": [
         "heparin",
@@ -9488,14 +9488,14 @@
       "image": "https://covers.openlibrary.org/b/id/6492549-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL554620W",
-      "score": 3.8444445,
-      "votes": 45,
-      "interest": 1895,
+      "score": 3.875,
+      "votes": 48,
+      "interest": 1923,
       "language": [
-        "pol",
-        "chi",
         "dut",
-        "eng"
+        "eng",
+        "pol",
+        "chi"
       ],
       "subjects": [
         "Fiction",
@@ -10211,15 +10211,15 @@
       "url": "https://openlibrary.org/works/OL7924103W",
       "score": 3.9227643,
       "votes": 246,
-      "interest": 3674,
+      "interest": 3675,
       "language": [
-        "ger",
-        "eng",
+        "chi",
         "fre",
+        "por",
         "spa",
         "tur",
-        "por",
-        "chi"
+        "eng",
+        "ger"
       ],
       "subjects": [
         "series:The Wheel of Time",
@@ -10248,17 +10248,17 @@
       "image": "https://covers.openlibrary.org/b/id/12882940-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL46881W",
-      "score": 4.18894,
-      "votes": 217,
-      "interest": 1873,
+      "score": 4.1872144,
+      "votes": 219,
+      "interest": 1880,
       "language": [
-        "dut",
-        "rus",
+        "chi",
         "fre",
-        "eng",
-        "ger",
+        "jpn",
+        "por",
+        "rus",
         "spa",
-        "gre",
+        "dut",
         "heb"
       ],
       "subjects": [
@@ -11041,16 +11041,16 @@
       "url": "https://openlibrary.org/works/OL45885W",
       "score": 4.144737,
       "votes": 152,
-      "interest": 1724,
+      "interest": 1725,
       "language": [
+        "heb",
+        "wel",
         "dut",
-        "sco",
-        "fre",
-        "eng",
-        "kor",
         "swe",
-        "ger",
-        "chi"
+        "por",
+        "sco",
+        "pol",
+        "kor"
       ],
       "subjects": [
         "Open Library Staff Picks",
