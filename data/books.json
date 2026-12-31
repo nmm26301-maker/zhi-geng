@@ -1,9 +1,31 @@
 {
-  "updatedAt": "2026-12-30T03:34:11.315Z",
+  "updatedAt": "2026-12-31T03:44:40.110Z",
   "source": "Open Library / Project Gutenberg",
   "yearCount": 15,
-  "count": 405,
+  "count": 427,
   "items": [
+    {
+      "id": "book:/works/OL45132597W",
+      "title": "A Court of Splintered Harmony",
+      "author": "Sarah J. Maas",
+      "year": 2026,
+      "image": "https://covers.openlibrary.org/b/id/15273593-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL45132597W",
+      "score": 3.25,
+      "votes": 4,
+      "interest": 134,
+      "language": [
+        "eng",
+        "spa"
+      ],
+      "subjects": [
+        "nyt:combined-print-and-e-book-fiction=2026-11-15",
+        "New York Times bestseller"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 4
+    },
     {
       "id": "book:/works/OL45346056W",
       "title": "Fight or Flight",
@@ -29,6 +51,68 @@
       ],
       "ebookAccess": "no_ebook",
       "editionCount": 2
+    },
+    {
+      "id": "book:/works/OL44800712W",
+      "title": "Dear Debbie",
+      "author": "Freida McFadden",
+      "year": 2026,
+      "image": "https://covers.openlibrary.org/b/id/15171146-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL44800712W",
+      "score": 4.3333335,
+      "votes": 9,
+      "interest": 132,
+      "language": [
+        "eng",
+        "por"
+      ],
+      "subjects": [
+        "Thriller",
+        "Mystery",
+        "Fiction",
+        "Mystery Thriller",
+        "Suspense",
+        "Psychological Thriller",
+        "Crime",
+        "Adult",
+        "Policial",
+        "FICTION / Thrillers / General",
+        "nyt:combined-print-and-e-book-fiction=2026-02-15",
+        "New York Times bestseller"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 2
+    },
+    {
+      "id": "book:/works/OL45732307W",
+      "title": "The Calamity Club",
+      "author": "Kathryn Stockett",
+      "year": 2026,
+      "image": "https://covers.openlibrary.org/b/id/15236189-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL45732307W",
+      "score": 3.3333333,
+      "votes": 3,
+      "interest": 118,
+      "language": [
+        "eng"
+      ],
+      "subjects": [
+        "Women—Fiction",
+        "Abandoned children—Fiction",
+        "Depressions--1929--United States—Fiction",
+        "Friendship—Fiction",
+        "Sisters—Fiction",
+        "Women--Social conditions—Fiction",
+        "Orphans—Fiction",
+        "Oxford (Miss.)--History--20th century—Fiction",
+        "United States--History--1933-1945--Fiction",
+        "nyt:combined-print-and-e-book-fiction=2026-05-24",
+        "New York Times bestseller"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 1
     },
     {
       "id": "book:/works/OL45106188W",
@@ -61,59 +145,45 @@
       "editionCount": 1
     },
     {
-      "id": "book:/works/OL45732307W",
-      "title": "The Calamity Club",
-      "author": "Kathryn Stockett",
+      "id": "book:/works/OL45177696W",
+      "title": "Yesteryear",
+      "author": "Caro Claire Burke",
       "year": 2026,
-      "image": "https://covers.openlibrary.org/b/id/15236189-M.jpg",
+      "image": "https://covers.openlibrary.org/b/id/15234864-M.jpg",
       "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL45732307W",
-      "score": 2.5,
-      "votes": 2,
-      "interest": 98,
+      "url": "https://openlibrary.org/works/OL45177696W",
+      "score": 4.4,
+      "votes": 5,
+      "interest": 102,
       "language": [
-        "eng"
+        "eng",
+        "dut"
       ],
       "subjects": [
-        "Women—Fiction",
-        "Abandoned children—Fiction",
-        "Depressions--1929--United States—Fiction",
-        "Friendship—Fiction",
-        "Sisters—Fiction",
-        "Women--Social conditions—Fiction",
-        "Orphans—Fiction",
-        "Oxford (Miss.)--History--20th century—Fiction",
-        "United States--History--1933-1945--Fiction"
+        "form:novel",
+        "genre:thriller",
+        "tradwife",
+        "nyt:combined-print-and-e-book-fiction=2026-04-26",
+        "New York Times bestseller"
       ],
       "ebookAccess": "no_ebook",
-      "editionCount": 1
+      "editionCount": 4
     },
     {
-      "id": "book:/works/OL44800712W",
-      "title": "Dear Debbie",
-      "author": "Freida McFadden",
+      "id": "book:/works/OL45870364W",
+      "title": "Threshing Day",
+      "author": "Rebecca Yarros",
       "year": 2026,
-      "image": "https://covers.openlibrary.org/b/id/15171146-M.jpg",
+      "image": "https://covers.openlibrary.org/b/id/15260919-M.jpg",
       "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL44800712W",
-      "score": 4.5,
-      "votes": 6,
-      "interest": 94,
-      "language": [
-        "por",
-        "eng"
-      ],
+      "url": "https://openlibrary.org/works/OL45870364W",
+      "score": 0,
+      "votes": 0,
+      "interest": 101,
+      "language": [],
       "subjects": [
-        "Thriller",
-        "Mystery",
-        "Fiction",
-        "Mystery Thriller",
-        "Suspense",
-        "Psychological Thriller",
-        "Crime",
-        "Adult",
-        "Policial",
-        "FICTION / Thrillers / General"
+        "nyt:combined-print-and-e-book-fiction=2026-10-18",
+        "New York Times bestseller"
       ],
       "ebookAccess": "no_ebook",
       "editionCount": 2
@@ -126,9 +196,9 @@
       "image": "https://covers.openlibrary.org/b/id/15248921-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL44870937W",
-      "score": 4.25,
-      "votes": 4,
-      "interest": 62,
+      "score": 4.285714,
+      "votes": 7,
+      "interest": 86,
       "language": [
         "eng"
       ],
@@ -142,10 +212,73 @@
         "Adult",
         "Contemporary",
         "Romance",
-        "Fiction, thrillers, general"
+        "Fiction, thrillers, general",
+        "nyt:combined-print-and-e-book-fiction=2026-02-08",
+        "New York Times bestseller"
       ],
       "ebookAccess": "no_ebook",
       "editionCount": 1
+    },
+    {
+      "id": "book:/works/OL45106192W",
+      "title": "Game On",
+      "author": "Navessa Allen",
+      "year": 2026,
+      "image": "https://covers.openlibrary.org/b/id/15235861-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL45106192W",
+      "score": 4.625,
+      "votes": 8,
+      "interest": 72,
+      "language": [
+        "eng"
+      ],
+      "subjects": [
+        "Dark Romance",
+        "Romance",
+        "Enemies To Lovers",
+        "Spicy",
+        "Dark",
+        "Smut",
+        "Contemporary",
+        "Fiction",
+        "Enemies-to-lovers",
+        "Forced proximity",
+        "Rom-com",
+        "Morally gray MMC",
+        "Black cat FMC",
+        "Blackmail"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 2
+    },
+    {
+      "id": "book:/works/OL44344307W",
+      "title": "A Parade of Horribles",
+      "author": "Matt Dinniman",
+      "year": 2026,
+      "image": "https://covers.openlibrary.org/b/id/15769650-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL44344307W",
+      "score": 4.5,
+      "votes": 2,
+      "interest": 61,
+      "language": [
+        "eng"
+      ],
+      "subjects": [
+        "series:Dungeon Crawler Carl",
+        "form:novel",
+        "genre:LitRPG",
+        "genre:science fantasy",
+        "universe:Dungeon Crawler Carl",
+        "LitRPG",
+        "Fiction, science fiction, action & adventure",
+        "nyt:combined-print-and-e-book-fiction=2026-05-31",
+        "New York Times bestseller"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 5
     },
     {
       "id": "book:/works/OL45346035W",
@@ -176,30 +309,26 @@
       "editionCount": 1
     },
     {
-      "id": "book:/works/OL44344307W",
-      "title": "A Parade of Horribles",
-      "author": "Matt Dinniman",
+      "id": "book:/works/OL44829733W",
+      "title": "Half His Age",
+      "author": "Jennette McCurdy",
       "year": 2026,
-      "image": "https://covers.openlibrary.org/b/id/15769650-M.jpg",
+      "image": "https://covers.openlibrary.org/b/id/15166163-M.jpg",
       "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL44344307W",
-      "score": 4.5,
-      "votes": 2,
-      "interest": 53,
+      "url": "https://openlibrary.org/works/OL44829733W",
+      "score": 3.875,
+      "votes": 8,
+      "interest": 50,
       "language": [
-        "eng"
+        "eng",
+        "dut"
       ],
       "subjects": [
-        "series:Dungeon Crawler Carl",
-        "form:novel",
-        "genre:LitRPG",
-        "genre:science fantasy",
-        "universe:Dungeon Crawler Carl",
-        "LitRPG",
-        "Fiction, science fiction, action & adventure"
+        "nyt:combined-print-and-e-book-fiction=2026-02-08",
+        "New York Times bestseller"
       ],
       "ebookAccess": "no_ebook",
-      "editionCount": 5
+      "editionCount": 3
     },
     {
       "id": "book:/works/OL45033863W",
@@ -260,37 +389,26 @@
       "editionCount": 2
     },
     {
-      "id": "book:/works/OL45106192W",
-      "title": "Game On",
-      "author": "Navessa Allen",
+      "id": "book:/works/OL44679187W",
+      "title": "The Things We Never Say",
+      "author": "Elizabeth Strout",
       "year": 2026,
-      "image": "https://covers.openlibrary.org/b/id/15235861-M.jpg",
+      "image": "https://covers.openlibrary.org/b/id/15284917-M.jpg",
       "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL45106192W",
+      "url": "https://openlibrary.org/works/OL44679187W",
       "score": 4.5,
-      "votes": 4,
-      "interest": 39,
+      "votes": 2,
+      "interest": 40,
       "language": [
-        "eng"
+        "eng",
+        "ita"
       ],
       "subjects": [
-        "Dark Romance",
-        "Romance",
-        "Enemies To Lovers",
-        "Spicy",
-        "Dark",
-        "Smut",
-        "Contemporary",
-        "Fiction",
-        "Enemies-to-lovers",
-        "Forced proximity",
-        "Rom-com",
-        "Morally gray MMC",
-        "Black cat FMC",
-        "Blackmail"
+        "nyt:combined-print-and-e-book-fiction=2026-05-24",
+        "New York Times bestseller"
       ],
       "ebookAccess": "no_ebook",
-      "editionCount": 2
+      "editionCount": 3
     },
     {
       "id": "book:/works/OL45106187W",
@@ -322,6 +440,57 @@
       "editionCount": 2
     },
     {
+      "id": "book:/works/OL45731445W",
+      "title": "Fallen Rook",
+      "author": "L.J. Shen",
+      "year": 2026,
+      "image": "https://covers.openlibrary.org/b/id/15236130-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL45731445W",
+      "score": 0,
+      "votes": 0,
+      "interest": 32,
+      "language": [
+        "eng"
+      ],
+      "subjects": [
+        "Dark Romance",
+        "M M Romance",
+        "Romance",
+        "Dark",
+        "Mafia Romance",
+        "Enemies To Lovers",
+        "LGBT",
+        "Smut",
+        "Queer",
+        "LGBTQ+",
+        "Series:Society-of-Villains",
+        "nyt:combined-print-and-e-book-fiction=2026-10-11",
+        "New York Times bestseller"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 1
+    },
+    {
+      "id": "book:/works/OL45987618W",
+      "title": "Fruit Fly",
+      "author": "Josh Silver",
+      "year": 2026,
+      "image": "https://covers.openlibrary.org/b/id/15286510-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL45987618W",
+      "score": 4.5,
+      "votes": 2,
+      "interest": 32,
+      "language": [],
+      "subjects": [
+        "nyt:trade-fiction-paperback=2026-10-11",
+        "New York Times bestseller"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 3
+    },
+    {
       "id": "book:/works/OL44660267W",
       "title": "Platform Decay",
       "author": "Martha Wells",
@@ -339,10 +508,117 @@
         "The Murderbot Diaries",
         "science fiction",
         "Robots",
-        "Artificial intelligence"
+        "Artificial intelligence",
+        "nyt:combined-print-and-e-book-fiction=2026-05-24",
+        "New York Times bestseller"
       ],
       "ebookAccess": "no_ebook",
       "editionCount": 3
+    },
+    {
+      "id": "book:/works/OL45101987W",
+      "title": "Rites of the Starling",
+      "author": "Devney Perry",
+      "year": 2026,
+      "image": "https://covers.openlibrary.org/b/id/15239383-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL45101987W",
+      "score": 5,
+      "votes": 1,
+      "interest": 27,
+      "language": [
+        "eng",
+        "dut"
+      ],
+      "subjects": [
+        "Fantasy",
+        "Romantasy",
+        "Romance",
+        "Fantasy Romance",
+        "Fiction",
+        "Adult",
+        "Magic",
+        "Science Fiction Fantasy",
+        "Series:Shield-of-Sparrows",
+        "nyt:combined-print-and-e-book-fiction=2026-04-26",
+        "New York Times bestseller"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 2
+    },
+    {
+      "id": "book:/works/OL45669316W",
+      "title": "In Her Own League",
+      "author": "Liz Tomforde",
+      "year": 2026,
+      "image": "https://covers.openlibrary.org/b/id/15231721-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL45669316W",
+      "score": 0,
+      "votes": 0,
+      "interest": 27,
+      "language": [],
+      "subjects": [
+        "nyt:combined-print-and-e-book-fiction=2026-03-22",
+        "New York Times bestseller"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 3
+    },
+    {
+      "id": "book:/works/OL44983777W",
+      "title": "It's Not Her",
+      "author": "Mary Kubica",
+      "year": 2026,
+      "image": "https://covers.openlibrary.org/b/id/15175031-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL44983777W",
+      "score": 3.3333333,
+      "votes": 3,
+      "interest": 25,
+      "language": [
+        "eng"
+      ],
+      "subjects": [
+        "Fiction",
+        "Thriller",
+        "Domestic Thriller",
+        "psychological thriller",
+        "suspense thriller",
+        "Mystery",
+        "Mystery Thriller",
+        "Suspense",
+        "Crime",
+        "Adult",
+        "nyt:combined-print-and-e-book-fiction=2026-02-22",
+        "New York Times bestseller"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 2
+    },
+    {
+      "id": "book:/works/OL44660264W",
+      "title": "Operation Bounce House",
+      "author": "Matt Dinniman",
+      "year": 2026,
+      "image": "https://covers.openlibrary.org/b/id/15260319-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL44660264W",
+      "score": 3.5,
+      "votes": 2,
+      "interest": 24,
+      "language": [
+        "eng",
+        "ger"
+      ],
+      "subjects": [
+        "form:novel",
+        "genre:science fiction",
+        "nyt:combined-print-and-e-book-fiction=2026-03-01",
+        "New York Times bestseller"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 4
     },
     {
       "id": "book:/works/OL45607440W",
@@ -511,57 +787,6 @@
       "editionCount": 3
     },
     {
-      "id": "book:/works/OL45101987W",
-      "title": "Rites of the Starling",
-      "author": "Devney Perry",
-      "year": 2026,
-      "image": "https://covers.openlibrary.org/b/id/15239383-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL45101987W",
-      "score": 5,
-      "votes": 1,
-      "interest": 12,
-      "language": [
-        "dut",
-        "eng"
-      ],
-      "subjects": [
-        "Fantasy",
-        "Romantasy",
-        "Romance",
-        "Fantasy Romance",
-        "Fiction",
-        "Adult",
-        "Magic",
-        "Science Fiction Fantasy",
-        "Series:Shield-of-Sparrows"
-      ],
-      "ebookAccess": "no_ebook",
-      "editionCount": 2
-    },
-    {
-      "id": "book:/works/OL44660264W",
-      "title": "Operation Bounce House",
-      "author": "Matt Dinniman",
-      "year": 2026,
-      "image": "https://covers.openlibrary.org/b/id/15260319-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL44660264W",
-      "score": 4,
-      "votes": 1,
-      "interest": 11,
-      "language": [
-        "ger",
-        "eng"
-      ],
-      "subjects": [
-        "form:novel",
-        "genre:science fiction"
-      ],
-      "ebookAccess": "no_ebook",
-      "editionCount": 4
-    },
-    {
       "id": "book:/works/OL43955395W",
       "title": "You Did Nothing Wrong",
       "author": "C. G. Drews",
@@ -648,35 +873,6 @@
       ],
       "ebookAccess": "no_ebook",
       "editionCount": 1
-    },
-    {
-      "id": "book:/works/OL44983777W",
-      "title": "It's Not Her",
-      "author": "Mary Kubica",
-      "year": 2026,
-      "image": "https://covers.openlibrary.org/b/id/15175031-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL44983777W",
-      "score": 5,
-      "votes": 1,
-      "interest": 7,
-      "language": [
-        "eng"
-      ],
-      "subjects": [
-        "Fiction",
-        "Thriller",
-        "Domestic Thriller",
-        "psychological thriller",
-        "suspense thriller",
-        "Mystery",
-        "Mystery Thriller",
-        "Suspense",
-        "Crime",
-        "Adult"
-      ],
-      "ebookAccess": "no_ebook",
-      "editionCount": 2
     },
     {
       "id": "book:/works/OL44869505W",
@@ -1091,13 +1287,13 @@
       "image": "https://covers.openlibrary.org/b/id/14826089-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL41943074W",
-      "score": 4.414634,
-      "votes": 41,
-      "interest": 1123,
+      "score": 4.42,
+      "votes": 50,
+      "interest": 1179,
       "language": [
-        "ger",
         "eng",
         "dut",
+        "ger",
         "spa"
       ],
       "subjects": [
@@ -1111,7 +1307,9 @@
         "Onyx Storm Rebecca Yarros",
         "Roman Empire",
         "Books",
-        "Rare books"
+        "Rare books",
+        "nyt:combined-print-and-e-book-fiction=2025-02-09",
+        "New York Times bestseller"
       ],
       "ebookAccess": "no_ebook",
       "editionCount": 13
@@ -1209,6 +1407,28 @@
       "editionCount": 6
     },
     {
+      "id": "book:/works/OL42393184W",
+      "title": "King of Envy",
+      "author": "Ana Huang",
+      "year": 2025,
+      "image": "https://covers.openlibrary.org/b/id/15129532-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL42393184W",
+      "score": 3.857143,
+      "votes": 7,
+      "interest": 522,
+      "language": [
+        "eng"
+      ],
+      "subjects": [
+        "Serie:Kings_of_Sin",
+        "nyt:combined-print-and-e-book-fiction=2025-05-18",
+        "New York Times bestseller"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 2
+    },
+    {
       "id": "book:/works/OL42406707W",
       "title": "Ward D",
       "author": "Freida McFadden",
@@ -1216,9 +1436,9 @@
       "image": "https://covers.openlibrary.org/b/id/15125127-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL42406707W",
-      "score": 3.625,
-      "votes": 8,
-      "interest": 396,
+      "score": 3.9,
+      "votes": 10,
+      "interest": 497,
       "language": [
         "eng"
       ],
@@ -1230,7 +1450,9 @@
         "Suspense",
         "Horror",
         "Psychological Thriller",
-        "Crime"
+        "Crime",
+        "nyt:combined-print-and-e-book-fiction=2025-03-23",
+        "New York Times bestseller"
       ],
       "ebookAccess": "no_ebook",
       "editionCount": 3
@@ -1245,13 +1467,13 @@
       "url": "https://openlibrary.org/works/OL42543873W",
       "score": 3.9,
       "votes": 10,
-      "interest": 340,
+      "interest": 351,
       "language": [
         "dut",
-        "fre",
-        "eng",
+        "por",
         "spa",
-        "por"
+        "fre",
+        "eng"
       ],
       "subjects": [
         "Fantasy",
@@ -1262,7 +1484,9 @@
         "Dark",
         "Adult",
         "Fantasy Romance",
-        "Enemies To Lovers"
+        "Enemies To Lovers",
+        "nyt:combined-print-and-e-book-fiction=2025-10-12",
+        "New York Times bestseller"
       ],
       "ebookAccess": "no_ebook",
       "editionCount": 10
@@ -1275,9 +1499,9 @@
       "image": "https://covers.openlibrary.org/b/id/15093928-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL42544936W",
-      "score": 4.3333335,
-      "votes": 12,
-      "interest": 235,
+      "score": 4.3125,
+      "votes": 16,
+      "interest": 275,
       "language": [
         "eng"
       ],
@@ -1301,6 +1525,52 @@
       "editionCount": 3
     },
     {
+      "id": "book:/works/OL42413995W",
+      "title": "Deep End",
+      "author": "Ali Hazelwood",
+      "year": 2025,
+      "image": "https://covers.openlibrary.org/b/id/15774334-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL42413995W",
+      "score": 3.8,
+      "votes": 5,
+      "interest": 244,
+      "language": [
+        "eng",
+        "dut"
+      ],
+      "subjects": [
+        "American literature",
+        "nyt:combined-print-and-e-book-fiction=2025-02-23",
+        "New York Times bestseller"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 6
+    },
+    {
+      "id": "book:/works/OL42429981W",
+      "title": "Not Quite Dead Yet",
+      "author": "Holly Jackson",
+      "year": 2025,
+      "image": "https://covers.openlibrary.org/b/id/15138943-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL42429981W",
+      "score": 4.5,
+      "votes": 4,
+      "interest": 239,
+      "language": [
+        "eng",
+        "dut",
+        "ger"
+      ],
+      "subjects": [
+        "nyt:combined-print-and-e-book-fiction=2025-08-10",
+        "New York Times bestseller"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 7
+    },
+    {
       "id": "book:/works/OL42542598W",
       "title": "The Secret of Secrets",
       "author": "Dan Brown",
@@ -1310,41 +1580,24 @@
       "url": "https://openlibrary.org/works/OL42542598W",
       "score": 4.5,
       "votes": 6,
-      "interest": 199,
+      "interest": 236,
       "language": [
         "eng",
-        "spa",
         "dut",
-        "ger"
+        "ger",
+        "spa"
       ],
       "subjects": [
         "Crime, fiction",
         "Mysticism in literature",
         "Thrillers",
-        "Fiction, thrillers, general"
+        "Fiction, thrillers, general",
+        "nyt:combined-print-and-e-book-fiction=2025-09-28",
+        "New York Times bestseller",
+        "New York Times reviewed"
       ],
       "ebookAccess": "no_ebook",
       "editionCount": 8
-    },
-    {
-      "id": "book:/works/OL42425168W",
-      "title": "Wings of Starlight",
-      "author": "Allison Saft",
-      "year": 2025,
-      "image": "https://covers.openlibrary.org/b/id/14853109-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL42425168W",
-      "score": 5,
-      "votes": 4,
-      "interest": 181,
-      "language": [
-        "eng"
-      ],
-      "subjects": [
-        "Children's fiction"
-      ],
-      "ebookAccess": "no_ebook",
-      "editionCount": 3
     },
     {
       "id": "book:/works/OL42401589W",
@@ -1354,9 +1607,9 @@
       "image": "https://covers.openlibrary.org/b/id/15091484-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL42401589W",
-      "score": 4.3333335,
-      "votes": 6,
-      "interest": 176,
+      "score": 3.8,
+      "votes": 10,
+      "interest": 231,
       "language": [
         "eng"
       ],
@@ -1368,10 +1621,87 @@
         "Fiction",
         "Suspense",
         "Psychological Thriller",
-        "Horror"
+        "Horror",
+        "nyt:combined-print-and-e-book-fiction=2025-05-25",
+        "New York Times bestseller"
       ],
       "ebookAccess": "no_ebook",
       "editionCount": 2
+    },
+    {
+      "id": "book:/works/OL42425168W",
+      "title": "Wings of Starlight",
+      "author": "Allison Saft",
+      "year": 2025,
+      "image": "https://covers.openlibrary.org/b/id/14853109-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL42425168W",
+      "score": 5,
+      "votes": 4,
+      "interest": 189,
+      "language": [
+        "eng"
+      ],
+      "subjects": [
+        "Children's fiction",
+        "nyt:young-adult-hardcover=2025-02-23",
+        "New York Times bestseller"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 3
+    },
+    {
+      "id": "book:/works/OL45588270W",
+      "title": "Kiss the Villain",
+      "author": "Rina Kent",
+      "year": 2025,
+      "image": "https://covers.openlibrary.org/b/id/15228415-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL45588270W",
+      "score": 4.714286,
+      "votes": 7,
+      "interest": 133,
+      "language": [
+        "eng"
+      ],
+      "subjects": [
+        "Dark Romance",
+        "M M Romance",
+        "Romance",
+        "Dark",
+        "Enemies To Lovers",
+        "College",
+        "LGBT",
+        "Contemporary",
+        "BDSM",
+        "asexual",
+        "LGBTQ+",
+        "nyt:combined-print-and-e-book-fiction=2025-09-14",
+        "New York Times bestseller"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 4
+    },
+    {
+      "id": "book:/works/OL44220759W",
+      "title": "The Intruder",
+      "author": "Freida McFadden",
+      "year": 2025,
+      "image": "https://covers.openlibrary.org/b/id/15130686-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL44220759W",
+      "score": 3.7777777,
+      "votes": 9,
+      "interest": 128,
+      "language": [
+        "eng"
+      ],
+      "subjects": [
+        "nyt:combined-print-and-e-book-fiction=2025-10-26",
+        "New York Times bestseller"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 3
     },
     {
       "id": "book:/works/OL42424353W",
@@ -1402,6 +1732,29 @@
       "editionCount": 2
     },
     {
+      "id": "book:/works/OL42455033W",
+      "title": "Phantom",
+      "author": "H. D. Carlton",
+      "year": 2025,
+      "image": "https://covers.openlibrary.org/b/id/15170466-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL42455033W",
+      "score": 5,
+      "votes": 1,
+      "interest": 122,
+      "language": [
+        "eng"
+      ],
+      "subjects": [
+        "Fiction, romance, general",
+        "Fiction, thrillers, general",
+        "nyt:trade-fiction-paperback=2025-05-11",
+        "New York Times bestseller"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 5
+    },
+    {
       "id": "book:/works/OL42407991W",
       "title": "Dream Count",
       "author": "Chimamanda Ngozi Adichie · Chimamanda Ngozi Adichie",
@@ -1411,10 +1764,10 @@
       "url": "https://openlibrary.org/works/OL42407991W",
       "score": 3.4,
       "votes": 5,
-      "interest": 114,
+      "interest": 116,
       "language": [
-        "spa",
-        "eng"
+        "eng",
+        "spa"
       ],
       "subjects": [
         "Fiction",
@@ -1422,10 +1775,46 @@
         "Contemporary",
         "Historical Fiction",
         "Feminism",
-        "Novels"
+        "Novels",
+        "nyt:hardcover-fiction=2025-03-23",
+        "New York Times bestseller"
       ],
       "ebookAccess": "printdisabled",
       "editionCount": 6
+    },
+    {
+      "id": "book:/works/OL44071772W",
+      "title": "The Court of the Dead",
+      "author": "Rick Riordan · Mark Oshiro",
+      "year": 2025,
+      "image": "https://covers.openlibrary.org/b/id/15126005-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL44071772W",
+      "score": 4.6,
+      "votes": 5,
+      "interest": 104,
+      "language": [
+        "eng",
+        "pol"
+      ],
+      "subjects": [
+        "Fantasy",
+        "Mythology",
+        "Young Adult",
+        "Fiction",
+        "Greek Mythology",
+        "LGBT",
+        "Queer",
+        "Young Adult Fantasy",
+        "Adventure",
+        "Children's fiction",
+        "Romance",
+        "Series:The-Nico-di-Angelo-Adventures",
+        "nyt:childrens-middle-grade-hardcover=2025-10-12",
+        "New York Times bestseller"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 8
     },
     {
       "id": "book:/works/OL42417175W",
@@ -1456,59 +1845,6 @@
       "editionCount": 3
     },
     {
-      "id": "book:/works/OL44071772W",
-      "title": "The Court of the Dead",
-      "author": "Rick Riordan · Mark Oshiro",
-      "year": 2025,
-      "image": "https://covers.openlibrary.org/b/id/15126005-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL44071772W",
-      "score": 4.6,
-      "votes": 5,
-      "interest": 101,
-      "language": [
-        "eng",
-        "pol"
-      ],
-      "subjects": [
-        "Fantasy",
-        "Mythology",
-        "Young Adult",
-        "Fiction",
-        "Greek Mythology",
-        "LGBT",
-        "Queer",
-        "Young Adult Fantasy",
-        "Adventure",
-        "Children's fiction",
-        "Romance",
-        "Series:The-Nico-di-Angelo-Adventures"
-      ],
-      "ebookAccess": "no_ebook",
-      "editionCount": 8
-    },
-    {
-      "id": "book:/works/OL42455033W",
-      "title": "Phantom",
-      "author": "H. D. Carlton",
-      "year": 2025,
-      "image": "https://covers.openlibrary.org/b/id/15170466-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL42455033W",
-      "score": 5,
-      "votes": 1,
-      "interest": 98,
-      "language": [
-        "eng"
-      ],
-      "subjects": [
-        "Fiction, romance, general",
-        "Fiction, thrillers, general"
-      ],
-      "ebookAccess": "no_ebook",
-      "editionCount": 5
-    },
-    {
       "id": "book:/works/OL42414694W",
       "title": "The Correspondent",
       "author": "Virginia Evans",
@@ -1516,9 +1852,9 @@
       "image": "https://covers.openlibrary.org/b/id/15777025-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL42414694W",
-      "score": 4,
-      "votes": 4,
-      "interest": 88,
+      "score": 4.2,
+      "votes": 5,
+      "interest": 94,
       "language": [
         "eng",
         "spa"
@@ -1531,7 +1867,9 @@
         "Books About Books",
         "Adult",
         "Grief",
-        "Adult fiction"
+        "Adult fiction",
+        "nyt:hardcover-fiction=2025-10-05",
+        "New York Times bestseller"
       ],
       "ebookAccess": "no_ebook",
       "editionCount": 6
@@ -1819,12 +2157,12 @@
       "url": "https://openlibrary.org/works/OL38128674W",
       "score": 4.148148,
       "votes": 54,
-      "interest": 2045,
+      "interest": 2082,
       "language": [
         "eng",
         "ind",
-        "spa",
-        "por"
+        "por",
+        "spa"
       ],
       "subjects": [
         "romance",
@@ -1955,6 +2293,30 @@
       "editionCount": 10
     },
     {
+      "id": "book:/works/OL37830129W",
+      "title": "Striker",
+      "author": "Ana Huang",
+      "year": 2024,
+      "image": "https://covers.openlibrary.org/b/id/15244291-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL37830129W",
+      "score": 4.4444447,
+      "votes": 9,
+      "interest": 430,
+      "language": [
+        "eng",
+        "ger",
+        "spa"
+      ],
+      "subjects": [
+        "Serie:Gods_of_the_Game",
+        "nyt:combined-print-and-e-book-fiction=2024-11-10",
+        "New York Times bestseller"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 9
+    },
+    {
       "id": "book:/works/OL37889158W",
       "title": "The Boyfriend",
       "author": "Freida McFadden",
@@ -1962,9 +2324,9 @@
       "image": "https://covers.openlibrary.org/b/id/14820506-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL37889158W",
-      "score": 4.3333335,
-      "votes": 9,
-      "interest": 382,
+      "score": 4.3,
+      "votes": 10,
+      "interest": 424,
       "language": [
         "eng",
         "ger"
@@ -1977,7 +2339,9 @@
         "Fiction",
         "Suspense",
         "Romance",
-        "Psychological Thriller"
+        "Psychological Thriller",
+        "nyt:combined-print-and-e-book-fiction=2024-10-20",
+        "New York Times bestseller"
       ],
       "ebookAccess": "printdisabled",
       "editionCount": 5
@@ -2263,6 +2627,31 @@
       "editionCount": 3
     },
     {
+      "id": "book:/works/OL39663865W",
+      "title": "Quicksilver",
+      "author": "Callie Hart",
+      "year": 2024,
+      "image": "https://covers.openlibrary.org/b/id/15227615-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL39663865W",
+      "score": 4.3333335,
+      "votes": 15,
+      "interest": 151,
+      "language": [
+        "eng",
+        "dut"
+      ],
+      "subjects": [
+        "Fantasy",
+        "Alternate Worlds",
+        "series:Fae & Alchemy",
+        "nyt:combined-print-and-e-book-fiction=2024-12-22",
+        "New York Times bestseller"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 8
+    },
+    {
       "id": "book:/works/OL36506504W",
       "title": "James",
       "author": "Percival L. Everett",
@@ -2305,20 +2694,53 @@
       "url": "https://openlibrary.org/works/OL37949460W",
       "score": 3.3333333,
       "votes": 12,
-      "interest": 128,
+      "interest": 134,
       "language": [
-        "spa",
-        "eng"
+        "eng",
+        "spa"
       ],
       "subjects": [
         "Fiction",
         "Literary Fiction",
         "Grief",
         "Brotherhood",
-        "Fiction, family life, siblings"
+        "Fiction, family life, siblings",
+        "nyt:combined-print-and-e-book-fiction=2024-10-13",
+        "New York Times bestseller"
       ],
       "ebookAccess": "no_ebook",
       "editionCount": 8
+    },
+    {
+      "id": "book:/works/OL37613492W",
+      "title": "Don't Let the Forest In",
+      "author": "C. G. Drews",
+      "year": 2024,
+      "image": "https://covers.openlibrary.org/b/id/15235909-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL37613492W",
+      "score": 4.285714,
+      "votes": 7,
+      "interest": 131,
+      "language": [
+        "eng"
+      ],
+      "subjects": [
+        "Horror",
+        "Fantasy",
+        "Young Adult",
+        "LGBT",
+        "Queer",
+        "Gothic",
+        "Mystery",
+        "Fiction",
+        "Romance",
+        "LGBTQ+",
+        "nyt:young-adult-hardcover=2024-11-17",
+        "New York Times bestseller"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 5
     },
     {
       "id": "book:/works/OL37588709W",
@@ -2523,35 +2945,6 @@
       ],
       "ebookAccess": "no_ebook",
       "editionCount": 9
-    },
-    {
-      "id": "book:/works/OL37613492W",
-      "title": "Don't Let the Forest In",
-      "author": "C. G. Drews",
-      "year": 2024,
-      "image": "https://covers.openlibrary.org/b/id/15235909-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL37613492W",
-      "score": 4.6666665,
-      "votes": 3,
-      "interest": 106,
-      "language": [
-        "eng"
-      ],
-      "subjects": [
-        "Horror",
-        "Fantasy",
-        "Young Adult",
-        "LGBT",
-        "Queer",
-        "Gothic",
-        "Mystery",
-        "Fiction",
-        "Romance",
-        "LGBTQ+"
-      ],
-      "ebookAccess": "no_ebook",
-      "editionCount": 5
     },
     {
       "id": "book:/works/OL29226517W",
@@ -2789,6 +3182,60 @@
       "editionCount": 9
     },
     {
+      "id": "book:/works/OL37983939W",
+      "title": "God of Fury",
+      "author": "Rina Kent",
+      "year": 2023,
+      "image": "https://covers.openlibrary.org/b/id/15235900-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL37983939W",
+      "score": 4.48,
+      "votes": 25,
+      "interest": 733,
+      "language": [
+        "eng"
+      ],
+      "subjects": [
+        "nyt:combined-print-and-e-book-fiction=2025-03-16",
+        "New York Times bestseller"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 5
+    },
+    {
+      "id": "book:/works/OL38077499W",
+      "title": "Insatiable",
+      "author": "Leigh Rivers",
+      "year": 2023,
+      "image": "https://covers.openlibrary.org/b/id/15251574-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL38077499W",
+      "score": 4.4615383,
+      "votes": 13,
+      "interest": 668,
+      "language": [
+        "eng"
+      ],
+      "subjects": [
+        "dark romance",
+        "bully",
+        "rich hero",
+        "angst",
+        "enemies to lovers",
+        "secret relationship",
+        "tortured hero",
+        "dual pov",
+        "Romance",
+        "Dark",
+        "Second Chance",
+        "Spicy",
+        "Fantasy",
+        "Smut"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 2
+    },
+    {
       "id": "book:/works/OL34955908W",
       "title": "Wildfire",
       "author": "Hannah Grace",
@@ -2832,11 +3279,11 @@
       "url": "https://openlibrary.org/works/OL34025404W",
       "score": 4.5384617,
       "votes": 13,
-      "interest": 601,
+      "interest": 609,
       "language": [
+        "por",
         "pol",
         "ger",
-        "por",
         "spa",
         "eng"
       ],
@@ -2849,7 +3296,7 @@
         "Adventure and adventurers, fiction"
       ],
       "ebookAccess": "printdisabled",
-      "editionCount": 17
+      "editionCount": 18
     },
     {
       "id": "book:/works/OL27172270W",
@@ -2982,6 +3429,32 @@
       "editionCount": 14
     },
     {
+      "id": "book:/works/OL34490931W",
+      "title": "No Brainer",
+      "author": "Jeff Kinney",
+      "year": 2023,
+      "image": "https://covers.openlibrary.org/b/id/13442265-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL34490931W",
+      "score": 4.0869565,
+      "votes": 23,
+      "interest": 440,
+      "language": [
+        "eng",
+        "pol",
+        "spa"
+      ],
+      "subjects": [
+        "Children's fiction",
+        "Enjoying",
+        "funny",
+        "Silly",
+        "Juvenile fiction"
+      ],
+      "ebookAccess": "printdisabled",
+      "editionCount": 18
+    },
+    {
       "id": "book:/works/OL38035515W",
       "title": "Inside Job",
       "author": "Alexis Knightly",
@@ -3000,32 +3473,6 @@
       ],
       "ebookAccess": "no_ebook",
       "editionCount": 1
-    },
-    {
-      "id": "book:/works/OL34490931W",
-      "title": "No Brainer",
-      "author": "Jeff Kinney",
-      "year": 2023,
-      "image": "https://covers.openlibrary.org/b/id/13442265-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL34490931W",
-      "score": 4.0869565,
-      "votes": 23,
-      "interest": 436,
-      "language": [
-        "pol",
-        "spa",
-        "eng"
-      ],
-      "subjects": [
-        "Children's fiction",
-        "Enjoying",
-        "funny",
-        "Silly",
-        "Juvenile fiction"
-      ],
-      "ebookAccess": "printdisabled",
-      "editionCount": 18
     },
     {
       "id": "book:/works/OL34811234W",
@@ -3291,13 +3738,13 @@
       "url": "https://openlibrary.org/works/OL27733867W",
       "score": 4.023202,
       "votes": 431,
-      "interest": 19821,
+      "interest": 19822,
       "language": [
-        "fre",
         "por",
+        "ger",
         "spa",
-        "eng",
-        "ger"
+        "fre",
+        "eng"
       ],
       "subjects": [
         "Contemporary",
@@ -3328,7 +3775,7 @@
       "url": "https://openlibrary.org/works/OL27818823W",
       "score": 4.094972,
       "votes": 179,
-      "interest": 6086,
+      "interest": 6092,
       "language": [
         "eng",
         "spa"
@@ -3574,9 +4021,9 @@
       "image": "https://covers.openlibrary.org/b/id/13291765-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL28181491W",
-      "score": 3.72,
-      "votes": 25,
-      "interest": 1067,
+      "score": 3.6666667,
+      "votes": 33,
+      "interest": 1170,
       "language": [
         "eng",
         "spa"
@@ -3592,7 +4039,9 @@
         "Erotica",
         "Fiction",
         "Audiobook",
-        "Fiction, romance, general"
+        "Fiction, romance, general",
+        "nyt:trade-fiction-paperback=2024-11-17",
+        "New York Times bestseller"
       ],
       "ebookAccess": "printdisabled",
       "editionCount": 9
@@ -3866,9 +4315,9 @@
       "image": "https://covers.openlibrary.org/b/id/13316210-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL26348345W",
-      "score": 4.5,
-      "votes": 30,
-      "interest": 541,
+      "score": 4.516129,
+      "votes": 31,
+      "interest": 549,
       "language": [
         "eng"
       ],
@@ -4044,12 +4493,12 @@
       "url": "https://openlibrary.org/works/OL24390422W",
       "score": 3.8055556,
       "votes": 324,
-      "interest": 15924,
+      "interest": 15937,
       "language": [
         "eng",
-        "spa",
         "fre",
-        "por"
+        "por",
+        "spa"
       ],
       "subjects": [
         "Fiction, romance, multicultural & interracial",
@@ -4184,9 +4633,9 @@
       "image": "https://covers.openlibrary.org/b/id/14614757-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL27297240W",
-      "score": 3.8055556,
-      "votes": 144,
-      "interest": 4633,
+      "score": 3.80137,
+      "votes": 146,
+      "interest": 4664,
       "language": [
         "eng",
         "spa"
@@ -4253,7 +4702,7 @@
       "url": "https://openlibrary.org/works/OL26345722W",
       "score": 3.9333334,
       "votes": 60,
-      "interest": 2303,
+      "interest": 2323,
       "language": [
         "eng"
       ],
@@ -4322,16 +4771,16 @@
       "url": "https://openlibrary.org/works/OL21745884W",
       "score": 4.548837,
       "votes": 215,
-      "interest": 1695,
+      "interest": 1698,
       "language": [
-        "chi",
-        "fre",
+        "dut",
         "por",
         "pol",
+        "ger",
         "kor",
-        "rum",
         "spa",
-        "dut"
+        "fin",
+        "rum"
       ],
       "subjects": [
         "hard science-fiction",
@@ -4607,6 +5056,39 @@
       "editionCount": 5
     },
     {
+      "id": "book:/works/OL25088743W",
+      "title": "Her Soul to Take",
+      "author": "Harley Laroux",
+      "year": 2021,
+      "image": "https://covers.openlibrary.org/b/id/11968055-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL25088743W",
+      "score": 4.5454545,
+      "votes": 11,
+      "interest": 602,
+      "language": [
+        "eng"
+      ],
+      "subjects": [
+        "Dark Romance",
+        "Fantasy",
+        "Dark",
+        "Paranormal",
+        "Paranormal Romance",
+        "Smut",
+        "Horror",
+        "Demons",
+        "Adult",
+        "Fantasy Romance",
+        "Series:Souls-Trilogy",
+        "angst",
+        "bondage",
+        "dual pov"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 5
+    },
+    {
       "id": "book:/works/OL28959223W",
       "title": "Heartstopper, Volume Five",
       "author": "Alice Oseman",
@@ -4771,6 +5253,40 @@
       "editionCount": 1
     },
     {
+      "id": "book:/works/OL28952677W",
+      "title": "Icebreaker",
+      "author": "Hannah Grace",
+      "year": 2020,
+      "image": "https://covers.openlibrary.org/b/id/13180728-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL28952677W",
+      "score": 3.9148936,
+      "votes": 188,
+      "interest": 10411,
+      "language": [
+        "eng",
+        "spa"
+      ],
+      "subjects": [
+        "Figure skating",
+        "Hockey",
+        "Romance",
+        "enemies to lovers",
+        "rivals to lovers",
+        "second chance romance",
+        "coming-of-age",
+        "perseverance",
+        "Dreams",
+        "Sports",
+        "Young Adult",
+        "Friendship",
+        "Love",
+        "Family"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 17
+    },
+    {
       "id": "book:/works/OL21084352W",
       "title": "Good Girl, Bad Blood",
       "author": "Holly Jackson",
@@ -4812,16 +5328,16 @@
       "url": "https://openlibrary.org/works/OL20716197W",
       "score": 4.2,
       "votes": 50,
-      "interest": 1845,
+      "interest": 1868,
       "language": [
-        "dut",
-        "rum",
-        "ger",
-        "eng",
-        "spa",
-        "cat",
         "heb",
-        "tur"
+        "por",
+        "dut",
+        "ger",
+        "spa",
+        "rum",
+        "tur",
+        "eng"
       ],
       "subjects": [
         "Snow",
@@ -4840,7 +5356,7 @@
         "Television programs"
       ],
       "ebookAccess": "printdisabled",
-      "editionCount": 34
+      "editionCount": 35
     },
     {
       "id": "book:/works/OL21692056W",
@@ -4882,10 +5398,10 @@
       "url": "https://openlibrary.org/works/OL24633409W",
       "score": 4.2413793,
       "votes": 29,
-      "interest": 1644,
+      "interest": 1645,
       "language": [
-        "dut",
-        "eng"
+        "eng",
+        "dut"
       ],
       "subjects": [
         "Contemporary Romance",
@@ -4942,11 +5458,12 @@
       "image": "https://covers.openlibrary.org/b/id/9946539-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL20781257W",
-      "score": 4.181818,
-      "votes": 33,
-      "interest": 930,
+      "score": 4.142857,
+      "votes": 35,
+      "interest": 940,
       "language": [
-        "eng"
+        "eng",
+        "fre"
       ],
       "subjects": [
         "Young adult fiction, vampires",
@@ -5287,6 +5804,32 @@
       "editionCount": 21
     },
     {
+      "id": "book:/works/OL24593432W",
+      "title": "Dungeon Crawler Carl",
+      "author": "Matt Dinniman",
+      "year": 2020,
+      "image": "https://covers.openlibrary.org/b/id/15143022-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL24593432W",
+      "score": 4.740741,
+      "votes": 27,
+      "interest": 456,
+      "language": [
+        "eng",
+        "ger",
+        "cze"
+      ],
+      "subjects": [
+        "series:Dungeon Crawler Carl",
+        "genre:LitRPG",
+        "genre:science fantasy",
+        "nyt:combined-print-and-e-book-fiction=2026-01-18",
+        "New York Times bestseller"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 14
+    },
+    {
       "id": "book:/works/OL20742637W",
       "title": "Guest List",
       "author": "Lucy Foley · Victoria Horrillo Ledesma",
@@ -5383,6 +5926,56 @@
       ],
       "ebookAccess": "printdisabled",
       "editionCount": 16
+    },
+    {
+      "id": "book:/works/OL35744585W",
+      "title": "Den of Vipers",
+      "author": "K. A. Knight",
+      "year": 2020,
+      "image": "https://covers.openlibrary.org/b/id/15115000-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL35744585W",
+      "score": 3.5454545,
+      "votes": 11,
+      "interest": 406,
+      "language": [
+        "eng"
+      ],
+      "subjects": [
+        "nyt:trade-fiction-paperback=2025-04-27",
+        "New York Times bestseller"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 2
+    },
+    {
+      "id": "book:/works/OL24315820W",
+      "title": "The Perfect Marriage",
+      "author": "Jeneva Rose",
+      "year": 2020,
+      "image": "https://covers.openlibrary.org/b/id/10833503-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL24315820W",
+      "score": 3.5,
+      "votes": 14,
+      "interest": 392,
+      "language": [
+        "eng"
+      ],
+      "subjects": [
+        "Thriller",
+        "Mystery",
+        "Mystery Thriller",
+        "Fiction",
+        "Suspense",
+        "Crime",
+        "Psychological Thriller",
+        "Serie:Perfect",
+        "nyt:combined-print-and-e-book-fiction=2024-12-15",
+        "New York Times bestseller"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 7
     },
     {
       "id": "book:/works/OL22670634W",
@@ -5597,16 +6190,16 @@
       "image": "https://covers.openlibrary.org/b/id/10313767-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL20965973W",
-      "score": 4.0423727,
-      "votes": 118,
-      "interest": 2948,
+      "score": 4.0583334,
+      "votes": 120,
+      "interest": 2957,
       "language": [
-        "rum",
-        "ger",
-        "eng",
-        "fre",
         "swe",
+        "por",
+        "ger",
         "spa",
+        "rum",
+        "fre",
         "gre",
         "tur"
       ],
@@ -5641,12 +6234,12 @@
       "votes": 79,
       "interest": 1687,
       "language": [
-        "chi",
         "pol",
         "spa",
+        "baq",
+        "chi",
         "tur",
-        "eng",
-        "baq"
+        "eng"
       ],
       "subjects": [
         "Wrecking Ball (Diary of a Wimpy Kid Book 14)",
@@ -5674,7 +6267,7 @@
       "url": "https://openlibrary.org/works/OL25434351W",
       "score": 3.7777777,
       "votes": 27,
-      "interest": 1226,
+      "interest": 1230,
       "language": [
         "eng",
         "spa"
@@ -5689,7 +6282,9 @@
         "M M Romance",
         "Enemies To Lovers",
         "Contemporary",
-        "Queer"
+        "Queer",
+        "nyt:combined-print-and-e-book-fiction=2025-12-21",
+        "New York Times bestseller"
       ],
       "ebookAccess": "no_ebook",
       "editionCount": 8
@@ -5744,13 +6339,13 @@
       "url": "https://openlibrary.org/works/OL36090166W",
       "score": 4.142857,
       "votes": 21,
-      "interest": 1011,
+      "interest": 1015,
       "language": [
-        "pol",
         "heb",
-        "fre",
         "dut",
+        "pol",
         "spa",
+        "fre",
         "eng"
       ],
       "subjects": [
@@ -5765,7 +6360,9 @@
         "FICTION / Romance / Contemporary",
         "Mother-daughter relationship",
         "Teenage pregnancy",
-        "Family secrets"
+        "Family secrets",
+        "nyt:trade-fiction-paperback=2025-11-09",
+        "New York Times bestseller"
       ],
       "ebookAccess": "printdisabled",
       "editionCount": 11
@@ -6435,14 +7032,14 @@
       "url": "https://openlibrary.org/works/OL19096402W",
       "score": 4.021459,
       "votes": 233,
-      "interest": 6452,
+      "interest": 6461,
       "language": [
-        "fre",
         "por",
-        "rum",
-        "cat",
-        "spa",
         "est",
+        "ger",
+        "spa",
+        "rum",
+        "fre",
         "tur",
         "eng"
       ],
@@ -6475,12 +7072,12 @@
       "url": "https://openlibrary.org/works/OL17850410W",
       "score": 4,
       "votes": 188,
-      "interest": 6138,
+      "interest": 6145,
       "language": [
+        "eng",
         "heb",
         "dut",
-        "spa",
-        "eng"
+        "spa"
       ],
       "subjects": [
         "Fairies--Fiction.",
@@ -6546,15 +7143,15 @@
       "url": "https://openlibrary.org/works/OL20354498W",
       "score": 4.360215,
       "votes": 186,
-      "interest": 3586,
+      "interest": 3587,
       "language": [
-        "fre",
-        "pol",
-        "rus",
-        "cat",
-        "spa",
-        "ger",
+        "heb",
         "dut",
+        "pol",
+        "ger",
+        "srp",
+        "spa",
+        "fre",
         "eng"
       ],
       "subjects": [
@@ -6666,13 +7263,13 @@
       "url": "https://openlibrary.org/works/OL19747970W",
       "score": 3.840909,
       "votes": 44,
-      "interest": 1543,
+      "interest": 1544,
       "language": [
         "por",
         "pol",
-        "eng",
         "ger",
-        "ita"
+        "ita",
+        "eng"
       ],
       "subjects": [
         "Fiction",
@@ -7392,16 +7989,16 @@
       "url": "https://openlibrary.org/works/OL17332479W",
       "score": 4.5408163,
       "votes": 98,
-      "interest": 2610,
+      "interest": 2613,
       "language": [
-        "fre",
         "por",
-        "ukr",
-        "rus",
         "dut",
+        "pol",
+        "ger",
+        "fre",
         "tur",
         "eng",
-        "ger"
+        "ukr"
       ],
       "subjects": [
         "Young adult fiction",
@@ -7432,16 +8029,16 @@
       "url": "https://openlibrary.org/works/OL20019347W",
       "score": 3.7532468,
       "votes": 77,
-      "interest": 2464,
+      "interest": 2470,
       "language": [
-        "fre",
-        "jpn",
         "pol",
-        "spa",
-        "tur",
-        "eng",
         "ger",
-        "ita"
+        "jpn",
+        "spa",
+        "fre",
+        "ita",
+        "tur",
+        "eng"
       ],
       "subjects": [
         "Japanese fiction",
@@ -7551,14 +8148,14 @@
       "url": "https://openlibrary.org/works/OL17864836W",
       "score": 3.86,
       "votes": 50,
-      "interest": 1800,
+      "interest": 1818,
       "language": [
         "dut",
-        "eng",
-        "spa",
-        "tur",
         "pol",
-        "ita"
+        "spa",
+        "ita",
+        "tur",
+        "eng"
       ],
       "subjects": [
         "Romance literature",
@@ -8258,16 +8855,16 @@
       "url": "https://openlibrary.org/works/OL16444438W",
       "score": 4.1814346,
       "votes": 237,
-      "interest": 4797,
+      "interest": 4803,
       "language": [
         "swe",
-        "chi",
-        "fre",
         "por",
+        "dut",
+        "pol",
+        "may",
+        "ger",
         "jpn",
-        "rus",
-        "vie",
-        "pol"
+        "spa"
       ],
       "subjects": [
         "Cancer—Fiction",
@@ -8300,14 +8897,14 @@
       "votes": 188,
       "interest": 2646,
       "language": [
-        "chi",
-        "fre",
+        "heb",
         "por",
+        "dut",
         "pol",
+        "ger",
+        "spa",
         "vie",
-        "rus",
-        "cat",
-        "spa"
+        "fre"
       ],
       "subjects": [
         "Serie:The_Heroes_of_Olympus",
@@ -8338,16 +8935,16 @@
       "url": "https://openlibrary.org/works/OL15719630W",
       "score": 3.9956522,
       "votes": 230,
-      "interest": 2296,
+      "interest": 2298,
       "language": [
-        "dut",
-        "fre",
-        "eng",
-        "swe",
-        "spa",
-        "gre",
         "heb",
-        "tur"
+        "swe",
+        "dut",
+        "por",
+        "pol",
+        "ger",
+        "spa",
+        "fre"
       ],
       "subjects": [
         "New York Times bestseller",
@@ -8378,16 +8975,16 @@
       "url": "https://openlibrary.org/works/OL17603394W",
       "score": 4.470588,
       "votes": 136,
-      "interest": 1800,
+      "interest": 1801,
       "language": [
-        "chi",
-        "jpn",
-        "pol",
-        "spa",
+        "wel",
         "dut",
-        "tur",
-        "eng",
-        "wel"
+        "pol",
+        "jpn",
+        "spa",
+        "baq",
+        "chi",
+        "tur"
       ],
       "subjects": [
         "Motion pictures",
@@ -8418,16 +9015,16 @@
       "url": "https://openlibrary.org/works/OL16224122W",
       "score": 4.472973,
       "votes": 148,
-      "interest": 1757,
+      "interest": 1761,
       "language": [
-        "wel",
-        "ger",
-        "eng",
-        "ita",
-        "bul",
-        "cat",
         "heb",
-        "spa"
+        "wel",
+        "por",
+        "pol",
+        "ger",
+        "jpn",
+        "spa",
+        "baq"
       ],
       "subjects": [
         "New York Times bestseller",
@@ -8458,16 +9055,16 @@
       "url": "https://openlibrary.org/works/OL14908941W",
       "score": 3.8382838,
       "votes": 303,
-      "interest": 1734,
+      "interest": 1741,
       "language": [
-        "chi",
-        "fre",
+        "heb",
         "por",
+        "dut",
+        "ara",
         "pol",
-        "vie",
-        "rus",
-        "cat",
-        "spa"
+        "ger",
+        "spa",
+        "vie"
       ],
       "subjects": [
         "New York Times bestseller",
@@ -9254,14 +9851,14 @@
       "url": "https://openlibrary.org/works/OL20234863W",
       "score": 4.188172,
       "votes": 186,
-      "interest": 7554,
+      "interest": 7568,
       "language": [
-        "fre",
-        "eng",
+        "por",
         "ger",
         "spa",
+        "fre",
         "tur",
-        "por"
+        "eng"
       ],
       "subjects": [
         "Children's fiction",
@@ -9330,18 +9927,18 @@
       "image": "https://covers.openlibrary.org/b/id/12059372-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL82560W",
-      "score": 4.268041,
-      "votes": 388,
-      "interest": 5172,
+      "score": 4.267352,
+      "votes": 389,
+      "interest": 5204,
       "language": [
-        "nor",
-        "hun",
+        "por",
         "dut",
-        "eng",
-        "swe",
+        "hun",
+        "rum",
+        "nor",
+        "heb",
         "lit",
-        "vie",
-        "ara"
+        "glg"
       ],
       "subjects": [
         "foster homes",
@@ -9372,15 +9969,15 @@
       "url": "https://openlibrary.org/works/OL5819962W",
       "score": 4.2746477,
       "votes": 142,
-      "interest": 4752,
+      "interest": 4753,
       "language": [
+        "heb",
         "por",
-        "rus",
-        "cat",
         "spa",
         "tur",
         "eng",
-        "heb"
+        "cat",
+        "rus"
       ],
       "subjects": [
         "Beaches",
@@ -9402,6 +9999,42 @@
       "editionCount": 30
     },
     {
+      "id": "book:/works/OL42430111W",
+      "title": "The Deal",
+      "author": "Elle Kennedy",
+      "year": 2000,
+      "image": "https://covers.openlibrary.org/b/id/10201611-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL42430111W",
+      "score": 4.375,
+      "votes": 48,
+      "interest": 2175,
+      "language": [
+        "por",
+        "dut",
+        "pol",
+        "ger",
+        "spa",
+        "tur",
+        "eng"
+      ],
+      "subjects": [
+        "Romance",
+        "Sports Romance",
+        "New Adult",
+        "Sports",
+        "Contemporary",
+        "College",
+        "Contemporary Romance",
+        "Friends to Lovers",
+        "Fake dating",
+        "nyt:hardcover-fiction=2025-08-17",
+        "New York Times bestseller"
+      ],
+      "ebookAccess": "borrowable",
+      "editionCount": 16
+    },
+    {
       "id": "book:/works/OL76833W",
       "title": "Angels & Demons",
       "author": "Dan Brown",
@@ -9411,16 +10044,16 @@
       "url": "https://openlibrary.org/works/OL76833W",
       "score": 3.65625,
       "votes": 288,
-      "interest": 2013,
+      "interest": 2014,
       "language": [
-        "swe",
-        "lit",
-        "fre",
-        "pol",
-        "ger",
-        "slv",
+        "por",
         "dut",
-        "tur"
+        "hun",
+        "lit",
+        "glg",
+        "ger",
+        "srp",
+        "spa"
       ],
       "subjects": [
         "heparin",
@@ -9442,45 +10075,6 @@
       "editionCount": 171
     },
     {
-      "id": "book:/works/OL42430111W",
-      "title": "The Deal",
-      "author": "Elle Kennedy",
-      "year": 2000,
-      "image": "https://covers.openlibrary.org/b/id/10201611-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL42430111W",
-      "score": 4.3589745,
-      "votes": 39,
-      "interest": 1931,
-      "language": [
-        "spa",
-        "pol",
-        "por",
-        "tur",
-        "eng",
-        "dut",
-        "ger"
-      ],
-      "subjects": [
-        "College students",
-        "Fiction",
-        "Hockey players",
-        "Fake dating",
-        "Friends to lovers",
-        "Enemies to lovers",
-        "Hockey",
-        "Sports romance",
-        "Swoonworthy hero",
-        "Strong heroine",
-        "Humorous",
-        "Steamy",
-        "Slow burn",
-        "American literature"
-      ],
-      "ebookAccess": "borrowable",
-      "editionCount": 15
-    },
-    {
       "id": "book:/works/OL554620W",
       "title": "The Duke and I",
       "author": "Julia Quinn",
@@ -9492,10 +10086,10 @@
       "votes": 48,
       "interest": 1923,
       "language": [
-        "dut",
         "eng",
         "pol",
-        "chi"
+        "chi",
+        "dut"
       ],
       "subjects": [
         "Fiction",
@@ -9520,15 +10114,15 @@
       "url": "https://openlibrary.org/works/OL5819895W",
       "score": 3.7901235,
       "votes": 243,
-      "interest": 1668,
+      "interest": 1670,
       "language": [
-        "baq",
-        "ger",
-        "eng",
-        "fre",
-        "spa",
-        "cat",
         "por",
+        "pol",
+        "ger",
+        "spa",
+        "fre",
+        "ita",
+        "baq",
         "chi"
       ],
       "subjects": [
@@ -9596,13 +10190,13 @@
       "image": "https://covers.openlibrary.org/b/id/2241356-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL468658W",
-      "score": 4.22549,
-      "votes": 102,
-      "interest": 1283,
+      "score": 4.2211537,
+      "votes": 104,
+      "interest": 1285,
       "language": [
+        "ger",
         "spa",
         "ita",
-        "ger",
         "chi",
         "eng"
       ],
@@ -10213,13 +10807,13 @@
       "votes": 246,
       "interest": 3675,
       "language": [
-        "chi",
-        "fre",
         "por",
+        "ger",
         "spa",
+        "fre",
+        "chi",
         "tur",
-        "eng",
-        "ger"
+        "eng"
       ],
       "subjects": [
         "series:The Wheel of Time",
@@ -10250,16 +10844,16 @@
       "url": "https://openlibrary.org/works/OL46881W",
       "score": 4.1872144,
       "votes": 219,
-      "interest": 1880,
+      "interest": 1882,
       "language": [
-        "chi",
-        "fre",
-        "jpn",
+        "heb",
         "por",
-        "rus",
-        "spa",
         "dut",
-        "heb"
+        "ger",
+        "jpn",
+        "spa",
+        "ita",
+        "fre"
       ],
       "subjects": [
         "dichogamy",
@@ -10800,6 +11394,46 @@
       "editionCount": 11
     },
     {
+      "id": "book:/works/OL134383W",
+      "title": "Postmortem",
+      "author": "Patricia Cornwell",
+      "year": 1990,
+      "image": "https://covers.openlibrary.org/b/id/6897514-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL134383W",
+      "score": 3.857143,
+      "votes": 28,
+      "interest": 299,
+      "language": [
+        "dut",
+        "por",
+        "ger",
+        "jpn",
+        "spa",
+        "fin",
+        "fre",
+        "ita"
+      ],
+      "subjects": [
+        "Fiction",
+        "Medical examiners (Law)",
+        "Kay Scarpetta (Fictitious character)",
+        "Virginia in fiction",
+        "Women detectives",
+        "Women physicians in fiction",
+        "Forensic pathologists in fiction",
+        "Women physicians",
+        "Detective and mystery stories",
+        "Forensic pathologists",
+        "Women detectives in fiction",
+        "Medical fiction",
+        "Fiction in French",
+        "Fiction, mystery & detective, women sleuths"
+      ],
+      "ebookAccess": "borrowable",
+      "editionCount": 89
+    },
+    {
       "id": "book:/works/OL72282W",
       "title": "Haunted",
       "author": "Robert Lawrence Stine",
@@ -10822,46 +11456,6 @@
       ],
       "ebookAccess": "printdisabled",
       "editionCount": 7
-    },
-    {
-      "id": "book:/works/OL134383W",
-      "title": "Postmortem",
-      "author": "Patricia Cornwell",
-      "year": 1990,
-      "image": "https://covers.openlibrary.org/b/id/6897514-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL134383W",
-      "score": 3.8888888,
-      "votes": 27,
-      "interest": 291,
-      "language": [
-        "chi",
-        "ger",
-        "por",
-        "jpn",
-        "ita",
-        "fin",
-        "fre",
-        "dut"
-      ],
-      "subjects": [
-        "Fiction",
-        "Medical examiners (Law)",
-        "Kay Scarpetta (Fictitious character)",
-        "Virginia in fiction",
-        "Women detectives",
-        "Women physicians in fiction",
-        "Forensic pathologists in fiction",
-        "Women physicians",
-        "Detective and mystery stories",
-        "Forensic pathologists",
-        "Women detectives in fiction",
-        "Medical fiction",
-        "Fiction in French",
-        "Fiction, mystery & detective, women sleuths"
-      ],
-      "ebookAccess": "borrowable",
-      "editionCount": 87
     },
     {
       "id": "book:/works/OL134880W",
