@@ -1,9 +1,431 @@
 {
-  "updatedAt": "2026-12-31T03:44:40.110Z",
+  "updatedAt": "2027-01-01T03:51:02.859Z",
   "source": "Open Library / Project Gutenberg",
-  "yearCount": 15,
-  "count": 427,
+  "yearCount": 16,
+  "count": 444,
   "items": [
+    {
+      "id": "book:/works/OL46122786W",
+      "title": "The Heretics",
+      "author": "Joe Abercrombie",
+      "year": 2027,
+      "image": "https://covers.openlibrary.org/b/id/15288851-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL46122786W",
+      "score": 0,
+      "votes": 0,
+      "interest": 3,
+      "language": [
+        "eng"
+      ],
+      "subjects": [
+        "Fantasy",
+        "Fiction",
+        "Epic fantasy"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 3
+    },
+    {
+      "id": "book:/works/OL46695133W",
+      "title": "The Names We Refused",
+      "author": "H. Z. Nofal",
+      "year": 2027,
+      "image": "https://covers.openlibrary.org/b/id/15304225-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL46695133W",
+      "score": 0,
+      "votes": 0,
+      "interest": 3,
+      "language": [
+        "eng"
+      ],
+      "subjects": [
+        "Fiction",
+        "Literary fiction",
+        "Dystopias",
+        "Political fiction"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 3
+    },
+    {
+      "id": "book:/works/OL46093967W",
+      "title": "Hunger Pains",
+      "author": "Samantha Cohoe",
+      "year": 2027,
+      "image": "https://covers.openlibrary.org/b/id/15265604-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL46093967W",
+      "score": 0,
+      "votes": 0,
+      "interest": 1,
+      "language": [
+        "eng"
+      ],
+      "subjects": [
+        "Fiction",
+        "Horror"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 1
+    },
+    {
+      "id": "book:/works/OL46093018W",
+      "title": "Monstrous Beautiful Things",
+      "author": "Taylor Grothe",
+      "year": 2027,
+      "image": "https://covers.openlibrary.org/b/id/15264447-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL46093018W",
+      "score": 0,
+      "votes": 0,
+      "interest": 1,
+      "language": [
+        "eng"
+      ],
+      "subjects": [
+        "Fantasy",
+        "Horror",
+        "Young Adult",
+        "Lesbian",
+        "Queer",
+        "LGBT",
+        "Fiction",
+        "Queer Fantasy",
+        "Young Adult Fantasy",
+        "Science Fiction Fantasy",
+        "Sapphic",
+        "LGBTQ+"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 1
+    },
+    {
+      "id": "book:/works/OL46093458W",
+      "title": "Severed Wake",
+      "author": "J.N. Chaney · Aaron Bunce",
+      "year": 2027,
+      "image": "https://covers.openlibrary.org/b/id/15264847-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL46093458W",
+      "score": 0,
+      "votes": 0,
+      "interest": 1,
+      "language": [],
+      "subjects": [
+        "Science Fiction",
+        "Space Opera",
+        "Space Exploration",
+        "Backyard Starship Universe"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 1
+    },
+    {
+      "id": "book:/works/OL46093519W",
+      "title": "Pro Claim",
+      "author": "Jean Thesquare",
+      "year": 2027,
+      "image": "",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL46093519W",
+      "score": 0,
+      "votes": 0,
+      "interest": 1,
+      "language": [
+        "eng"
+      ],
+      "subjects": [
+        "Fiction",
+        "Suspense"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 1
+    },
+    {
+      "id": "book:/works/OL46116148W",
+      "title": "Terminus Aeterna",
+      "author": "Jonathon T. Cross",
+      "year": 2027,
+      "image": "https://covers.openlibrary.org/b/id/15267392-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL46116148W",
+      "score": 0,
+      "votes": 0,
+      "interest": 1,
+      "language": [],
+      "subjects": [
+        "Science fiction",
+        "Dystopian",
+        "Cyberpunk",
+        "Technothriller",
+        "Existentialism"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 1
+    },
+    {
+      "id": "book:/works/OL46484851W",
+      "title": "Season of Steel",
+      "author": "Maia Kane",
+      "year": 2027,
+      "image": "https://covers.openlibrary.org/b/id/15278094-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL46484851W",
+      "score": 0,
+      "votes": 0,
+      "interest": 1,
+      "language": [
+        "eng"
+      ],
+      "subjects": [
+        "Fantasy",
+        "Romance",
+        "Lesbian",
+        "Adult",
+        "Queer",
+        "LGBT",
+        "Romantasy",
+        "Fiction",
+        "Science Fiction",
+        "Fantasy Romance",
+        "Sapphic",
+        "LGBTQ+"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 1
+    },
+    {
+      "id": "book:/works/OL46282387W",
+      "title": "Werewolves of Paradise",
+      "author": "Joseph A. Anderson",
+      "year": 2027,
+      "image": "https://covers.openlibrary.org/b/id/15275512-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL46282387W",
+      "score": 0,
+      "votes": 0,
+      "interest": 1,
+      "language": [
+        "eng"
+      ],
+      "subjects": [
+        "Science fiction",
+        "Time travel",
+        "Werewolves",
+        "Scythians",
+        "Genetic modification"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 1
+    },
+    {
+      "id": "book:/works/OL46589625W",
+      "title": "I'm a Savior",
+      "author": "Sean Robins",
+      "year": 2027,
+      "image": "https://covers.openlibrary.org/b/id/15286004-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL46589625W",
+      "score": 0,
+      "votes": 0,
+      "interest": 1,
+      "language": [],
+      "subjects": [
+        "Military science fiction",
+        "Space opera",
+        "Androids",
+        "Artificial intelligence",
+        "Rebellion"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 1
+    },
+    {
+      "id": "book:/works/OL46697423W",
+      "title": "Blood for a Name",
+      "author": "Rogan Richeart",
+      "year": 2027,
+      "image": "https://covers.openlibrary.org/b/id/15304231-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL46697423W",
+      "score": 0,
+      "votes": 0,
+      "interest": 1,
+      "language": [
+        "eng"
+      ],
+      "subjects": [
+        "Grimdark fantasy",
+        "Dark fantasy",
+        "Fantasy fiction",
+        "Short stories"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 1
+    },
+    {
+      "id": "book:/works/OL46211732W",
+      "title": "I'm a Nightmare",
+      "author": "Sean Robins",
+      "year": 2027,
+      "image": "https://covers.openlibrary.org/b/id/15274586-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL46211732W",
+      "score": 0,
+      "votes": 0,
+      "interest": 1,
+      "language": [],
+      "subjects": [
+        "Science fiction",
+        "Military science fiction",
+        "Artificial intelligence",
+        "Fiction",
+        "Space Opera"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 1
+    },
+    {
+      "id": "book:/works/OL46211700W",
+      "title": "I'm a Slayer",
+      "author": "Sean Robins",
+      "year": 2027,
+      "image": "https://covers.openlibrary.org/b/id/15274584-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL46211700W",
+      "score": 0,
+      "votes": 0,
+      "interest": 1,
+      "language": [],
+      "subjects": [
+        "Science fiction",
+        "Military science fiction",
+        "Artificial intelligence",
+        "Fiction",
+        "Space Opera"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 1
+    },
+    {
+      "id": "book:/works/OL47036164W",
+      "title": "小説 機動戦士ガンダムSEED FREEDOM ZERO",
+      "author": "後藤リウ",
+      "year": 2027,
+      "image": "https://covers.openlibrary.org/b/id/15675614-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL47036164W",
+      "score": 0,
+      "votes": 0,
+      "interest": 1,
+      "language": [
+        "jpn"
+      ],
+      "subjects": [
+        "Action",
+        "Light Novel",
+        "Novel",
+        "Anime",
+        "Gundam",
+        "Science Fiction",
+        "Mecha",
+        "Robotics",
+        "Fiction",
+        "Military"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 1
+    },
+    {
+      "id": "book:/works/OL46069097W",
+      "title": "Clara & the Devil, Volume 2",
+      "author": "Olivie Blake",
+      "year": 2027,
+      "image": "https://covers.openlibrary.org/b/id/15262328-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL46069097W",
+      "score": 0,
+      "votes": 0,
+      "interest": 1,
+      "language": [
+        "eng"
+      ],
+      "subjects": [
+        "Series:Clara-&-the-Devil",
+        "Fantasy",
+        "Adult",
+        "Comics",
+        "Fiction",
+        "Graphic Novels Comics",
+        "Horror",
+        "LGBT",
+        "LGBTQ+",
+        "Queer",
+        "Romance",
+        "Graphic novels"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 1
+    },
+    {
+      "id": "book:/works/OL47153544W",
+      "title": "Esopo fabuloso",
+      "author": "Daniel Kondo · Adriana Fernandes",
+      "year": 2027,
+      "image": "https://covers.openlibrary.org/b/id/15768863-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL47153544W",
+      "score": 0,
+      "votes": 0,
+      "interest": 1,
+      "language": [
+        "por"
+      ],
+      "subjects": [
+        "Fables",
+        "Children’s literature",
+        "Social media",
+        "Technology",
+        "Animals",
+        "Fábulas brasileiras",
+        "Literatura infantojuvenil brasileira",
+        "Redes sociais",
+        "Cultura digital",
+        "Brazilian children's literature",
+        "Internet and children",
+        "Animals in fiction",
+        "Picture books"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 1
+    },
+    {
+      "id": "book:/works/OL47557421W",
+      "title": "RAVEN HOLLOW",
+      "author": "N.J Gawali",
+      "year": 2027,
+      "image": "https://covers.openlibrary.org/b/id/15783124-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL47557421W",
+      "score": 0,
+      "votes": 0,
+      "interest": 1,
+      "language": [
+        "eng"
+      ],
+      "subjects": [
+        "psychological horror",
+        "horror fiction",
+        "homeless children",
+        "belonging",
+        "grief",
+        "towns"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 1
+    },
     {
       "id": "book:/works/OL45132597W",
       "title": "A Court of Splintered Harmony",
@@ -94,7 +516,7 @@
       "url": "https://openlibrary.org/works/OL45732307W",
       "score": 3.3333333,
       "votes": 3,
-      "interest": 118,
+      "interest": 121,
       "language": [
         "eng"
       ],
@@ -112,7 +534,7 @@
         "New York Times bestseller"
       ],
       "ebookAccess": "no_ebook",
-      "editionCount": 1
+      "editionCount": 2
     },
     {
       "id": "book:/works/OL45106188W",
@@ -1249,16 +1671,17 @@
       "image": "https://covers.openlibrary.org/b/id/14847911-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL43426400W",
-      "score": 4.48,
-      "votes": 50,
-      "interest": 1712,
+      "score": 4.5,
+      "votes": 52,
+      "interest": 1735,
       "language": [
         "por",
-        "spa",
         "dut",
-        "eng",
         "ger",
-        "ita"
+        "spa",
+        "fre",
+        "ita",
+        "eng"
       ],
       "subjects": [
         "Dystopia",
@@ -1277,7 +1700,7 @@
         "Interpersonal relations"
       ],
       "ebookAccess": "printdisabled",
-      "editionCount": 14
+      "editionCount": 17
     },
     {
       "id": "book:/works/OL41943074W",
@@ -1555,9 +1978,9 @@
       "image": "https://covers.openlibrary.org/b/id/15138943-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL42429981W",
-      "score": 4.5,
-      "votes": 4,
-      "interest": 239,
+      "score": 4.4,
+      "votes": 5,
+      "interest": 241,
       "language": [
         "eng",
         "dut",
@@ -1568,7 +1991,7 @@
         "New York Times bestseller"
       ],
       "ebookAccess": "no_ebook",
-      "editionCount": 7
+      "editionCount": 8
     },
     {
       "id": "book:/works/OL42542598W",
@@ -2110,9 +2533,9 @@
       "image": "https://covers.openlibrary.org/b/id/15073759-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL42975424W",
-      "score": 3.612903,
-      "votes": 93,
-      "interest": 4058,
+      "score": 3.6354167,
+      "votes": 96,
+      "interest": 4194,
       "language": [
         "eng"
       ],
@@ -3543,6 +3966,29 @@
       "editionCount": 3
     },
     {
+      "id": "book:/works/OL29327873W",
+      "title": "One of Us Is Back",
+      "author": "Karen M. McManus",
+      "year": 2023,
+      "image": "https://covers.openlibrary.org/b/id/13298100-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL29327873W",
+      "score": 4,
+      "votes": 8,
+      "interest": 275,
+      "language": [
+        "eng",
+        "spa"
+      ],
+      "subjects": [
+        "Children's fiction",
+        "nyt:series-books=2023-08-13",
+        "New York Times bestseller"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 12
+    },
+    {
       "id": "book:/works/OL35857113W",
       "title": "Hyper Focus",
       "author": "Autum Wind",
@@ -3561,29 +4007,6 @@
       ],
       "ebookAccess": "no_ebook",
       "editionCount": 1
-    },
-    {
-      "id": "book:/works/OL29327873W",
-      "title": "One of Us Is Back",
-      "author": "Karen M. McManus",
-      "year": 2023,
-      "image": "https://covers.openlibrary.org/b/id/13298100-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL29327873W",
-      "score": 4,
-      "votes": 8,
-      "interest": 271,
-      "language": [
-        "spa",
-        "eng"
-      ],
-      "subjects": [
-        "Children's fiction",
-        "nyt:series-books=2023-08-13",
-        "New York Times bestseller"
-      ],
-      "ebookAccess": "no_ebook",
-      "editionCount": 11
     },
     {
       "id": "book:/works/OL36043513W",
@@ -3738,9 +4161,10 @@
       "url": "https://openlibrary.org/works/OL27733867W",
       "score": 4.023202,
       "votes": 431,
-      "interest": 19822,
+      "interest": 19829,
       "language": [
         "por",
+        "pol",
         "ger",
         "spa",
         "fre",
@@ -4181,6 +4605,34 @@
       "editionCount": 3
     },
     {
+      "id": "book:/works/OL29215706W",
+      "title": "Painted Scars",
+      "author": "Neva Altaj",
+      "year": 2022,
+      "image": "https://covers.openlibrary.org/b/id/14630721-M.jpg",
+      "source": "Open Library",
+      "url": "https://openlibrary.org/works/OL29215706W",
+      "score": 3.4210527,
+      "votes": 19,
+      "interest": 599,
+      "language": [
+        "eng"
+      ],
+      "subjects": [
+        "Romance",
+        "Dark",
+        "Contemporary Romance",
+        "Adult",
+        "Disability",
+        "Crime",
+        "Fiction",
+        "New Adult",
+        "Marriage"
+      ],
+      "ebookAccess": "no_ebook",
+      "editionCount": 3
+    },
+    {
       "id": "book:/works/OL29189552W",
       "title": "Silent Vows",
       "author": "Jill Ramsower",
@@ -4275,34 +4727,6 @@
       ],
       "subjects": [
         "Fiction, romance, general"
-      ],
-      "ebookAccess": "no_ebook",
-      "editionCount": 3
-    },
-    {
-      "id": "book:/works/OL29215706W",
-      "title": "Painted Scars",
-      "author": "Neva Altaj",
-      "year": 2022,
-      "image": "https://covers.openlibrary.org/b/id/14630721-M.jpg",
-      "source": "Open Library",
-      "url": "https://openlibrary.org/works/OL29215706W",
-      "score": 3.5,
-      "votes": 16,
-      "interest": 555,
-      "language": [
-        "eng"
-      ],
-      "subjects": [
-        "Romance",
-        "Dark",
-        "Contemporary Romance",
-        "Adult",
-        "Disability",
-        "Crime",
-        "Fiction",
-        "New Adult",
-        "Marriage"
       ],
       "ebookAccess": "no_ebook",
       "editionCount": 3
@@ -4493,7 +4917,7 @@
       "url": "https://openlibrary.org/works/OL24390422W",
       "score": 3.8055556,
       "votes": 324,
-      "interest": 15937,
+      "interest": 15946,
       "language": [
         "eng",
         "fre",
@@ -4601,7 +5025,7 @@
       "url": "https://openlibrary.org/works/OL25515697W",
       "score": 4.0735292,
       "votes": 136,
-      "interest": 6172,
+      "interest": 6176,
       "language": [
         "eng",
         "spa"
@@ -4635,7 +5059,7 @@
       "url": "https://openlibrary.org/works/OL27297240W",
       "score": 3.80137,
       "votes": 146,
-      "interest": 4664,
+      "interest": 4671,
       "language": [
         "eng",
         "spa"
@@ -4771,7 +5195,7 @@
       "url": "https://openlibrary.org/works/OL21745884W",
       "score": 4.548837,
       "votes": 215,
-      "interest": 1698,
+      "interest": 1702,
       "language": [
         "dut",
         "por",
@@ -6113,18 +6537,18 @@
       "image": "https://covers.openlibrary.org/b/id/13156188-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL20646061W",
-      "score": 4.0585365,
-      "votes": 205,
-      "interest": 7106,
+      "score": 4.063107,
+      "votes": 206,
+      "interest": 7117,
       "language": [
-        "ang",
+        "heb",
+        "dut",
         "por",
         "pol",
+        "ger",
         "spa",
         "ita",
-        "dut",
-        "tur",
-        "eng"
+        "tur"
       ],
       "subjects": [
         "Cold cases (Criminal investigation)--Fiction.",
@@ -6192,7 +6616,7 @@
       "url": "https://openlibrary.org/works/OL20965973W",
       "score": 4.0583334,
       "votes": 120,
-      "interest": 2957,
+      "interest": 2963,
       "language": [
         "swe",
         "por",
@@ -6232,7 +6656,7 @@
       "url": "https://openlibrary.org/works/OL20465177W",
       "score": 4.037975,
       "votes": 79,
-      "interest": 1687,
+      "interest": 1690,
       "language": [
         "pol",
         "spa",
@@ -7032,7 +7456,7 @@
       "url": "https://openlibrary.org/works/OL19096402W",
       "score": 4.021459,
       "votes": 233,
-      "interest": 6461,
+      "interest": 6468,
       "language": [
         "por",
         "est",
@@ -7072,7 +7496,7 @@
       "url": "https://openlibrary.org/works/OL17850410W",
       "score": 4,
       "votes": 188,
-      "interest": 6145,
+      "interest": 6149,
       "language": [
         "eng",
         "heb",
@@ -7181,17 +7605,17 @@
       "image": "https://covers.openlibrary.org/b/id/8362947-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL18766691W",
-      "score": 4.283186,
-      "votes": 113,
-      "interest": 2884,
+      "score": 4.2894735,
+      "votes": 114,
+      "interest": 2885,
       "language": [
-        "chi",
-        "fre",
-        "vie",
-        "cat",
-        "spa",
+        "swe",
         "dut",
-        "tur",
+        "ger",
+        "spa",
+        "vie",
+        "fre",
+        "chi",
         "gre"
       ],
       "subjects": [
@@ -7223,16 +7647,16 @@
       "url": "https://openlibrary.org/works/OL20150260W",
       "score": 4.0111113,
       "votes": 90,
-      "interest": 2045,
+      "interest": 2054,
       "language": [
-        "fre",
-        "pol",
-        "cat",
-        "spa",
-        "ita",
         "heb",
-        "eng",
-        "ger"
+        "pol",
+        "ger",
+        "spa",
+        "fre",
+        "baq",
+        "ita",
+        "tur"
       ],
       "subjects": [
         "romance",
@@ -7964,8 +8388,9 @@
       "votes": 88,
       "interest": 3469,
       "language": [
-        "dut",
         "eng",
+        "pol",
+        "dut",
         "ger"
       ],
       "subjects": [
@@ -8069,15 +8494,16 @@
       "url": "https://openlibrary.org/works/OL17610986W",
       "score": 4.342466,
       "votes": 146,
-      "interest": 2381,
+      "interest": 2383,
       "language": [
         "dut",
+        "pol",
         "ger",
-        "eng",
-        "fre",
         "spa",
+        "fre",
         "tur",
-        "pol"
+        "eng",
+        "cat"
       ],
       "subjects": [
         "Juvenile fiction",
@@ -8106,18 +8532,18 @@
       "image": "https://covers.openlibrary.org/b/id/7434883-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL17356883W",
-      "score": 4.09,
-      "votes": 100,
-      "interest": 2228,
+      "score": 4.09901,
+      "votes": 101,
+      "interest": 2258,
       "language": [
-        "fre",
-        "eng",
+        "por",
+        "pol",
         "ger",
         "spa",
-        "tur",
-        "por",
+        "fre",
         "chi",
-        "pol"
+        "tur",
+        "eng"
       ],
       "subjects": [
         "Love & Romance",
@@ -8148,7 +8574,7 @@
       "url": "https://openlibrary.org/works/OL17864836W",
       "score": 3.86,
       "votes": 50,
-      "interest": 1818,
+      "interest": 1824,
       "language": [
         "dut",
         "pol",
@@ -8855,7 +9281,7 @@
       "url": "https://openlibrary.org/works/OL16444438W",
       "score": 4.1814346,
       "votes": 237,
-      "interest": 4803,
+      "interest": 4804,
       "language": [
         "swe",
         "por",
@@ -8935,7 +9361,7 @@
       "url": "https://openlibrary.org/works/OL15719630W",
       "score": 3.9956522,
       "votes": 230,
-      "interest": 2298,
+      "interest": 2300,
       "language": [
         "heb",
         "swe",
@@ -8975,7 +9401,7 @@
       "url": "https://openlibrary.org/works/OL17603394W",
       "score": 4.470588,
       "votes": 136,
-      "interest": 1801,
+      "interest": 1803,
       "language": [
         "wel",
         "dut",
@@ -9053,9 +9479,9 @@
       "image": "https://covers.openlibrary.org/b/id/12646459-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL14908941W",
-      "score": 3.8382838,
-      "votes": 303,
-      "interest": 1741,
+      "score": 3.8459017,
+      "votes": 305,
+      "interest": 1744,
       "language": [
         "heb",
         "por",
@@ -9851,7 +10277,7 @@
       "url": "https://openlibrary.org/works/OL20234863W",
       "score": 4.188172,
       "votes": 186,
-      "interest": 7568,
+      "interest": 7574,
       "language": [
         "por",
         "ger",
@@ -9889,16 +10315,16 @@
       "url": "https://openlibrary.org/works/OL16336633W",
       "score": 3.9069767,
       "votes": 344,
-      "interest": 7231,
+      "interest": 7239,
       "language": [
-        "chi",
-        "fre",
+        "heb",
         "por",
+        "dut",
+        "hin",
         "pol",
-        "vie",
-        "rus",
+        "ger",
         "jpn",
-        "cat"
+        "spa"
       ],
       "subjects": [
         "Man-woman relationships, fiction",
@@ -10044,7 +10470,7 @@
       "url": "https://openlibrary.org/works/OL76833W",
       "score": 3.65625,
       "votes": 288,
-      "interest": 2014,
+      "interest": 2015,
       "language": [
         "por",
         "dut",
@@ -10084,7 +10510,7 @@
       "url": "https://openlibrary.org/works/OL554620W",
       "score": 3.875,
       "votes": 48,
-      "interest": 1923,
+      "interest": 1924,
       "language": [
         "eng",
         "pol",
@@ -10112,9 +10538,9 @@
       "image": "https://covers.openlibrary.org/b/id/13921600-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL5819895W",
-      "score": 3.7901235,
-      "votes": 243,
-      "interest": 1670,
+      "score": 3.7868853,
+      "votes": 244,
+      "interest": 1672,
       "language": [
         "por",
         "pol",
@@ -10217,7 +10643,7 @@
         "Reading Level-Grade 4"
       ],
       "ebookAccess": "borrowable",
-      "editionCount": 56
+      "editionCount": 57
     },
     {
       "id": "book:/works/OL2827199W",
@@ -10803,13 +11229,14 @@
       "image": "https://covers.openlibrary.org/b/id/980232-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL7924103W",
-      "score": 3.9227643,
-      "votes": 246,
-      "interest": 3675,
+      "score": 3.9190283,
+      "votes": 247,
+      "interest": 3677,
       "language": [
         "por",
         "ger",
         "spa",
+        "hrv",
         "fre",
         "chi",
         "tur",
@@ -10842,18 +11269,18 @@
       "image": "https://covers.openlibrary.org/b/id/12882940-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL46881W",
-      "score": 4.1872144,
-      "votes": 219,
-      "interest": 1882,
+      "score": 4.181818,
+      "votes": 220,
+      "interest": 1885,
       "language": [
         "heb",
         "por",
         "dut",
+        "pol",
         "ger",
         "jpn",
         "spa",
-        "ita",
-        "fre"
+        "ita"
       ],
       "subjects": [
         "dichogamy",
@@ -12518,16 +12945,16 @@
       "url": "https://openlibrary.org/works/OL45804W",
       "score": 3.951613,
       "votes": 124,
-      "interest": 1572,
+      "interest": 1573,
       "language": [
-        "ast",
-        "rus",
-        "jpn",
-        "dan",
-        "chi",
-        "fre",
+        "heb",
+        "wel",
+        "sco",
         "pol",
-        "spa"
+        "ger",
+        "jpn",
+        "spa",
+        "baq"
       ],
       "subjects": [
         "Animals",
