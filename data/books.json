@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T03:51:02.859Z",
+  "updatedAt": "2027-01-02T03:32:50.254Z",
   "source": "Open Library / Project Gutenberg",
   "yearCount": 16,
   "count": 444,
@@ -1673,7 +1673,7 @@
       "url": "https://openlibrary.org/works/OL43426400W",
       "score": 4.5,
       "votes": 52,
-      "interest": 1735,
+      "interest": 1738,
       "language": [
         "por",
         "dut",
@@ -4951,13 +4951,13 @@
       "image": "https://covers.openlibrary.org/b/id/12992962-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL27310398W",
-      "score": 3.5638888,
-      "votes": 360,
-      "interest": 13630,
+      "score": 3.558011,
+      "votes": 362,
+      "interest": 13722,
       "language": [
         "eng",
-        "spa",
-        "ger"
+        "ger",
+        "spa"
       ],
       "subjects": [
         "Dark Romance",
@@ -5059,7 +5059,7 @@
       "url": "https://openlibrary.org/works/OL27297240W",
       "score": 3.80137,
       "votes": 146,
-      "interest": 4671,
+      "interest": 4674,
       "language": [
         "eng",
         "spa"
@@ -5159,11 +5159,11 @@
       "url": "https://openlibrary.org/works/OL24457490W",
       "score": 4.02439,
       "votes": 82,
-      "interest": 1963,
+      "interest": 1977,
       "language": [
         "dut",
-        "fin",
         "ger",
+        "fin",
         "eng",
         "bul"
       ],
@@ -5195,16 +5195,16 @@
       "url": "https://openlibrary.org/works/OL21745884W",
       "score": 4.548837,
       "votes": 215,
-      "interest": 1702,
+      "interest": 1705,
       "language": [
+        "swe",
         "dut",
         "por",
         "pol",
         "ger",
         "kor",
         "spa",
-        "fin",
-        "rum"
+        "fin"
       ],
       "subjects": [
         "hard science-fiction",
@@ -6539,7 +6539,7 @@
       "url": "https://openlibrary.org/works/OL20646061W",
       "score": 4.063107,
       "votes": 206,
-      "interest": 7117,
+      "interest": 7120,
       "language": [
         "heb",
         "dut",
@@ -6616,7 +6616,7 @@
       "url": "https://openlibrary.org/works/OL20965973W",
       "score": 4.0583334,
       "votes": 120,
-      "interest": 2963,
+      "interest": 2966,
       "language": [
         "swe",
         "por",
@@ -7496,7 +7496,7 @@
       "url": "https://openlibrary.org/works/OL17850410W",
       "score": 4,
       "votes": 188,
-      "interest": 6149,
+      "interest": 6150,
       "language": [
         "eng",
         "heb",
@@ -7576,7 +7576,7 @@
         "srp",
         "spa",
         "fre",
-        "eng"
+        "tur"
       ],
       "subjects": [
         "Young adult fiction, comics & graphic novels, lgbt",
@@ -7605,9 +7605,9 @@
       "image": "https://covers.openlibrary.org/b/id/8362947-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL18766691W",
-      "score": 4.2894735,
-      "votes": 114,
-      "interest": 2885,
+      "score": 4.2869563,
+      "votes": 115,
+      "interest": 2886,
       "language": [
         "swe",
         "dut",
@@ -8420,10 +8420,10 @@
         "dut",
         "pol",
         "ger",
+        "spa",
         "fre",
         "tur",
-        "eng",
-        "ukr"
+        "eng"
       ],
       "subjects": [
         "Young adult fiction",
@@ -9050,7 +9050,7 @@
       "url": "https://openlibrary.org/works/OL17615537W",
       "score": 3.96,
       "votes": 25,
-      "interest": 629,
+      "interest": 638,
       "language": [
         "eng"
       ],
@@ -9321,7 +9321,7 @@
       "url": "https://openlibrary.org/works/OL15401200W",
       "score": 4.4042554,
       "votes": 188,
-      "interest": 2646,
+      "interest": 2647,
       "language": [
         "heb",
         "por",
@@ -9439,9 +9439,9 @@
       "image": "https://covers.openlibrary.org/b/id/7247522-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL16224122W",
-      "score": 4.472973,
-      "votes": 148,
-      "interest": 1761,
+      "score": 4.4496646,
+      "votes": 149,
+      "interest": 1768,
       "language": [
         "heb",
         "wel",
@@ -10277,7 +10277,7 @@
       "url": "https://openlibrary.org/works/OL20234863W",
       "score": 4.188172,
       "votes": 186,
-      "interest": 7574,
+      "interest": 7576,
       "language": [
         "por",
         "ger",
@@ -10315,7 +10315,7 @@
       "url": "https://openlibrary.org/works/OL16336633W",
       "score": 3.9069767,
       "votes": 344,
-      "interest": 7239,
+      "interest": 7240,
       "language": [
         "heb",
         "por",
@@ -10353,9 +10353,9 @@
       "image": "https://covers.openlibrary.org/b/id/12059372-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL82560W",
-      "score": 4.267352,
-      "votes": 389,
-      "interest": 5204,
+      "score": 4.2685423,
+      "votes": 391,
+      "interest": 5221,
       "language": [
         "por",
         "dut",
@@ -10395,7 +10395,7 @@
       "url": "https://openlibrary.org/works/OL5819962W",
       "score": 4.2746477,
       "votes": 142,
-      "interest": 4753,
+      "interest": 4755,
       "language": [
         "heb",
         "por",
@@ -11271,7 +11271,7 @@
       "url": "https://openlibrary.org/works/OL46881W",
       "score": 4.181818,
       "votes": 220,
-      "interest": 1885,
+      "interest": 1886,
       "language": [
         "heb",
         "por",
@@ -11700,12 +11700,12 @@
       "url": "https://openlibrary.org/works/OL77104W",
       "score": 4.125,
       "votes": 40,
-      "interest": 333,
+      "interest": 334,
       "language": [
-        "ger",
-        "por",
         "eng",
-        "ita"
+        "ita",
+        "por",
+        "ger"
       ],
       "subjects": [
         "Fiction",
@@ -12100,18 +12100,18 @@
       "image": "https://covers.openlibrary.org/b/id/8598263-M.jpg",
       "source": "Open Library",
       "url": "https://openlibrary.org/works/OL8996439W",
-      "score": 4.149606,
-      "votes": 127,
-      "interest": 840,
+      "score": 4.162791,
+      "votes": 129,
+      "interest": 847,
       "language": [
-        "hun",
+        "por",
         "dut",
-        "rus",
-        "ger",
-        "eng",
-        "fre",
         "cze",
-        "spa"
+        "pol",
+        "ger",
+        "spa",
+        "hun",
+        "ita"
       ],
       "subjects": [
         "Novela de misterio",
